@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { ATLANTIC_COUNTY_MUNICIPALITIES } from "@/data/atlanticCountyMunicipalities";
+import { LEHIGH_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/lehighCountyMunicipalities";
 
 export default function HomePage() {
   const { data: vehicles } = useQuery<Vehicle[]>({
@@ -23,31 +23,31 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Atlantic County Golf Carts - Premier Electric Golf Cart Dealership in New Jersey"
-        description="Discover premium electric golf carts from Denago and Evolution at Atlantic County Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey."
-        keywords="golf carts Atlantic County NJ, electric golf carts New Jersey, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/"
+        title="Lehigh County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania"
+        description="Discover premium electric golf carts from Denago and Evolution at Lehigh County Golf Carts. Expert sales, service, rentals, and financing throughout Lehigh County, PA."
+        keywords="golf carts Lehigh County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
+        canonicalUrl="https://lehighgolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Atlantic County Golf Carts - Premier Electric Golf Cart Dealership in New Jersey",
-          description: "Discover premium electric golf carts from Denago and Evolution at Atlantic County Golf Carts. Expert sales, service, rentals, and financing throughout New Jersey.",
-          url: "https://AtlanticCountyGolfCarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://AtlanticCountyGolfCarts.com/" }],
+          title: "Lehigh County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania",
+          description: "Discover premium electric golf carts from Denago and Evolution at Lehigh County Golf Carts. Expert sales, service, rentals, and financing throughout Lehigh County, PA.",
+          url: "https://lehighgolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://lehighgolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Atlantic County Golf Carts helped me find the perfect cart for my needs.",
+              reviewBody: "Excellent service and quality golf carts. The team at Lehigh County Golf Carts helped me find the perfect cart for my needs.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Atlantic County.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Lehigh County.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -68,11 +68,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-Atlantic County Golf Carts Premier Dealership
+                Lehigh County Golf Carts Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Discover our extensive selection of new electric golf carts from Evolution and Denago with professional services. 
-                Serving Atlantic County, and all surrounding towns, townships, and New Jersey communities In Atlantic County.
+                Serving Lehigh County, and all surrounding towns, townships, and Pennsylvania communities in Lehigh County.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -100,7 +100,7 @@ Atlantic County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Atlantic County Golf Carts?
+            Why Choose Lehigh County Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -155,7 +155,7 @@ Atlantic County Golf Carts Premier Dealership
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Montgomery County Golf Carts - Top Golf Cart and LSV Brands
+            Lehigh County Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -362,13 +362,13 @@ Atlantic County Golf Carts Premier Dealership
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196350.40123456789!2d-74.4119873!3d39.4259765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c0e2b77e6f7b5b%3A0x5b2e6f7b5b5e7b5b!2sAtlantic%20County%2C%20NJ!5e0!3m2!1sen!2sus!4v1753377000000!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d196350.40123456789!2d-75.4119873!3d40.6259765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c0e2b77e6f7b5b%3A0x5b2e6f7b5b5e7b5b!2sLehigh%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1753377000000!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Atlantic County, NJ Map"
+                  title="Lehigh County, PA Map"
                 />
               </div>
             </div>
@@ -376,18 +376,18 @@ Atlantic County Golf Carts Premier Dealership
         </div>
       </section>
 
-      {/* Atlantic County Municipalities Section */}
+      {/* Lehigh County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Atlantic County Municipality
+            Golf Carts for Every Lehigh County Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             Professional golf cart services delivered to your city, borough, or township
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Atlantic County Municipality List - dynamically generated */}
-            {ATLANTIC_COUNTY_MUNICIPALITIES.map((municipality) => (
+            {/* Complete Lehigh County Municipality List - dynamically generated */}
+            {LEHIGH_COUNTY_MUNICIPALITIES.map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -401,7 +401,7 @@ Atlantic County Golf Carts Premier Dealership
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {ATLANTIC_COUNTY_MUNICIPALITIES.length} Atlantic County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
+            Serving all {LEHIGH_COUNTY_MUNICIPALITIES.length} Lehigh County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
           </p>
         </div>
       </section>
@@ -434,7 +434,7 @@ Atlantic County Golf Carts Premier Dealership
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Montgomery County</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Lehigh County</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <span className="text-2xl font-bold text-theme-orange">1-844-844-6638</span>
               <Link href="/contact">
