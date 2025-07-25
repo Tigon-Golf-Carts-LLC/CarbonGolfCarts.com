@@ -29,7 +29,7 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "Atlantic County Golf Carts founded in Atlantic County" },
+    { year: "2010", event: "Lehigh County Golf Carts founded in Lehigh County" },
     { year: "2012", event: "Became authorized EVOLUTION dealer" },
     { year: "2015", event: "Expanded to serve all of Pennsylvania" },
     { year: "2018", event: "Added DENAGO to our brand portfolio" },
@@ -41,39 +41,39 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Atlantic County Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Atlantic County Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Atlantic County Golf Carts, golf cart dealership New Jersey, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/about"
+        title="About Lehigh County Golf Carts - Premier Golf Cart Dealership Since 2010"
+        description="Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        keywords="about Lehigh County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://lehighgolfcarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Atlantic County Golf Carts",
-          description: "Learn about Atlantic County Golf Carts, New Jersey's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://AtlanticCountyGolfCarts.com/about",
+          title: "About Lehigh County Golf Carts",
+          description: "Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          url: "https://lehighgolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "About", url: "https://AtlanticCountyGolfCarts.com/about" }
+            { name: "Home", url: "https://lehighgolfcarts.com/" },
+            { name: "About", url: "https://lehighgolfcarts.com/about" }
           ],
           people: [
             {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
+              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
+              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
+              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
             }
           ]
         }}
@@ -81,9 +81,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_8elKPzmBTsyxj7iHgPaXpg_gCWvAKP5Rm65AC6RGdU8FA_1753302323501.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">About Atlantic County Golf Carts</h1>
+          <h1 className="text-5xl font-bold mb-6">About Lehigh County Golf Carts</h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Atlantic County's premier golf cart dealership, serving southern New Jersey 
+            Lehigh County's premier golf cart dealership, serving eastern Pennsylvania 
             and dedicated to providing exceptional service since 2010.
           </p>
         </div>
@@ -96,22 +96,22 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Montgomery County, Pennsylvania, Montgomery County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout southeastern Pennsylvania.
+                Founded in 2010 in Lehigh County, Pennsylvania, Lehigh County Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout eastern Pennsylvania.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Montgomery County is home to some of Pennsylvania's most vibrant communities, from the bustling King of Prussia 
-                to historic Norristown, from the suburban neighborhoods of Lansdale to the Main Line communities. Our location 
-                in one of Pennsylvania's most dynamic counties drives our commitment to excellence.
+                Lehigh County is home to Pennsylvania's third-largest city, Allentown, along with vibrant communities like 
+                Bethlehem, Emmaus, and Macungie. Our location in the heart of the Lehigh Valley drives our commitment to excellence 
+                and serves the dynamic business and residential communities throughout the region.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Our county is known for innovation and business excellence, home to major corporations and thriving small businesses. 
-                This tradition of excellence continues in our approach to golf cart sales and service, where we combine cutting-edge 
-                technology with personalized customer care.
+                Our county is known for its rich industrial heritage and modern innovation, home to major corporations and thriving 
+                small businesses. This tradition of excellence continues in our approach to golf cart sales and service, where we 
+                combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Montgomery County's 62 municipalities, from Norristown 
-                to King of Prussia, from Pottstown to Abington, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve the diverse communities across Lehigh County's 24 municipalities, from Allentown 
+                to Emmaus, from Macungie to Slatington, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -121,19 +121,19 @@ export default function AboutPage() {
               <div className="bg-blue-100 p-8 rounded-lg">
                 <div className="grid grid-cols-2 gap-6 text-center">
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">500+</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">500+</div>
                     <div className="text-gray-700">Happy Customers</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">15+</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">15+</div>
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">5+</div>
-                    <div className="text-gray-700">Counties Served</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">24</div>
+                    <div className="text-gray-700">Municipalities Served</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-blue-600 mb-2">100+</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">100+</div>
                     <div className="text-gray-700">Models Available</div>
                   </div>
                 </div>
@@ -230,7 +230,7 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {milestones.map((milestone, index) => (
               <div key={index} className="bg-white p-6 rounded-lg shadow-sm">
-                <div className="text-2xl font-bold text-blue-600 mb-2">{milestone.year}</div>
+                <div className="text-2xl font-bold text-theme-orange mb-2">{milestone.year}</div>
                 <p className="text-gray-700">{milestone.event}</p>
               </div>
             ))}
@@ -243,10 +243,10 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Berks County Golf Carts</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Lehigh County Golf Carts</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our locations serving Berks County and beyond, we proudly serve customers throughout 
-                Pennsylvania Dutch Country. Our commitment to quality service extends across our 
+                From our locations serving Lehigh County and beyond, we proudly serve customers throughout 
+                the Lehigh Valley. Our commitment to quality service extends across our 
                 entire service area with multiple convenient locations.
               </p>
               <div className="space-y-4 mb-6">
@@ -275,38 +275,28 @@ export default function AboutPage() {
             {/* Google Maps Embed */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d194476.0359916091!2d-75.93669447832032!3d40.42041019999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c5ee4b5e3f3ab3%3A0x4f2cb4c0b7b0b0b0!2sBerks%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1753302400000!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.4911!3d40.6023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c43e8b1f6c1e5d%3A0x5b2e6f7b5b5e7b5b!2sLehigh%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
                 width="100%" 
                 height="450" 
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Berks County, PA Map"
+                title="Lehigh County, PA Map"
               />
             </div>
           </div>
           
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Berks County Municipalities We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Lehigh County Municipalities We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Reading", "Bally", "Bechtelsville", "Bernville", "Birdsboro", "Boyertown", "Centerport", 
-                "Fleetwood", "Hamburg", "Kenhorst", "Kutztown", "Laureldale", "Leesport", "Lenhartsville", 
-                "Lyons", "Mohnton", "Mount Penn", "New Morgan", "Robesonia", "St. Lawrence", "Shillington", 
-                "Shoemakersville", "Sinking Spring", "Topton", "Wernersville", "West Reading", "Womelsdorf", 
-                "Wyomissing", "Albany Township", "Alsace Township", "Amity Township", "Bern Township", 
-                "Bethel Township", "Brecknock Township", "Caernarvon Township", "Centre Township", 
-                "Colebrookdale Township", "Cumru Township", "District Township", "Douglass Township", 
-                "Earl Township", "Exeter Township", "Greenwich Township", "Heidelberg Township", 
-                "Hereford Township", "Jefferson Township", "Longswamp Township", "Lower Alsace Township", 
-                "Lower Heidelberg Township", "Maidencreek Township", "Marion Township", "Maxatawny Township", 
-                "Muhlenberg Township", "North Heidelberg Township", "Oley Township", "Ontelaunee Township", 
-                "Penn Township", "Perry Township", "Pike Township", "Richmond Township", "Robeson Township", 
-                "Rockland Township", "Ruscombmanor Township", "South Heidelberg Township", "Spring Township", 
-                "Tilden Township", "Tulpehocken Township", "Union Township", "Upper Bern Township", 
-                "Upper Tulpehocken Township", "Washington Township", "Windsor Township"
+                "Allentown", "Alburtis", "Catasauqua", "Coopersburg", "Coplay", "Emmaus", "Fountain Hill", 
+                "Macungie", "Slatington", "Hanover Township", "Heidelberg Township", "Lehigh Township", 
+                "Lower Macungie Township", "Lower Milford Township", "Lynn Township", "North Whitehall Township", 
+                "Salisbury Township", "South Whitehall Township", "Upper Macungie Township", "Upper Milford Township", 
+                "Upper Saucon Township", "Washington Township", "Weisenberg Township", "Whitehall Township"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
