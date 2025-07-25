@@ -1,15 +1,15 @@
-# Atlantic County Golf Carts - Replit Project Guide
+# Lehigh County Golf Carts - Replit Project Guide
 
 ## Overview
 
-Atlantic County Golf Carts is a full-stack web application for a New Jersey-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
+Lehigh County Golf Carts is a full-stack web application for a Pennsylvania-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
 Theme Colors: Primary theme color #0e2e55 (dark blue), Orange accent #ff6100 for buttons and highlights.
 SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. Robots.txt allowing all bots and algorithms to crawl and index site.
-Logo: Atlantic County Golf Carts logo used as primary logo and favicon across all pages.
+Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all pages.
 
 ## System Architecture
 
@@ -120,16 +120,35 @@ Logo: Atlantic County Golf Carts logo used as primary logo and favicon across al
 ```
 
 ### SEO Implementation
-- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 23 vehicle detail pages, and all 56 Berks County town pages (25 boroughs + 31 townships) with proper priority settings and image metadata
+- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 23 vehicle detail pages, and all 24 Lehigh County municipality pages with proper priority settings and image metadata
 - **robots.txt**: Configured to allow all search engines and crawlers full access with 1-second crawl delay and sitemap reference
 - **Schema Markup**: Complete structured data implementation across all page types:
   - OrganizationSchema component for business information with LocalBusiness markup
   - VehicleSchema component for individual golf cart product pages with Product schema
   - Updated SEOHead component with enhanced meta tags, Open Graph, and Twitter Card support
-  - Location-specific schema for all 56 Berks County town pages
-- **Town Pages**: Complete coverage of all Berks County municipalities with embedded Google Maps, optimized for local search intent
+  - Location-specific schema for all 24 Lehigh County municipality pages
+- **Town Pages**: Complete coverage of all Lehigh County municipalities with local content, optimized for local search intent
 
 ## Recent Changes (January 25, 2025)
+
+### Complete Atlantic County to Lehigh County Rebranding (January 25, 2025)
+- ✅ **Comprehensive Geographic Rebranding**: Successfully transformed entire platform from Atlantic County, NJ to Lehigh County, PA
+- ✅ **24 Lehigh County Municipality Pages**: Created comprehensive town pages for all Lehigh County municipalities:
+  - Alburtis, Allentown, Breinigsville, Catasauqua, Center Valley, Coopersburg, Coplay, East Texas
+  - Emmaus, Fogelsville, Germansville, Laurys Station, Limeport, Macungie, Neffs, New Tripoli  
+  - Old Zionsville, Orefield, Schnecksville, Slatedale, Slatington, Trexlertown, Whitehall, Zionsville
+- ✅ **24 Lehigh County Rental Pages**: Built dedicated rental pages for each municipality with local content
+- ✅ **Updated SEO and Schema Markup**: Complete AllSchemas component updated with Lehigh County branding:
+  - Changed default business name from "Atlantic County Golf Carts" to "Lehigh County Golf Carts"
+  - Updated default description to "Premier golf cart dealership in Lehigh County, Pennsylvania"
+  - Changed default URL from https://AtlanticCountyGolfCarts.com to https://lehighgolfcarts.com
+  - All geographic references updated from New Jersey to Pennsylvania
+- ✅ **Streamlined App.tsx Routing**: Clean, focused routing structure for Lehigh County:
+  - Removed all Atlantic County and Montgomery County municipality routes
+  - Implemented proper `/towns/` and `/rentals/` URL structure for Lehigh County municipalities  
+  - Maintained all core functionality (inventory, services, vehicle detail pages)
+- ✅ **Complete Business Information Update**: Updated all core components with Lehigh County branding
+- ✅ **Geographic Targeting**: Updated all location-based content to target Lehigh Valley region in Pennsylvania
 
 ### Comprehensive Schema Markup & SEO Implementation Complete (January 25, 2025)
 - ✅ **Comprehensive Schema Markup Implementation**: Successfully implemented 12+ schema types across ALL 70+ pages:

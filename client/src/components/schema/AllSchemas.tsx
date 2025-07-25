@@ -61,10 +61,10 @@ interface AllSchemasProps {
 
 export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps) {
   const {
-    title = "Atlantic County Golf Carts",
-    description = "Premier golf cart dealership in Atlantic County, New Jersey",
-    url = "https://AtlanticCountyGolfCarts.com",
-    breadcrumbs = [{ name: "Home", url: "https://AtlanticCountyGolfCarts.com/" }],
+    title = "Lehigh County Golf Carts",
+    description = "Premier golf cart dealership in Lehigh County, Pennsylvania",
+    url = "https://lehighgolfcarts.com",
+    breadcrumbs = [{ name: "Home", url: "https://lehighgolfcarts.com/" }],
     vehicleName,
     vehicleBrand,
     vehicleModel,
