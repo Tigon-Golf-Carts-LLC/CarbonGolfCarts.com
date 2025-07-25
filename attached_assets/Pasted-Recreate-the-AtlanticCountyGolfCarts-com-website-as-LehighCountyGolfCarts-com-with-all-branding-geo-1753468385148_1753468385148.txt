@@ -1,0 +1,82 @@
+Recreate the AtlanticCountyGolfCarts.com website as LehighCountyGolfCarts.com with all branding, geographic references, emails, SEO, and schema updates transitioned to reflect Lehigh County, Pennsylvania. Use the same tech stack (React.js with TypeScript, Vite, Express.js, Drizzle ORM with PostgreSQL, Tailwind CSS with shadcn/ui, TanStack Query, Wouter). Follow the exact structure and features from the Atlantic County build, but adapt all content and data for Lehigh County.
+
+Key Requirements:
+✅ Full Rebranding
+Replace all instances of "Atlantic County Golf Carts" with "Lehigh County Golf Carts"
+
+Update domain from AtlanticCountyGolfCarts.com to lehighgolfcarts.com
+
+Update all geographic references from New Jersey to Pennsylvania, focused on Lehigh County
+
+Change contact email from info@AtlanticCountyGolfCarts.com to info@lehighgolfcarts.com
+
+Replace all logos and visual branding assets with Lehigh County Golf Carts branding
+
+Update all social media handles to @LehighCountyGolfCarts
+
+✅ Schema Markup System
+Implement the same centralized AllSchemas.tsx component
+
+Apply 12+ schema types:
+
+Product, Offer, Service, LocalBusiness, Organization, AggregateRating, SiteNavigation, Breadcrumb, Review, ImageObject, Website, Person, Place
+
+Ensure all schema data dynamically reflects Lehigh County content and vehicles
+
+✅ Advanced SEO Optimization
+Create and validate a full sitemap.xml with all relevant URLs (main, vehicle, rental, policy, brand, location pages)
+
+Include SEO metadata: image alt tags, geo data, news/video extensions, priorities, and update frequencies
+
+Configure a robots.txt file with:
+
+Custom crawl rules
+
+Social bot access
+
+Service area metadata for Lehigh County, PA
+
+✅ Page & Inventory Coverage
+8 main pages (Home, About, Rentals, Brands, Financing, Service, Contact, Inventory)
+
+12 vehicle detail pages (with Product schema and Offer details)
+
+24 Lehigh County municipality pages, including:
+
+Alburtis, Allentown, Breinigsville, Catasauqua, Center Valley, Coopersburg, Coplay, East Texas, Emmaus, Fogelsville, Germansville, Laurys Station, Limeport, Macungie, Neffs, New Tripoli, Old Zionsville, Orefield, Schnecksville, Slatedale, Slatington, Trexlertown, Whitehall, Zionsville
+
+24 Lehigh County rental pages, matching the above locations
+
+12 policy/legal pages with correct Lehigh County references
+
+✅ Inventory System Setup
+Use TIGON Golf Carts pricing sheet
+
+Fully update /api/vehicles endpoint with:
+
+Pricing, availability, condition (new/used), image array, specs (batteryType, seatingCapacity, etc.)
+
+Ensure TURFMAN and other new models display properly
+
+Verify dynamic routing for all vehicle detail pages
+
+✅ Visual Updates
+Hero section with uniform padding (py-20)
+
+Replace hero background image with Lehigh County showroom image
+
+Standardize styles and spacing across all pages using Tailwind + shadcn/ui
+
+✅ Code & File Adjustments
+Update all modified files from the Atlantic project:
+
+vehicles.ts, storage.ts, replit.md, AllSchemas.tsx, all policy and vehicle pages, Footer, SEOHead, Navigation, LocationSchema, VehicleSchema
+
+Rebuild vehicle DB schema to match shared standard
+
+Fix imports, variable naming, and confirm data loads properly via REST API
+
+✅ Final Goals
+The final site at lehighgolfcarts.com must match the functionality and professional standard of the Atlantic County version, with full SEO, proper branding, vehicle data integration, and localized content for Lehigh County, PA.
+
+All 24 town-specific pages and 24 rental pages should be published and interlinked within the site navigation and sitemap.
