@@ -31,4 +31,9 @@ User-agent: LinkedInBot
 Allow: /
 
 # Sitemap
-Sitemap: https://bucksgolfcarts.com/sitemap.xml
+Sitemap: https://lehighgolfcarts.com/sitemap.xml
+
+# Company Information
+# Lehigh County Golf Carts - Premium TIGON Golf Carts Dealer
+# Serving Allentown, Bethlehem, Easton and all Lehigh County, Pennsylvania
+# Phone: 1-844-844-6638 | Email: info@lehighgolfcarts.com

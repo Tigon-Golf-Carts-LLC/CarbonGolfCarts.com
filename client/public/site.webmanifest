@@ -1,0 +1,23 @@
+{
+  "name": "Lehigh County Golf Carts",
+  "short_name": "LehighGolfCarts",
+  "description": "Pennsylvania's premier TIGON Golf Carts dealership serving Lehigh County",
+  "icons": [
+    {
+      "src": "/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#0e2e55",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "portrait-primary"
+}
