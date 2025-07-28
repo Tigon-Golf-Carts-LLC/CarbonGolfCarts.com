@@ -8,9 +8,9 @@ export default function ThankYouPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
-        title="Thank You - Berks County Golf Carts"
-        description="Thank you for contacting Berks County Golf Carts. We'll respond to your inquiry within 24 hours. Serving all 72 Berks County municipalities."
-        keywords="thank you, contact confirmation, Berks County Golf Carts, TIGON Golf Carts"
+        title="Thank You - Lehigh County Golf Carts"
+        description="Thank you for contacting Lehigh County Golf Carts. We'll respond to your inquiry within 24 hours. Serving all Lehigh County municipalities."
+        keywords="thank you, contact confirmation, Lehigh County Golf Carts, TIGON Golf Carts"
       />
       
       <div className="py-20 px-4">
@@ -24,7 +24,7 @@ export default function ThankYouPage() {
               Thank You for Your Message!
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              We've received your inquiry and appreciate your interest in Berks County Golf Carts. 
+              We've received your inquiry and appreciate your interest in Lehigh County Golf Carts. 
               Our TIGON Golf Carts team will review your message and get back to you soon.
             </p>
           </div>
