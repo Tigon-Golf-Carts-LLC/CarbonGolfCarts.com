@@ -250,7 +250,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $12,995
                   </span>
-                  <Link href="/vehicles/evolution-d5-maverick-4-plus">
+                  <Link href="/vehicle/evolution-d5-maverick-4-plus">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>
@@ -264,7 +264,7 @@ export default function HomePage() {
               <div className="aspect-video bg-gray-200 relative overflow-hidden">
                 <img 
                   src="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg" 
-                  alt="Evolution D6 Max GT4"
+                  alt="Evolution D6 Max XT4"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute top-4 right-4">
@@ -272,7 +272,7 @@ export default function HomePage() {
                 </div>
               </div>
               <CardHeader className="pb-3">
-                <CardTitle className="text-xl font-semibold">Evolution D6 Max GT4</CardTitle>
+                <CardTitle className="text-xl font-semibold">Evolution D6 Max XT4</CardTitle>
                 <CardDescription className="text-left text-gray-600 text-sm">
                   High-performance 4-passenger golf cart with cutting-edge technology and sporty design.
                 </CardDescription>
@@ -282,7 +282,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $16,995
                   </span>
-                  <Link href="/vehicles/evolution-d6-max-gt4">
+                  <Link href="/vehicle/evolution-d6-max-xt4">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>
@@ -314,7 +314,7 @@ export default function HomePage() {
                   <span className="text-2xl font-bold text-blue-600">
                     $11,995
                   </span>
-                  <Link href="/vehicles/denago-ev-city">
+                  <Link href="/vehicle/denago-ev-city">
                     <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                       View Details
                     </Button>

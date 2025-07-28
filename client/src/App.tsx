@@ -63,19 +63,7 @@ import {
   SlatingtonRentalPage, CoplayRentalPage
 } from "@/pages/rentals/LehighCountyLocationRentals";
 
-// Vehicle Detail Pages
-import DenagoEvCityPage from "@/pages/vehicles/DenagoEvCityPage";
-import DenagoEvNomadPage from "@/pages/vehicles/DenagoEvNomadPage";
-import DenagoEvNomadXlPage from "@/pages/vehicles/DenagoEvNomadXlPage";
-import DenagoEvRoverXlPage from "@/pages/vehicles/DenagoEvRoverXlPage";
-import DenagoEvRoverXl6Page from "@/pages/vehicles/DenagoEvRoverXl6Page";
-import DenagoEvRoverXxlPage from "@/pages/vehicles/DenagoEvRoverXxlPage";
-import EvolutionD5Ranger4PlusPage from "@/pages/vehicles/EvolutionD5Ranger4PlusPage";
-import EvolutionD5Ranger6PlusPage from "@/pages/vehicles/EvolutionD5Ranger6PlusPage";
-import EvolutionD5Maverick4PlusPage from "@/pages/vehicles/EvolutionD5Maverick4PlusPage";
-import EvolutionClassic4PlusPage from "@/pages/vehicles/EvolutionClassic4PlusPage";
-import EvolutionCarrier6PlusPage from "@/pages/vehicles/EvolutionCarrier6PlusPage";
-import EvolutionD6MaxXt4Page from "@/pages/vehicles/EvolutionD6MaxXt4Page";
+// Note: Individual vehicle detail pages removed - using dynamic VehicleDetailPage instead
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -217,22 +205,7 @@ export default function App() {
             <Route path="/rentals/slatington" component={SlatingtonRentalPage} />
             <Route path="/rentals/coplay" component={CoplayRentalPage} />
 
-            {/* Vehicle Detail Pages */}
-            {/* DENAGO Vehicles */}
-            <Route path="/vehicles/denago-ev-city" component={DenagoEvCityPage} />
-            <Route path="/vehicles/denago-ev-nomad" component={DenagoEvNomadPage} />
-            <Route path="/vehicles/denago-ev-nomad-xl" component={DenagoEvNomadXlPage} />
-            <Route path="/vehicles/denago-ev-rover-xl" component={DenagoEvRoverXlPage} />
-            <Route path="/vehicles/denago-ev-rover-xl6" component={DenagoEvRoverXl6Page} />
-            <Route path="/vehicles/denago-ev-rover-xxl" component={DenagoEvRoverXxlPage} />
-
-            {/* EVOLUTION Vehicles */}
-            <Route path="/vehicles/evolution-d5-ranger-4-plus" component={EvolutionD5Ranger4PlusPage} />
-            <Route path="/vehicles/evolution-d5-ranger-6-plus" component={EvolutionD5Ranger6PlusPage} />
-            <Route path="/vehicles/evolution-d5-maverick-4-plus" component={EvolutionD5Maverick4PlusPage} />
-            <Route path="/vehicles/evolution-classic-4-plus" component={EvolutionClassic4PlusPage} />
-            <Route path="/vehicles/evolution-carrier-6-plus" component={EvolutionCarrier6PlusPage} />
-            <Route path="/vehicles/evolution-d6-max-xt4" component={EvolutionD6MaxXt4Page} />
+            {/* All vehicle detail pages handled by dynamic VehicleDetailPage component */}
 
             {/* 404 Page */}
             <Route component={NotFound} />
