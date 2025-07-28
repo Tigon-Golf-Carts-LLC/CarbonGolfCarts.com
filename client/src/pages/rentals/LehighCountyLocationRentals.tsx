@@ -291,7 +291,7 @@ const LehighCountyLocationRentalPage = ({
                 </Button>
               </Link>
               <Link to="/inventory">
-                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 text-lg font-semibold">
+                <Button variant="outline" size="lg" className="border-white bg-white text-blue-900 hover:bg-gray-100 hover:text-blue-800 px-8 py-3 text-lg font-semibold">
                   <Star className="mr-2 h-5 w-5" />
                   View Fleet
                 </Button>
