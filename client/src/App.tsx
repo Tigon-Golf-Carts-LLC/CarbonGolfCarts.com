@@ -42,7 +42,7 @@ import {
   CoopersburgPage, CoplayPage, EastTexasPage, EmmausPage, FogelsvillePage,
   GermansvillePage, LaurysStationPage, LimeportPage, MacungiePage, NeffsPage,
   NewTripoliPage, OldZionsvillePage, OrefieldPage, SchnecksvillePage, SlatedalePage,
-  SlatingtonPage, TrexlertownPage, WhitehallPage,
+  SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage
 } from "@/pages/towns/LehighCountyTownPages";
 
 // Lehigh County Rental Pages
@@ -137,6 +137,36 @@ export default function App() {
             <Route path="/towns/orefield" component={OrefieldPage} />
             <Route path="/towns/schnecksville" component={SchnecksvillePage} />
             <Route path="/towns/slatedale" component={SlatedalePage} />
+            <Route path="/towns/slatington" component={SlatingtonPage} />
+            <Route path="/towns/trexlertown" component={TrexlertownPage} />
+            <Route path="/towns/whitehall" component={WhitehallPage} />
+            <Route path="/towns/zionsville" component={ZionsvillePage} />
+
+            {/* SEO-friendly URL routes matching footer links */}
+            <Route path="/alburtis-borough-golf-carts" component={AlburtisPage} />
+            <Route path="/allentown-city-golf-carts" component={AllentownPage} />
+            <Route path="/breinigsville-area-golf-carts" component={BreinigsvillePage} />
+            <Route path="/catasauqua-borough-golf-carts" component={CatasauquaPage} />
+            <Route path="/center-valley-area-golf-carts" component={CenterValleyPage} />
+            <Route path="/coopersburg-borough-golf-carts" component={CoopersburgPage} />
+            <Route path="/coplay-borough-golf-carts" component={CoplayPage} />
+            <Route path="/east-texas-area-golf-carts" component={EastTexasPage} />
+            <Route path="/emmaus-borough-golf-carts" component={EmmausPage} />
+            <Route path="/fogelsville-area-golf-carts" component={FogelsvillePage} />
+            <Route path="/germansville-area-golf-carts" component={GermansvillePage} />
+            <Route path="/laurys-station-area-golf-carts" component={LaurysStationPage} />
+            <Route path="/limeport-area-golf-carts" component={LimeportPage} />
+            <Route path="/macungie-borough-golf-carts" component={MacungiePage} />
+            <Route path="/neffs-area-golf-carts" component={NeffsPage} />
+            <Route path="/new-tripoli-area-golf-carts" component={NewTripoliPage} />
+            <Route path="/old-zionsville-area-golf-carts" component={OldZionsvillePage} />
+            <Route path="/orefield-area-golf-carts" component={OrefieldPage} />
+            <Route path="/schnecksville-area-golf-carts" component={SchnecksvillePage} />
+            <Route path="/slatedale-area-golf-carts" component={SlatedalePage} />
+            <Route path="/slatington-borough-golf-carts" component={SlatingtonPage} />
+            <Route path="/trexlertown-area-golf-carts" component={TrexlertownPage} />
+            <Route path="/whitehall-township-golf-carts" component={WhitehallPage} />
+            <Route path="/zionsville-borough-golf-carts" component={ZionsvillePage} />
             <Route path="/towns/slatington" component={SlatingtonPage} />
             <Route path="/towns/trexlertown" component={TrexlertownPage} />
             <Route path="/towns/whitehall" component={WhitehallPage} />
