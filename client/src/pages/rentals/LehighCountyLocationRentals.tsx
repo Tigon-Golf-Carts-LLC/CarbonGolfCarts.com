@@ -104,46 +104,133 @@ const LehighCountyLocationRentalPage = ({
   const pageTitle = `${municipality.name} Golf Cart Rentals | Lehigh County Golf Carts`;
   const metaDescription = `Golf cart rentals in ${municipality.name} ${municipality.type}, PA. Daily, weekly, monthly rates. Free delivery in Lehigh County. EVOLUTION & DENAGO electric golf carts available.`;
 
-  const rentalPlans = [
+  // 4-Seater Golf Cart Rental Plans
+  const fourSeaterPlans = [
     {
-      duration: "Daily",
-      price: "$89",
-      originalPrice: "$109",
-      description: "Perfect for events, golf rounds, or short-term needs",
-      features: ["Free delivery & pickup", "Insurance included", "24/7 support", "Full battery charge"],
-      badge: "POPULAR",
-      savings: "Save $20"
+      duration: "Daily Rental",
+      price: "$245",
+      description: "When you just need one day.",
+      renewsAt: "Renews at $245/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: null
     },
     {
-      duration: "Weekly", 
-      price: "$399",
-      originalPrice: "$623",
-      description: "Ideal for extended stays or week-long events",
-      features: ["30% savings vs daily", "Free delivery & pickup", "Priority support", "Maintenance included"],
-      badge: "BEST VALUE",
-      savings: "Save $224"
+      duration: "3 Day Rental",
+      price: "$685",
+      description: "When you need a few days",
+      renewsAt: "Renews at $228.34/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 6.8%"
     },
     {
-      duration: "Monthly",
-      price: "$999",
-      originalPrice: "$2,670",
-      description: "Best value for long-term transportation needs", 
-      features: ["60% savings vs daily", "Free maintenance", "Replacement guarantee", "Priority service"],
-      badge: "PREMIUM",
-      savings: "Save $1,671"
+      duration: "Weekly Rental",
+      price: "$1,050",
+      description: "When you need a week of fun.",
+      renewsAt: "Renews at $150/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 38.7%"
+    },
+    {
+      duration: "Monthly Rental",
+      price: "$2,800",
+      description: "When you need a month to explore.",
+      renewsAt: "Renews at $94/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 61.9%"
+    }
+  ];
+
+  // 6-Seater Golf Cart Rental Plans
+  const sixSeaterPlans = [
+    {
+      duration: "Daily Rental",
+      price: "$295",
+      description: "When you just need one day.",
+      renewsAt: "Renews at $295/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: null
+    },
+    {
+      duration: "3 Day Rental",
+      price: "$735",
+      description: "When you need a few days",
+      renewsAt: "Renews at $245/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 16.9%"
+    },
+    {
+      duration: "Weekly Rental",
+      price: "$1,400",
+      description: "When you need a week of fun.",
+      renewsAt: "Renews at $200/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 32.2%"
+    },
+    {
+      duration: "Monthly Rental",
+      price: "$3,500",
+      description: "When you need a month to explore.",
+      renewsAt: "Renews at $116.67/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 60.4%"
+    }
+  ];
+
+  // Utility Golf Cart Rental Plans
+  const utilityPlans = [
+    {
+      duration: "Daily Rental",
+      price: "$245",
+      description: "When you just need one day.",
+      renewsAt: "Renews at $245/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: null
+    },
+    {
+      duration: "3 Day Rental",
+      price: "$685",
+      description: "When you need a few days",
+      renewsAt: "Renews at $228.34/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 6.8%"
+    },
+    {
+      duration: "Weekly Rental",
+      price: "$1,050",
+      description: "When you need a week of fun.",
+      renewsAt: "Renews at $150/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 38.7%"
+    },
+    {
+      duration: "Monthly Rental",
+      price: "$2,800",
+      description: "When you need a month to explore.",
+      renewsAt: "Renews at $94/daily term",
+      deliveryFee: "Delivery Fee $6/mile term",
+      badge: "RECOMMENDED",
+      savings: "SAVE 61.9%"
     }
   ];
 
   const rentalFeatures = [
-    "Street legal with seat belts and safety features",
-    "Fully charged and ready to drive",
-    "Comprehensive insurance coverage included",
-    "24/7 customer support and emergency assistance",
-    "No hidden fees or surprise charges",
-    `Free delivery within ${municipality.name} area`,
-    "Professional maintenance and cleaning",
-    "Flexible pickup and return scheduling",
-    "GPS navigation system available"
+    "Street legal with seat belts",
+    "Fully charged and ready to go",
+    "24/7 customer support",
+    "Flexible pickup and return",
+    "Insurance coverage included",
+    "No hidden fees"
   ];
 
   return (
@@ -166,8 +253,8 @@ const LehighCountyLocationRentalPage = ({
           url: `https://lehighgolfcarts.com/rentals/${municipality.name.toLowerCase()}`,
           serviceName: "Golf Cart Rentals",
           serviceDescription: `Professional golf cart rental services in ${municipality.name} ${municipality.type}, Lehigh County, Pennsylvania`,
-          serviceOffers: rentalPlans.map(plan => ({
-            name: `${plan.duration} Rental`,
+          serviceOffers: fourSeaterPlans.map(plan => ({
+            name: plan.duration,
             price: plan.price,
             description: plan.description
           }))
@@ -213,55 +300,144 @@ const LehighCountyLocationRentalPage = ({
           </div>
         </section>
 
-        {/* Rental Plans */}
+        {/* 4-Seater Golf Cart Rental Plans */}
         <section className="py-16 px-4">
           <div className="container mx-auto max-w-6xl">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
-                {municipality.name} Golf Cart Rental Plans
+                4 Seater Golf Cart Rental Plans
               </h2>
               <p className="text-xl text-gray-600">
-                Choose the perfect rental duration for your {municipality.name} adventure
+                Choose the perfect rental duration for your needs
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
-              {rentalPlans.map((plan, index) => (
-                <Card key={index} className={`relative overflow-hidden transition-all duration-300 hover:shadow-2xl ${
-                  plan.badge === "BEST VALUE" ? "border-orange-500 border-2 transform scale-105" : ""
-                }`}>
+            <div className="grid md:grid-cols-4 gap-6">
+              {fourSeaterPlans.map((plan, index) => (
+                <Card key={index} className="relative overflow-hidden transition-all duration-300 hover:shadow-xl">
                   {plan.badge && (
                     <div className="absolute top-0 right-0 bg-orange-500 text-white px-3 py-1 text-sm font-bold">
                       {plan.badge}
                     </div>
                   )}
                   <CardHeader className="text-center pb-4">
-                    <CardTitle className="text-2xl font-bold text-blue-900">{plan.duration}</CardTitle>
-                    <CardDescription className="text-gray-600">{plan.description}</CardDescription>
+                    <CardTitle className="text-xl font-bold text-blue-900">{plan.duration}</CardTitle>
+                    <CardDescription className="text-gray-600 text-sm">{plan.description}</CardDescription>
                     <div className="mt-4">
-                      <div className="flex items-center justify-center gap-2">
-                        <span className="text-3xl font-bold text-orange-500">{plan.price}</span>
-                        <span className="text-sm text-gray-500 line-through">{plan.originalPrice}</span>
-                      </div>
+                      <div className="text-3xl font-bold text-orange-500 mb-2">{plan.price}</div>
                       {plan.savings && (
-                        <Badge variant="secondary" className="mt-2 bg-green-100 text-green-800">
+                        <Badge variant="secondary" className="mb-2 bg-green-100 text-green-800">
                           {plan.savings}
                         </Badge>
                       )}
+                      <div className="text-xs text-gray-500 space-y-1">
+                        <div>{plan.renewsAt}</div>
+                        <div>{plan.deliveryFee}</div>
+                      </div>
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <ul className="space-y-3 mb-6">
-                      {plan.features.map((feature, featureIndex) => (
-                        <li key={featureIndex} className="flex items-center gap-2">
-                          <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                          <span className="text-sm">{feature}</span>
-                        </li>
-                      ))}
-                    </ul>
                     <Link to="/contact">
-                      <Button className="w-full bg-blue-900 hover:bg-blue-800 text-white">
-                        Rent Now
+                      <Button className="w-full bg-blue-900 hover:bg-blue-800 text-white text-sm">
+                        RESERVE TODAY
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 6-Seater Golf Cart Rental Plans */}
+        <section className="py-16 px-4 bg-gray-50">
+          <div className="container mx-auto max-w-6xl">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                6 Seater Golf Cart Rental Plans
+              </h2>
+              <p className="text-xl text-gray-600">
+                Choose the perfect rental duration for your needs
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-4 gap-6">
+              {sixSeaterPlans.map((plan, index) => (
+                <Card key={index} className="relative overflow-hidden transition-all duration-300 hover:shadow-xl">
+                  {plan.badge && (
+                    <div className="absolute top-0 right-0 bg-orange-500 text-white px-3 py-1 text-sm font-bold">
+                      {plan.badge}
+                    </div>
+                  )}
+                  <CardHeader className="text-center pb-4">
+                    <CardTitle className="text-xl font-bold text-blue-900">{plan.duration}</CardTitle>
+                    <CardDescription className="text-gray-600 text-sm">{plan.description}</CardDescription>
+                    <div className="mt-4">
+                      <div className="text-3xl font-bold text-orange-500 mb-2">{plan.price}</div>
+                      {plan.savings && (
+                        <Badge variant="secondary" className="mb-2 bg-green-100 text-green-800">
+                          {plan.savings}
+                        </Badge>
+                      )}
+                      <div className="text-xs text-gray-500 space-y-1">
+                        <div>{plan.renewsAt}</div>
+                        <div>{plan.deliveryFee}</div>
+                      </div>
+                    </div>
+                  </CardHeader>
+                  <CardContent>
+                    <Link to="/contact">
+                      <Button className="w-full bg-blue-900 hover:bg-blue-800 text-white text-sm">
+                        RESERVE TODAY
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Utility Golf Cart Rental Plans */}
+        <section className="py-16 px-4">
+          <div className="container mx-auto max-w-6xl">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                Utility Golf Cart Rental Plans
+              </h2>
+              <p className="text-xl text-gray-600">
+                Choose the perfect rental duration for your needs
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-4 gap-6">
+              {utilityPlans.map((plan, index) => (
+                <Card key={index} className="relative overflow-hidden transition-all duration-300 hover:shadow-xl">
+                  {plan.badge && (
+                    <div className="absolute top-0 right-0 bg-orange-500 text-white px-3 py-1 text-sm font-bold">
+                      {plan.badge}
+                    </div>
+                  )}
+                  <CardHeader className="text-center pb-4">
+                    <CardTitle className="text-xl font-bold text-blue-900">{plan.duration}</CardTitle>
+                    <CardDescription className="text-gray-600 text-sm">{plan.description}</CardDescription>
+                    <div className="mt-4">
+                      <div className="text-3xl font-bold text-orange-500 mb-2">{plan.price}</div>
+                      {plan.savings && (
+                        <Badge variant="secondary" className="mb-2 bg-green-100 text-green-800">
+                          {plan.savings}
+                        </Badge>
+                      )}
+                      <div className="text-xs text-gray-500 space-y-1">
+                        <div>{plan.renewsAt}</div>
+                        <div>{plan.deliveryFee}</div>
+                      </div>
+                    </div>
+                  </CardHeader>
+                  <CardContent>
+                    <Link to="/contact">
+                      <Button className="w-full bg-blue-900 hover:bg-blue-800 text-white text-sm">
+                        RESERVE TODAY
                       </Button>
                     </Link>
                   </CardContent>
@@ -341,16 +517,13 @@ const LehighCountyLocationRentalPage = ({
           </div>
         </section>
 
-        {/* Features */}
+        {/* Why Choose Our Golf Cart Rentals */}
         <section className="py-16 px-4 bg-gray-50">
           <div className="container mx-auto max-w-6xl">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-blue-900 mb-4">
-                Why Choose Our {municipality.name} Rentals?
+                Why Choose Our Golf Cart Rentals?
               </h2>
-              <p className="text-xl text-gray-600">
-                Professional service with unmatched reliability
-              </p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-8">
@@ -363,6 +536,24 @@ const LehighCountyLocationRentalPage = ({
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Need Help Choosing */}
+        <section className="py-16 px-4 bg-white">
+          <div className="container mx-auto max-w-4xl text-center">
+            <h2 className="text-3xl font-bold text-blue-900 mb-6">
+              Need Help Choosing?
+            </h2>
+            <p className="text-lg text-gray-600 mb-8">
+              Our friendly team is here to help you select the perfect golf cart rental for your needs. 
+              Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
+            </p>
+            <Link to="/contact">
+              <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 text-lg font-semibold">
+                Book Your Rental Today!
+              </Button>
+            </Link>
           </div>
         </section>
 
