@@ -129,6 +129,26 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
   - Location-specific schema for all 24 Lehigh County municipality pages
 - **Town Pages**: Complete coverage of all Lehigh County municipalities with local content, optimized for local search intent
 
+## Recent Changes (January 28, 2025)
+
+### TIGON Golf Carts Pennsylvania Locations Update (January 28, 2025)
+- ✅ **Complete Showroom Page Update**: Updated ShowroomPage.tsx with new TIGON Golf Carts Pennsylvania locations:
+  - TIGON GOLF CARS POCONO PA: 1712 Pennsylvania 940, Pocono Pines, PA 18350 (570-643-0152)
+  - TIGON GOLF CARS SCRANTON-WILKES-BARRE PA: 1225 N Keyser Ave #2, Scranton, PA 18504 (570-344-4443)
+  - TIGON GOLF CARTS PENNSYLVANIA: Statewide service (1-844-844-6638)
+- ✅ **Enhanced Location Cards**: Added comprehensive location information including:
+  - Full addresses, phone numbers, coordinates, and business hours
+  - Google Maps links, Facebook pages, YouTube channels for each location
+  - Review links and website URLs for easy customer access
+  - Responsive grid layout for optimal mobile and desktop viewing
+- ✅ **Complete Contact Page Update**: Updated ContactPage.tsx with TIGON Golf Carts branding:
+  - Updated contact information with all three Pennsylvania locations
+  - Added location-specific phone numbers for Pocono Pines and Scranton locations
+  - Changed email to info@tigongolfcarts.com and website to tigongolfcarts.com
+  - Updated SEO metadata and page titles for TIGON Golf Carts Pennsylvania
+- ✅ **Social Media Integration**: Integrated Facebook and YouTube links where available
+- ✅ **Geographic Targeting**: Updated service areas to reflect Pennsylvania statewide coverage
+
 ## Recent Changes (January 25, 2025)
 
 ### Complete Atlantic County to Lehigh County Rebranding (January 25, 2025)

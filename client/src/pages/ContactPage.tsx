@@ -73,24 +73,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Lehigh County Golf Carts Showroom",
-      value: "Serving Lehigh County, PA - Call for Location",
+      label: "TIGON Golf Carts Pocono PA",
+      value: "1712 Pennsylvania 940, Pocono Pines, PA 18350",
+      phone: "570-643-0152",
+    },
+    {
+      icon: MapPin,
+      label: "TIGON Golf Carts Scranton-Wilkes-Barre PA",
+      value: "1225 N Keyser Ave #2, Scranton, PA 18504",
+      phone: "570-344-4443",
     },
     {
       icon: Phone,
-      label: "Main Line",
+      label: "Pennsylvania Main Line",
       value: "1-844-844-6638",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@lehighgolfcarts.com",
+      value: "info@tigongolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "lehighgolfcarts.com",
-      link: "https://lehighgolfcarts.com",
+      value: "tigongolfcarts.com",
+      link: "https://tigongolfcarts.com",
     },
   ];
 
@@ -103,10 +110,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Lehigh County Golf Carts - Get in Touch for Sales & Service"
-        description="Contact Lehigh County Golf Carts for sales, service, and support. Call 1-844-844-6638. Serving all 24 Lehigh County municipalities in Pennsylvania."
-        keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Lehigh County showroom, golf cart service PA"
-        canonicalUrl="https://lehighgolfcarts.com/contact"
+        title="Contact TIGON Golf Carts Pennsylvania - Sales & Service"
+        description="Contact TIGON Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
+        keywords="contact TIGON golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
+        canonicalUrl="https://tigongolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -114,10 +121,10 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Lehigh County Golf Carts
+          Contact TIGON Golf Carts Pennsylvania
         </h1>
         <p className="text-xl text-gray-600">
-          Get in touch with our team for sales, service, and support throughout Lehigh County, PA
+          Get in touch with our team for sales, service, and support throughout Pennsylvania
         </p>
       </div>
 
@@ -133,8 +140,8 @@ export default function ContactPage() {
                 {contactInfo.map((info, index) => {
                   const Icon = info.icon;
                   return (
-                    <div key={index} className="flex items-center">
-                      <Icon className="w-5 h-5 text-theme-orange mr-3 flex-shrink-0" />
+                    <div key={index} className="flex items-start">
+                      <Icon className="w-5 h-5 text-theme-orange mr-3 flex-shrink-0 mt-0.5" />
                       <div>
                         <div className="text-sm text-gray-500">{info.label}</div>
                         {info.link ? (
@@ -148,6 +155,13 @@ export default function ContactPage() {
                           </a>
                         ) : (
                           <div className="text-gray-900">{info.value}</div>
+                        )}
+                        {info.phone && (
+                          <div className="text-sm text-theme-primary font-medium mt-1">
+                            <a href={`tel:${info.phone}`} className="hover:text-theme-orange transition-colors">
+                              {info.phone}
+                            </a>
+                          </div>
                         )}
                       </div>
                     </div>
