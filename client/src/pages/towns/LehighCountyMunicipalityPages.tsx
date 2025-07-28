@@ -37,8 +37,8 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
 
       <AllSchemas 
         pageType="location"
-        businessData={{
-          name: `Lehigh County Golf Carts - ${municipality.name}`,
+        pageData={{
+          title: pageTitle,
           description: metaDescription,
           url: `https://lehighgolfcarts.com${municipality.url}`,
           serviceName: "Golf Cart Sales & Service",
@@ -216,7 +216,7 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
               </Card>
 
               <div className="text-center">
-                <Link to={`/rentals/${municipality.name.toLowerCase()}`}>
+                <Link to={`/rentals/${municipality.name.toLowerCase().replace(/ /g, '-')}`}>
                   <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white mr-4">
                     Rental Services
                   </Button>
