@@ -360,9 +360,5 @@ export function WhitehallPage() {
 }
 
 export function ZionsvillePage() {
-  return <LehighCountyTownPage townName="Zionsville" townType="Borough" slug="/zionsville-area-golf-carts" />;
-}
-
-export function ZionsvillePage() {
   return <LehighCountyTownPage townName="Zionsville" townType="Borough" slug="/zionsville-borough-golf-carts" />;
 }

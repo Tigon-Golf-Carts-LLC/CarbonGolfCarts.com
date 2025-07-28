@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Award, Target, Heart, Phone, Mail, MapPin, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { ATLANTIC_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/atlanticCountyMunicipalities";
+import { ATLANTIC_COUNTY_MUNICIPALITIES, type Municipality } from "../data/atlanticCountyMunicipalities";
 import heroImage from "@assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png";
 
 export default function NewAboutPage() {
