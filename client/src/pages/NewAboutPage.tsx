@@ -336,7 +336,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@montcogolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@lehighgolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
@@ -361,7 +361,7 @@ export default function NewAboutPage() {
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600">All 62 Montgomery County municipalities plus delivery service</p>
+                  <p className="text-gray-600">All 24 Lehigh County municipalities plus delivery service</p>
                 </CardContent>
               </Card>
             </div>
