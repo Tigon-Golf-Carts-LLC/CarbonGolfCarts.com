@@ -13,23 +13,23 @@ interface VehicleDetailPageProps {
   series: string;
   price: string;
   image: string;
-  
+
   // SEO
   seoTitle: string;
   seoDescription: string;
   seoKeywords: string;
   canonicalUrl: string;
-  
+
   // Specifications
   seats: string;
   range: string;
   topSpeed: string;
   driveType: string;
-  
+
   // Features and Description
   features: string[];
   description: string;
-  
+
   // External Link
   tigoUrl: string;
 }
@@ -121,7 +121,7 @@ export default function VehicleDetailPage({
           ]
         }}
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className={`relative py-20 px-4 bg-gradient-to-r ${brandColors[brand]} text-white overflow-hidden bg-cover bg-center bg-no-repeat`} style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
@@ -147,10 +147,12 @@ export default function VehicleDetailPage({
                   </div>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                    <Phone className="w-5 h-5 mr-2" />
-                    Call 1-844-844-6638
-                  </Button>
+                  <a href="tel:1-844-844-6638">
+                    <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                      <Phone className="w-5 h-5 mr-2" />
+                      Call 1-844-844-6638
+                    </Button>
+                  </a>
                   <Link href="/contact">
                     <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                       Request Quote
@@ -185,7 +187,7 @@ export default function VehicleDetailPage({
                 Technical details and performance specifications
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
               <Card className="text-center">
                 <CardHeader>
@@ -193,21 +195,21 @@ export default function VehicleDetailPage({
                   <p className="text-gray-600">Seating Capacity</p>
                 </CardHeader>
               </Card>
-              
+
               <Card className="text-center">
                 <CardHeader>
                   <CardTitle className="text-theme-orange text-2xl">{range}</CardTitle>
                   <p className="text-gray-600">Driving Range</p>
                 </CardHeader>
               </Card>
-              
+
               <Card className="text-center">
                 <CardHeader>
                   <CardTitle className="text-theme-orange text-2xl">{topSpeed}</CardTitle>
                   <p className="text-gray-600">Top Speed</p>
                 </CardHeader>
               </Card>
-              
+
               <Card className="text-center">
                 <CardHeader>
                   <CardTitle className="text-theme-orange text-2xl">{driveType}</CardTitle>
@@ -229,7 +231,7 @@ export default function VehicleDetailPage({
                 Premium features and capabilities
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {features.map((feature, index) => (
                 <div key={index} className="flex items-center bg-white p-4 rounded-lg shadow">
@@ -274,7 +276,7 @@ export default function VehicleDetailPage({
                 Why Choose Atlantic County Golf Carts?
               </h2>
             </div>
-            
+
             <div className="grid lg:grid-cols-3 gap-8">
               <div className="text-center">
                 <Shield className="w-16 h-16 text-theme-orange mx-auto mb-4" />
@@ -283,7 +285,7 @@ export default function VehicleDetailPage({
                   Professional installation, maintenance, and warranty support for all {brand} vehicles in Atlantic County, New Jersey.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Zap className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold mb-4">Premium Quality</h3>
@@ -291,7 +293,7 @@ export default function VehicleDetailPage({
                   Only the highest quality {brand} vehicles with advanced features and reliable performance for years of enjoyment.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold mb-4">Local Expertise</h3>
@@ -313,10 +315,12 @@ export default function VehicleDetailPage({
               Contact Atlantic County Golf Carts today for pricing, availability, and to schedule your test drive.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Phone className="w-5 h-5 mr-2" />
-                Call 1-844-844-6638
-              </Button>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call 1-844-844-6638
+                </Button>
+              </a>
               <Link href="/contact">
                 <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-theme-primary">
                   Contact Us Today

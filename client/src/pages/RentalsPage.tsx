@@ -164,28 +164,30 @@ export default function RentalsPage() {
                   </Badge>
                   <h3 className="text-xl font-bold mb-2">{plan.title}</h3>
                   <p className="text-gray-600 text-sm mb-4">{plan.description}</p>
-                  
+
                   {plan.savings && (
                     <div className="bg-green-100 border border-green-300 rounded-full px-3 py-1 text-green-700 text-sm font-medium mb-4">
                       {plan.savings}
                     </div>
                   )}
-                  
+
                   <div className="text-4xl font-bold text-theme-primary mb-2">
                     ${plan.price.toLocaleString()}
                   </div>
                   <div className="text-gray-600 text-sm mb-4">{plan.duration}*</div>
-                  
+
                   <div className="text-xs text-gray-500 mb-4">
                     <div>{plan.renewal}*</div>
                     <div>{plan.delivery}*</div>
                   </div>
                 </div>
-                
-                <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-                  <Phone className="w-4 h-4 mr-2" />
-                  RESERVE TODAY
-                </Button>
+
+                <a href="tel:1-844-844-6638">
+                  <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                    <Phone className="w-4 h-4 mr-2" />
+                    RESERVE TODAY
+                  </Button>
+                </a>
               </div>
             ))}
           </div>
@@ -204,7 +206,7 @@ export default function RentalsPage() {
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Why Choose Our Rentals Section */}
         <section className="py-16 px-4 bg-gray-100">
@@ -259,9 +261,11 @@ export default function RentalsPage() {
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
               Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
             </p>
-            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-              Call Now 1-844-844-6638
-            </Button>
+            <a href="tel:1-844-844-6638">
+              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                Call Now 1-844-844-6638
+              </Button>
+            </a>
           </div>
         </section>
 

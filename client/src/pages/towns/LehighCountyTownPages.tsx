@@ -26,6 +26,7 @@ const LehighCountyMunicipalityPage = ({
 }) => {
   const pageTitle = `${municipalityName} Golf Cart Sales & Rentals | Lehigh County Golf Carts`;
   const metaDescription = `Premium golf cart sales, rentals, and service in ${municipalityName}, PA. Serving Lehigh County with EVOLUTION, DENAGO electric golf carts. Free delivery available.`;
+  const businessPhone = "1-844-844-6638";
 
   return (
     <>
@@ -108,7 +109,7 @@ const LehighCountyMunicipalityPage = ({
                     <p className="text-gray-700 leading-relaxed">
                       {description}
                     </p>
-                    
+
                     <div className="grid md:grid-cols-2 gap-6">
                       <div>
                         <h3 className="font-semibold text-blue-900 mb-3 flex items-center">
@@ -122,7 +123,7 @@ const LehighCountyMunicipalityPage = ({
                           <div><strong>State:</strong> Pennsylvania</div>
                         </div>
                       </div>
-                      
+
                       <div>
                         <h3 className="font-semibold text-blue-900 mb-3 flex items-center">
                           <Clock className="h-5 w-5 mr-2 text-orange-500" />
@@ -215,11 +216,11 @@ const LehighCountyMunicipalityPage = ({
                         <p className="text-xs text-gray-600">Email us your questions</p>
                       </div>
                     </div>
-                    <Link to="/contact">
+                    <a href={`tel:${businessPhone}`}>
                       <Button className="w-full bg-blue-900 hover:bg-blue-800">
-                        Get Quote
+                        Call {businessPhone}
                       </Button>
-                    </Link>
+                    </a>
                   </CardContent>
                 </Card>
               </div>

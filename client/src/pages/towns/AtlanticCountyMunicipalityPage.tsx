@@ -71,7 +71,7 @@ export default function AtlanticCountyMunicipalityPage({ municipalityName }: Mun
           ]
         }}
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" 
@@ -90,10 +90,12 @@ export default function AtlanticCountyMunicipalityPage({ municipalityName }: Mun
                   Browse Golf Carts
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white bg-white text-theme-primary hover:bg-gray-100">
-                <Phone className="w-5 h-5 mr-2" />
-                {businessPhone}
-              </Button>
+              <a href={`tel:${businessPhone}`}>
+                <Button size="lg" variant="outline" className="border-white bg-white text-theme-primary hover:bg-gray-100">
+                  <Phone className="w-5 h-5 mr-2" />
+                  {businessPhone}
+                </Button>
+              </a>
             </div>
           </div>
         </section>
@@ -254,10 +256,12 @@ export default function AtlanticCountyMunicipalityPage({ municipalityName }: Mun
                   Contact Us Today
                 </Button>
               </Link>
-              <Button size="lg" variant="outline" className="border-white bg-white text-theme-primary hover:bg-gray-100">
-                <Phone className="w-5 h-5 mr-2" />
-                {businessPhone}
-              </Button>
+              <a href={`tel:${businessPhone}`}>
+                <Button size="lg" variant="outline" className="border-white bg-white text-theme-primary hover:bg-gray-100">
+                  <Phone className="w-5 h-5 mr-2" />
+                  {businessPhone}
+                </Button>
+              </a>
             </div>
           </div>
         </section>

@@ -300,10 +300,12 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
               Contact Montgomery County Golf Carts today for expert consultation and competitive pricing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-                <Phone className="h-5 w-5 mr-2" />
-                Call {businessPhone}
-              </Button>
+              <a href={`tel:${businessPhone}`}>
+                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                  <Phone className="h-5 w-5 mr-2" />
+                  Call {businessPhone}
+                </Button>
+              </a>
               <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600">
                 <Link href="/contact">Get Free Quote</Link>
               </Button>

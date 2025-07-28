@@ -147,10 +147,12 @@ function CommunityRentalPage({
           <p>{plan.renewal}</p>
           <p>{plan.delivery}</p>
         </div>
-        <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-          <Phone className="w-4 h-4 mr-2" />
-          Call 1-844-844-6638
-        </Button>
+        <a href="tel:1-844-844-6638">
+          <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+            <Phone className="w-4 h-4 mr-2" />
+            Call 1-844-844-6638
+          </Button>
+        </a>
       </CardContent>
     </Card>
   );
@@ -190,7 +192,7 @@ function CommunityRentalPage({
         municipalityType="Township"
         pageType="rental"
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Breadcrumb */}
         <div className="bg-white border-b border-gray-200">
@@ -219,12 +221,12 @@ function CommunityRentalPage({
               Choose from our flexible daily, weekly, and monthly rental options.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Link href="tel:1-844-844-6638" className="flex items-center gap-2">
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="h-5 w-5" />
                   Call 1-844-844-6638
-                </Link>
-              </Button>
+                </Button>
+              </a>
               <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100 border-white">
                 <Link href="/inventory" className="flex items-center gap-2">
                   <Battery className="h-5 w-5" />
@@ -291,14 +293,14 @@ function CommunityRentalPage({
                 <p className="text-gray-600 mb-4">Speak with our rental specialists</p>
                 <div className="flex flex-col md:flex-row justify-center items-center gap-4">
                   <span className="text-2xl font-bold text-theme-orange">1-844-844-6638</span>
-                  <Link href="tel:1-844-844-6638">
+                  <a href="tel:1-844-844-6638">
                     <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                       Call Now
                     </Button>
-                  </Link>
+                  </a>
                 </div>
               </div>
-              
+
               <div className="bg-white p-8 rounded-lg shadow-md">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Email Us</h3>
                 <p className="text-gray-600 mb-4">Get rental information and quotes</p>

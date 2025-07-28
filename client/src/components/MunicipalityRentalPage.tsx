@@ -26,6 +26,7 @@ export default function MunicipalityRentalPage({
     "Street legal with seat belts and safety features",
     "Flexible pickup and return scheduling",
     "Fully charged and ready to drive",
+    "Fully charged and ready to drive",
     "Comprehensive insurance coverage included",
     "24/7 customer support and emergency assistance",
     "No hidden fees or surprise charges",
@@ -189,13 +190,17 @@ export default function MunicipalityRentalPage({
           <p>{plan.renewal}</p>
           <p>{plan.delivery}</p>
         </div>
-        <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-          <Phone className="w-4 h-4 mr-2" />
-          Call 1-844-844-6638
-        </Button>
+        <a href="tel:1-844-844-6638">
+          <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+            <Phone className="w-4 h-4 mr-2" />
+            Call 1-844-844-6638
+          </Button>
+        </a>
       </CardContent>
     </Card>
   );
+
+  const businessPhone = "1-844-844-6638";
 
   return (
     <>
@@ -212,7 +217,7 @@ export default function MunicipalityRentalPage({
         municipalityType={municipalityType as 'Borough' | 'Township'}
         pageType="rental"
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="bg-gradient-to-r from-theme-primary to-blue-700 text-white py-16">
@@ -225,10 +230,10 @@ export default function MunicipalityRentalPage({
               Street legal, fully insured, and ready for adventure.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href={`tel:${businessPhone}`}>
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white shadow-lg">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call Now: 1-844-844-6638
+                  Call Now: {businessPhone}
                 </Button>
               </a>
               <Link href="/contact">
@@ -418,10 +423,10 @@ export default function MunicipalityRentalPage({
                 <div className="space-y-4">
                   <div className="text-center">
                     <p className="text-gray-600 mb-4">Call us now for instant quotes and availability</p>
-                    <a href="tel:1-844-844-6638">
+                    <a href={`tel:${businessPhone}`}>
                       <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full">
                         <Phone className="w-5 h-5 mr-2" />
-                        Call 1-844-844-6638
+                        Call {businessPhone}
                       </Button>
                     </a>
                   </div>
@@ -449,10 +454,10 @@ export default function MunicipalityRentalPage({
               Join hundreds of satisfied customers who trust Berks County Golf Carts for their rental needs in {fullLocationName}.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href={`tel:${businessPhone}`}>
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call {businessPhone}
                 </Button>
               </a>
               <Link href="/contact">

@@ -144,7 +144,7 @@ export default function DenagoPage() {
         ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
         ogType="product.group"
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 bg-gradient-to-r from-gray-900 to-gray-700 text-white overflow-hidden">
@@ -165,10 +165,12 @@ export default function DenagoPage() {
               technology with rugged durability for unmatched adventure capability in Atlantic County, New Jersey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Phone className="w-5 h-5 mr-2" />
-                Call 1-844-844-6638
-              </Button>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call 1-844-844-6638
+                </Button>
+              </a>
               <Link href="/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View DENAGO Models
@@ -227,7 +229,7 @@ export default function DenagoPage() {
                 Discover the complete lineup of DENAGO electric vehicles available in Bucks County
               </p>
             </div>
-            
+
             <div className="grid lg:grid-cols-3 gap-8">
               {denagoSeries.map((series, index) => (
                 <Card key={index} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
@@ -283,7 +285,7 @@ export default function DenagoPage() {
                 Explore all 6 DENAGO electric vehicle models available in Atlantic County
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {allDenagoVehicles.map((vehicle, index) => (
                 <Card key={index} className="overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
@@ -375,7 +377,7 @@ export default function DenagoPage() {
                 Why Choose DENAGO in Atlantic County?
               </h2>
             </div>
-            
+
             <div className="grid lg:grid-cols-3 gap-8">
               <div className="text-center">
                 <Shield className="w-16 h-16 text-theme-orange mx-auto mb-4" />
@@ -385,7 +387,7 @@ export default function DenagoPage() {
                   military-grade components and weather-resistant construction.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Zap className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Advanced Technology</h3>
@@ -394,7 +396,7 @@ export default function DenagoPage() {
                   superior performance and extended range for your adventures.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Local Service</h3>
@@ -418,10 +420,12 @@ export default function DenagoPage() {
               about DENAGO's revolutionary electric vehicle technology.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Phone className="w-5 h-5 mr-2" />
-                Call 1-844-844-6638
-              </Button>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call 1-844-844-6638
+                </Button>
+              </a>
               <Link href="/contact">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
                   Schedule Test Drive

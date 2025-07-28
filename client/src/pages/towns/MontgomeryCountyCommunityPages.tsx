@@ -43,7 +43,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
         municipalityType="Township"
         pageType="location"
       />
-      
+
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
         {/* Breadcrumb */}
         <div className="bg-white border-b border-gray-200">
@@ -78,12 +78,12 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                   Browse Golf Carts
                 </Link>
               </Button>
-              <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100 border-white">
-                <Link href={`/${communityName.toLowerCase().replace(/\s+/g, '-')}-rentals`} className="flex items-center gap-2">
-                  <Phone className="h-5 w-5" />
-                  Rental Services
-                </Link>
-              </Button>
+              <a href={`tel:${businessPhone}`}>
+                <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                  <Phone className="h-5 w-5 mr-2" />
+                  Call {businessPhone}
+                </Button>
+              </a>
             </div>
           </div>
         </section>
@@ -119,7 +119,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                   <Link href="/about">Learn More About Us</Link>
                 </Button>
               </div>
-              
+
               <div className="relative">
                 <div className="rounded-lg overflow-hidden shadow-lg">
                   <iframe 
@@ -148,7 +148,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                 Professional golf cart solutions with expert service and support
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-3 gap-8">
               <div className="bg-white p-8 rounded-lg shadow-sm text-center">
                 <Battery className="w-12 h-12 text-theme-orange mx-auto mb-4" />
@@ -160,7 +160,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                   <Link href="/inventory">Browse Inventory</Link>
                 </Button>
               </div>
-              
+
               <div className="bg-white p-8 rounded-lg shadow-sm text-center">
                 <Wrench className="w-12 h-12 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-4 text-gray-900">Service</h3>
@@ -171,7 +171,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                   <Link href="/services">Learn More</Link>
                 </Button>
               </div>
-              
+
               <div className="bg-white p-8 rounded-lg shadow-sm text-center">
                 <Calendar className="w-12 h-12 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-4 text-gray-900">Rentals</h3>
@@ -195,7 +195,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
             <p className="text-xl text-gray-600 mb-12">
               Contact us today for personalized service and expert advice
             </p>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
               <div className="bg-gray-50 p-6 rounded-lg text-center">
                 <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
@@ -203,7 +203,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                 <p className="text-sm text-gray-600 mb-2">2333 Bethlehem Pike, Hatfield, PA 19440</p>
                 <p className="text-theme-orange font-semibold">(215) 595-8736</p>
               </div>
-              
+
               <div className="bg-gray-50 p-6 rounded-lg text-center">
                 <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
                 <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Poconos</h3>

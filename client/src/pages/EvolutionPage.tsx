@@ -232,7 +232,7 @@ export default function EvolutionPage() {
         ogImage="/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg"
         ogType="product.group"
       />
-      
+
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 bg-gradient-to-r from-blue-900 to-blue-700 text-white overflow-hidden">
@@ -253,10 +253,12 @@ export default function EvolutionPage() {
               premium quality, innovative design, and reliable performance for Atlantic County, New Jersey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Phone className="w-5 h-5 mr-2" />
-                Call 1-844-844-6638
-              </Button>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call 1-844-844-6638
+                </Button>
+              </a>
               <Link href="/inventory">
                 <Button size="lg" variant="outline" className="bg-white text-gray-900 border-white hover:bg-gray-100">
                   View EVOLUTION Models
@@ -315,7 +317,7 @@ export default function EvolutionPage() {
                 Discover the full range of EVOLUTION electric vehicles available in Atlantic County
               </p>
             </div>
-            
+
             <div className="grid lg:grid-cols-3 xl:grid-cols-4 gap-6">
               {evolutionSeries.map((series, index) => (
                 <Card key={index} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow h-full">
@@ -381,7 +383,7 @@ export default function EvolutionPage() {
                 Explore all 6 EVOLUTION electric vehicle models available in Atlantic County
               </p>
             </div>
-            
+
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {allEvolutionVehicles.map((vehicle, index) => (
                 <Card key={index} className="overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
@@ -455,7 +457,7 @@ export default function EvolutionPage() {
                 Why Choose EVOLUTION in Atlantic County?
               </h2>
             </div>
-            
+
             <div className="grid lg:grid-cols-4 gap-8">
               <div className="text-center">
                 <Award className="w-16 h-16 text-theme-orange mx-auto mb-4" />
@@ -465,7 +467,7 @@ export default function EvolutionPage() {
                   control and premium components for lasting performance.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Zap className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Advanced Features</h3>
@@ -474,7 +476,7 @@ export default function EvolutionPage() {
                   innovative features that enhance comfort and functionality.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <Shield className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Reliable Performance</h3>
@@ -483,7 +485,7 @@ export default function EvolutionPage() {
                   for years of reliable service in New Jersey's varied conditions.
                 </p>
               </div>
-              
+
               <div className="text-center">
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Local Support</h3>
@@ -507,10 +509,12 @@ export default function EvolutionPage() {
               and find the perfect electric vehicle for your needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                <Phone className="w-5 h-5 mr-2" />
-                Call 1-844-844-6638
-              </Button>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call 1-844-844-6638
+                </Button>
+              </a>
               <Link href="/contact">
                 <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900">
                   Schedule Test Drive
