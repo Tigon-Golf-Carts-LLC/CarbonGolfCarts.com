@@ -55,7 +55,7 @@ export default function ShowroomPage() {
         description="Visit our TIGON Golf Carts showrooms in Pocono Pines and Scranton PA. Complete DENAGO and EVOLUTION golf cart lineup with expert service and support."
         keywords="golf cart showroom Pennsylvania, TIGON golf carts, golf cart dealership Pocono Pines, golf cart sales Scranton, DENAGO EVOLUTION showroom"
         canonicalUrl="https://tigongolfcarts.com/showroom"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">
