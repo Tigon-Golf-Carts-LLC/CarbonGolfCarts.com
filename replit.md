@@ -131,6 +131,17 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
 
 ## Recent Changes (January 28, 2025)
 
+### Complete Vehicle Inventory Update (January 28, 2025)
+- ✅ **All 37 Vehicles Added**: Updated complete vehicle inventory with correct TIGON Golf Carts pricing:
+  - **6 DENAGO models**: EV CITY ($15,000), EV NOMAD ($8,495), EV NOMAD XL ($8,495), EV ROVER XL ($9,995), EV ROVER XL6 ($11,995), EV ROVER XXL ($11,995)
+  - **31 EVOLUTION models**: Including all Carrier, Classic, D3, D5 Maverick, D5 Ranger, D6 Max, Forester, and Turfman series with accurate pricing
+- ✅ **External Links Integration**: Added externalUrl field to vehicle schema and data:
+  - All vehicles now link to their respective TIGON Golf Carts product pages
+  - Schema updated to support external URL field for proper product linking
+- ✅ **Price Accuracy**: All vehicle prices match the official TIGON Golf Carts pricing sheet exactly
+- ✅ **API Verification**: Confirmed all 37 vehicles are properly served through /api/vehicles endpoint
+- ✅ **Schema Compliance**: Updated shared/schema.ts to include externalUrl field for vehicle data structure
+
 ### TIGON Golf Carts Pennsylvania Locations Update (January 28, 2025)
 - ✅ **Complete Showroom Page Update**: Updated ShowroomPage.tsx with new TIGON Golf Carts Pennsylvania locations:
   - TIGON GOLF CARS POCONO PA: 1712 Pennsylvania 940, Pocono Pines, PA 18350 (570-643-0152)

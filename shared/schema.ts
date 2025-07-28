@@ -9,6 +9,7 @@ export const vehicleSchema = z.object({
   price: z.number(),
   description: z.string(),
   images: z.array(z.string()),
+  externalUrl: z.string().optional(),
   specifications: z.object({
     topSpeed: z.string(),
     range: z.string(),
