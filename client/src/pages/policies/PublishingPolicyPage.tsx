@@ -160,11 +160,11 @@ export default function PublishingPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Content Team</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Content and Marketing Department</strong></p>
-                <p className="mb-2">Atlantic County Golf Carts</p>
-                <p className="mb-2">Email: info@AtlanticCountyGolfCarts.com</p>
+                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">For content corrections or suggestions</p>
-                <p className="mb-2">Website: AtlanticCountyGolfCarts.com</p>
+                <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Response time: 24-48 hours for content inquiries</p>
               </div>
             </div>

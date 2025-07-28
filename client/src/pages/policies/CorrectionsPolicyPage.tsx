@@ -188,12 +188,11 @@ export default function CorrectionsPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Corrections Department</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Corrections and Content Accuracy Team</strong></p>
-                <p className="mb-2">Berks County Golf Carts</p>
-                <p className="mb-2">Email: info@berksgolfcarts.com (Subject: Correction Request)</p>
+                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Email: info@lehighgolfcarts.com (Subject: Correction Request)</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
-                <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
-                <p className="mb-2">Website: berksgolfcarts.com</p>
+                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Website: lehighgolfcarts.com</p>
                 <p>Thank you for helping us maintain accuracy!</p>
               </div>
             </div>

@@ -89,8 +89,7 @@ export default function TermsConditionsPage() {
                 <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
                 <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">TIGON Golf Carts Pocono Pines: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
-                <p className="mb-2">TIGON Golf Carts Scranton-Wilkes-Barre: 1225 N Keyser Ave #2, Scranton, PA 18504 | (570) 344-4443</p>
+                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p>Website: lehighgolfcarts.com</p>
               </div>
             </div>
