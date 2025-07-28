@@ -1,10 +1,10 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Users, Award, MapPin, Clock, Heart, Target } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import AllSchemas from "@/components/schema/AllSchemas";
-
 
 export default function AboutPage() {
   const teamMembers = [
@@ -41,8 +41,8 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Lehigh County Golf Carts - Premier Golf Cart Dealership Since 2010"
-        description="Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        title="About Lehigh County Golf Carts - Premier Golf Cart Dealership Since 2008"
+        description="Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
         keywords="about Lehigh County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://lehighgolfcarts.com/about"
       />
@@ -50,7 +50,7 @@ export default function AboutPage() {
         pageType="about" 
         pageData={{
           title: "About Lehigh County Golf Carts",
-          description: "Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2010. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          description: "Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
           url: "https://lehighgolfcarts.com/about",
           breadcrumbs: [
             { name: "Home", url: "https://lehighgolfcarts.com/" },
@@ -78,17 +78,26 @@ export default function AboutPage() {
           ]
         }}
       />
+      
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_8elKPzmBTsyxj7iHgPaXpg_gCWvAKP5Rm65AC6RGdU8FA_1753302323501.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
-
-<h1 className="text-5xl font-bold mb-6">
-              About Lehigh County Golf Carts
-            </h1>
-            <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Your trusted partner for premium electric golf carts throughout Lehigh County, Pennsylvania. 
-              Serving communities with excellence since 2008.
-            </p>
+          <h1 className="text-5xl font-bold mb-6">
+            About Lehigh County Golf Carts
+          </h1>
+          <p className="text-xl mb-8 max-w-3xl mx-auto">
+            Since 2008, we've been Lehigh County's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all 24 municipalities 
+            across eastern Pennsylvania with pride and professionalism.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              Contact Our Team
+            </Button>
+            <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
+              View Our Inventory
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -209,7 +218,7 @@ export default function AboutPage() {
                   </div>
                   <CardTitle className="text-xl">{member.name}</CardTitle>
                   <div className="text-blue-600 font-semibold">{member.role}</div>
-                  <div className="text-sm text-gray-500">{member.experience}</div
+                  <div className="text-sm text-gray-500">{member.experience}</div>
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">{member.description}</p>
@@ -246,7 +255,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">About Lehigh County Golf Carts</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Lehigh County</h2>
               <p className="text-lg text-gray-600 mb-6">
                 From our locations serving Lehigh County and beyond, we proudly serve customers throughout 
                 the Lehigh Valley. Our commitment to quality service extends across our 

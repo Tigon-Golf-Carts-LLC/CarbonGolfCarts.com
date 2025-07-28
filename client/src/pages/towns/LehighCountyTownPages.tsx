@@ -362,3 +362,9 @@ export function WhitehallPage() {
 export function ZionsvillePage() {
   return <LehighCountyTownPage townName="Zionsville" townType="Borough" slug="/zionsville-borough-golf-carts" />;
 }
+
+export { AlburtisPage, AllentownPage, BreinigsvillePage, CatasauquaPage, CenterValleyPage, 
+  CoopersburgPage, CoplayPage, EastTexasPage, EmmausPage, FogelsvillePage, 
+  GermansvillePage, LaurysStationPage, LimeportPage, MacungiePage, NeffsPage, 
+  NewTripoliPage, OldZionsvillePage, OrefieldPage, SchnecksvillePage, SlatedalePage, 
+  SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage };
