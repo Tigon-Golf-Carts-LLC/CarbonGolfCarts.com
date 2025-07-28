@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Award, Target, Heart, Phone, Mail, MapPin, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { ATLANTIC_COUNTY_MUNICIPALITIES, type Municipality } from "../data/atlanticCountyMunicipalities";
+import { LEHIGH_COUNTY_MUNICIPALITIES, type Municipality } from "../data/lehighCountyMunicipalities";
 import heroImage from "@assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png";
 
 export default function NewAboutPage() {
@@ -13,7 +13,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing Atlantic County with the best golf cart experience."
+      description: "Passionate about providing Lehigh County with the best golf cart experience."
     },
     {
       name: "Sarah Martinez",
@@ -49,7 +49,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve Atlantic County with personalized, community-focused service."
+      description: "Proud to serve Lehigh County with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -61,10 +61,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Atlantic County Golf Carts - Your Premier Golf Cart Dealer"
-        description="Learn about Atlantic County Golf Carts, New Jersey's trusted golf cart dealer serving all 27 municipalities with premium DENAGO and EVOLUTION vehicles since 2010."
-        keywords="Atlantic County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/about"
+        title="About Lehigh County Golf Carts - Your Premier Golf Cart Dealer"
+        description="Learn about Lehigh County Golf Carts, Pennsylvania's trusted golf cart dealer serving all municipalities with premium DENAGO and EVOLUTION vehicles since 2010."
+        keywords="Lehigh County golf carts, about us, golf cart dealer Pennsylvania, DENAGO dealer, EVOLUTION dealer"
+        canonicalUrl="https://lehighgolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -75,12 +75,12 @@ export default function NewAboutPage() {
                  style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Atlantic County Golf Carts
+              About Lehigh County Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Atlantic County's premier destination for premium golf carts, 
-              exceptional service, and unmatched customer care. Serving all 27 municipalities 
-              across southern New Jersey with pride and professionalism.
+              Since 2010, we've been Lehigh County's premier destination for premium golf carts, 
+              exceptional service, and unmatched customer care. Serving all municipalities 
+              across eastern Pennsylvania with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -105,24 +105,24 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Atlantic County, New Jersey, Atlantic County Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout southern New Jersey's 
-                    most vibrant coastal county.
+                    Founded in 2010 in Lehigh County, Pennsylvania, Lehigh County Golf Carts began with a simple mission: 
+                    to provide high-quality golf carts and exceptional service to customers throughout eastern Pennsylvania's 
+                    most vibrant and historic county.
                   </p>
                   <p>
-                    Atlantic County stands as one of New Jersey's most dynamic and diverse regions, encompassing 
-                    everything from the world-famous Atlantic City Boardwalk to the charming historic town of Hammonton, from the 
-                    pristine beaches of Brigantine and Longport to the family-friendly communities of Egg Harbor Township and Northfield.
+                    Lehigh County stands as one of Pennsylvania's most dynamic and diverse regions, encompassing 
+                    everything from the bustling city of Allentown to the charming borough of Emmaus, from the 
+                    scenic rolling hills of Upper Macungie to the family-friendly communities of Coopersburg and Macungie.
                   </p>
                   <p>
-                    Our county holds a special place in American leisure history as the birthplace of the modern casino resort industry and 
-                    home to Atlantic City's iconic Steel Pier and Boardwalk. Today, Atlantic County is equally 
-                    renowned for its championship golf courses, luxury beachfront resorts, and thriving businesses that appreciate 
+                    Our county holds a special place in American history as part of the Pennsylvania Dutch region and 
+                    home to the Lehigh Valley's rich industrial heritage. Today, Lehigh County is equally 
+                    renowned for its championship golf courses, beautiful residential communities, and thriving businesses that appreciate 
                     premium recreational vehicles.
                   </p>
                   <p>
-                    With Atlantic City's revitalized entertainment district, proximity to the Garden State Parkway and Atlantic City 
-                    International Airport, and some of South Jersey's most beautiful coastal communities, Atlantic County attracts residents who 
+                    With Allentown's revitalized downtown district, proximity to major highways including I-78 and Route 222, 
+                    and some of Eastern Pennsylvania's most beautiful suburban communities, Lehigh County attracts residents who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
@@ -236,48 +236,48 @@ export default function NewAboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Service Area</h2>
-              <p className="text-lg text-gray-600">Proudly serving all of Atlantic County, New Jersey</p>
+              <p className="text-lg text-gray-600">Proudly serving all of Lehigh County, Pennsylvania</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 mb-12">
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Northern Atlantic County</CardTitle>
+                  <CardTitle>Northern Lehigh County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Hammonton, Buena, Cologne, Newtonville, and inland communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">North Whitehall, Slatington, Lynn Township, and northern communities</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Central Atlantic County</CardTitle>
+                  <CardTitle>Central Lehigh County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Egg Harbor Township, Pleasantville, Northfield, Mays Landing, and central areas</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Allentown, Bethlehem, Emmaus, Macungie, and central townships</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Coastal Atlantic County</CardTitle>
+                  <CardTitle>Southern Lehigh County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Atlantic City, Brigantine, Margate City, Ventnor City, Longport, and coastal communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Upper Saucon, Lower Milford, Coopersburg, and southern townships</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <h3 className="text-2xl font-bold text-center mb-6">Complete Atlantic County Coverage</h3>
+              <h3 className="text-2xl font-bold text-center mb-6">Complete Lehigh County Coverage</h3>
               <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 text-sm text-gray-600">
-                {ATLANTIC_COUNTY_MUNICIPALITIES.map((municipality: Municipality, index: number) => (
+                {LEHIGH_COUNTY_MUNICIPALITIES.map((municipality: Municipality, index: number) => (
                   <div key={index} className="text-center py-2">
                     <Link href={municipality.url}>
                       <span className="text-theme-orange font-medium hover:text-orange-600 cursor-pointer transition-colors">
@@ -295,7 +295,7 @@ export default function NewAboutPage() {
         <section className="py-16 bg-theme-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
-              Ready to Experience the Montgomery County Golf Carts Difference?
+              Ready to Experience the Lehigh County Golf Carts Difference?
             </h2>
             <p className="text-xl mb-8">
               Join thousands of satisfied customers who trust us for their golf cart needs.
