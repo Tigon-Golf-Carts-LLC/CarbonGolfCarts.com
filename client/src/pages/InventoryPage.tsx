@@ -47,26 +47,50 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://AtlanticCountyGolfCarts.com" },
-    { name: "Inventory", url: "https://AtlanticCountyGolfCarts.com/inventory" }
+    { name: "Home", url: "https://lehighgolfcarts.com" },
+    { name: "Inventory", url: "https://lehighgolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Atlantic County Golf Carts | New Electric Golf Carts NJ"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Atlantic County, New Jersey with expert service."
-        keywords="golf cart inventory Atlantic County NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/inventory"
+        title="Golf Cart Inventory - Lehigh County Golf Carts | New Electric Golf Carts PA"
+        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lehigh County, Pennsylvania with expert service."
+        keywords="golf cart inventory Lehigh County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
+        canonicalUrl="https://lehighgolfcarts.com/inventory"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Atlantic County Golf Carts",
-          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Atlantic County, New Jersey with expert service.",
-          url: "https://AtlanticCountyGolfCarts.com/inventory",
+          title: "Golf Cart Inventory - Lehigh County Golf Carts",
+          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lehigh County, Pennsylvania with expert service.",
+          url: "https://lehighgolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
+          collectionItems: vehicles?.map(vehicle => ({
+            name: vehicle.name,
+            url: `https://lehighgolfcarts.com/vehicle/${vehicle.id}`,
+            description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
+            image: vehicle.images[0]
+          })) || [],
+          faqs: [
+            {
+              question: "What brands of golf carts do you carry?",
+              answer: "We carry premium electric golf carts from DENAGO and EVOLUTION, featuring the latest technology and reliable performance."
+            },
+            {
+              question: "Do you have financing options available?",
+              answer: "Yes, we offer competitive financing options with flexible terms to help you purchase your ideal golf cart."
+            },
+            {
+              question: "What is the warranty on new golf carts?",
+              answer: "All new golf carts come with manufacturer warranty coverage. Specific terms vary by brand and model."
+            },
+            {
+              question: "Can I schedule a test drive?",
+              answer: "Absolutely! Contact us to schedule a test drive and experience any golf cart in our inventory."
+            }
+          ],
           reviews: [
             {
               author: "Jennifer Martinez",
