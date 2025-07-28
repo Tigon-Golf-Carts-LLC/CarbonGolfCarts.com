@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              Atlantic County's premier golf cart dealership serving customers across 
+              Lehigh County's premier golf cart dealership serving customers across 
               the region with quality carts and expert service.
             </p>
           </div>
@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="md:hidden">
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
-              <p className="text-gray-600 text-sm">Email: info@AtlanticCountyGolfCarts.com</p>
+              <p className="text-gray-600 text-sm">Email: info@LehighCountyGolfCarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                Atlantic County's premier golf cart dealership serving customers across 
+                Lehigh County's premier golf cart dealership serving customers across 
                 the region with quality carts and expert service.
               </p>
             </div>
@@ -126,7 +126,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: 1-844-844-6638</p>
-                <p className="text-gray-600 text-sm">Email: info@AtlanticCountyGolfCarts.com</p>
+                <p className="text-gray-600 text-sm">Email: info@LehighCountyGolfCarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Atlantic County Golf Carts. All rights reserved. | 
+              © 2025 Lehigh County Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Atlantic County Golf Carts - Serving all 27 Atlantic County municipalities with premium golf carts and exceptional service.
+              Lehigh County Golf Carts - Serving all 27 Atlantic County municipalities with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

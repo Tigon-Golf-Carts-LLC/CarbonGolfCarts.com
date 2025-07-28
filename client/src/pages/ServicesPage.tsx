@@ -85,23 +85,23 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Atlantic County Golf Cart Services - Expert Maintenance & Repair in NJ"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Atlantic County NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/services"
+        title="Lehigh County Golf Cart Services - Expert Maintenance & Repair in NJ"
+        description="Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey. Certified technicians, quality parts, and comprehensive care."
+        keywords="golf cart service Lehigh County NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://LehighCountyGolfCarts.com/services"
       />
       <AllSchemas 
         pageType="services" 
         pageData={{
-          title: "Atlantic County Golf Cart Services",
-          description: "Professional golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey. Certified technicians, quality parts, and comprehensive care.",
-          url: "https://AtlanticCountyGolfCarts.com/services",
+          title: "Lehigh County Golf Cart Services",
+          description: "Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey. Certified technicians, quality parts, and comprehensive care.",
+          url: "https://LehighCountyGolfCarts.com/services",
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "Services", url: "https://AtlanticCountyGolfCarts.com/services" }
+            { name: "Home", url: "https://LehighCountyGolfCarts.com/" },
+            { name: "Services", url: "https://LehighCountyGolfCarts.com/services" }
           ],
           serviceName: "Golf Cart Services",
-          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Atlantic County, New Jersey",
+          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey",
           serviceOffers: [
             { price: "Contact for pricing", description: "Maintenance & Repair Services" },
             { price: "Contact for pricing", description: "Battery Service & Replacement" },
@@ -114,11 +114,12 @@ export default function ServicesPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">Atlantic County Golf Cart Services</h1>
-          <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Expert maintenance, repair, and customization services to keep your golf cart 
-            running perfectly and looking great throughout Atlantic County, NJ.
-          </p>
+          <h1 className="text-5xl font-bold mb-6">
+              Golf Cart Services in Lehigh County
+            </h1>
+            <p className="text-xl mb-8 max-w-3xl mx-auto">
+              Professional maintenance, repair, and customization services for all golf cart brands throughout Lehigh County, Pennsylvania.
+            </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service
           </Button>
@@ -215,7 +216,7 @@ export default function ServicesPage() {
           <p className="text-xl text-gray-600 mb-8">
             We proudly serve customers throughout Montgomery County and surrounding areas
           </p>
-          
+
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
             {[
               "King of Prussia", "Lansdale", "Norristown", "Pottstown",

@@ -9,7 +9,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Atlantic County Golf Carts",
+      "name": "Lehigh County Golf Carts",
       "description": "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
       "url": "https://AtlanticCountyGolfCarts.com",
       "logo": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
@@ -19,9 +19,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Atlantic City",
-        "addressRegion": "NJ",
-        "postalCode": "19406",
+        "addressLocality": "Lehigh County",
+        "addressRegion": "PA",
+        "postalCode": "18101",
         "addressCountry": "US"
       },
       "geo": {
@@ -107,7 +107,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
 
     // Add page-specific schema
     let structuredData = baseStructuredData;
-    
+
     if (pageType === "about") {
       structuredData = {
         ...baseStructuredData,
@@ -132,11 +132,11 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Montgomery County Golf Carts"
+          "name": "Lehigh County Golf Carts"
         }
       } as any;
     }
-    
+
     const existingScript = document.querySelector('script[type="application/ld+json"][data-organization]');
     if (existingScript) {
       existingScript.textContent = JSON.stringify(structuredData);

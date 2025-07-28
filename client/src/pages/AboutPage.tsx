@@ -81,11 +81,14 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_8elKPzmBTsyxj7iHgPaXpg_gCWvAKP5Rm65AC6RGdU8FA_1753302323501.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-5xl font-bold mb-6">About Lehigh County Golf Carts</h1>
-          <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Lehigh County's premier golf cart dealership, serving eastern Pennsylvania 
-            and dedicated to providing exceptional service since 2010.
-          </p>
+          
+<h1 className="text-5xl font-bold mb-6">
+              About Lehigh County Golf Carts
+            </h1>
+            <p className="text-xl mb-8 max-w-3xl mx-auto">
+              Your trusted partner for premium electric golf carts throughout Lehigh County, Pennsylvania. 
+              Serving communities with excellence since 2008.
+            </p>
         </div>
       </section>
 
@@ -206,7 +209,7 @@ export default function AboutPage() {
                   </div>
                   <CardTitle className="text-xl">{member.name}</CardTitle>
                   <div className="text-blue-600 font-semibold">{member.role}</div>
-                  <div className="text-sm text-gray-500">{member.experience}</div>
+                  <div className="text-sm text-gray-500">{member.experience}</div
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-600">{member.description}</p>
@@ -271,7 +274,7 @@ export default function AboutPage() {
                 Contact Us Today
               </Button>
             </div>
-            
+
             {/* Google Maps Embed */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
@@ -286,7 +289,7 @@ export default function AboutPage() {
               />
             </div>
           </div>
-          
+
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
             <h3 className="text-xl font-semibold mb-4 text-center">Lehigh County Municipalities We Serve</h3>

@@ -37,7 +37,7 @@ export default function Navigation() {
             </div>
             <Link href="/">
               <div className="cursor-pointer">
-                <div className="text-lg font-bold text-theme-primary">ATLANTIC COUNTY</div>
+                <div className="text-lg font-bold text-theme-primary">LEHIGH COUNTY</div>
                 <div className="text-lg font-bold text-theme-primary -mt-1">GOLF CARTS</div>
               </div>
             </Link>
@@ -60,7 +60,7 @@ export default function Navigation() {
                 </Link>
               ))}
             </div>
-            
+
             <div className="flex items-center space-x-4">
               <a href="tel:1-844-844-6638">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium">

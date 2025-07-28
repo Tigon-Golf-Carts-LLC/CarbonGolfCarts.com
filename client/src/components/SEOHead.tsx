@@ -22,7 +22,7 @@ export default function SEOHead({
   useEffect(() => {
     // Set page title
     document.title = title;
-    
+
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
@@ -33,7 +33,7 @@ export default function SEOHead({
       meta.content = description;
       document.head.appendChild(meta);
     }
-    
+
     // Update meta keywords
     const metaKeywords = document.querySelector('meta[name="keywords"]');
     if (metaKeywords) {
@@ -44,7 +44,7 @@ export default function SEOHead({
       meta.content = keywords;
       document.head.appendChild(meta);
     }
-    
+
     // Set canonical URL
     if (canonicalUrl) {
       const canonicalLink = document.querySelector('link[rel="canonical"]');
@@ -57,7 +57,7 @@ export default function SEOHead({
         document.head.appendChild(link);
       }
     }
-    
+
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
@@ -69,7 +69,7 @@ export default function SEOHead({
       favicon.href = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png";
       document.head.appendChild(favicon);
     }
-    
+
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
@@ -80,7 +80,7 @@ export default function SEOHead({
       appleIcon.href = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png";
       document.head.appendChild(appleIcon);
     }
-    
+
     // Open Graph tags
     const updateOGTag = (property: string, content: string) => {
       const existingTag = document.querySelector(`meta[property="${property}"]`);
@@ -93,7 +93,7 @@ export default function SEOHead({
         document.head.appendChild(meta);
       }
     };
-    
+
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
@@ -103,7 +103,7 @@ export default function SEOHead({
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
     }
-    
+
     // Twitter Card tags
     const updateTwitterTag = (name: string, content: string) => {
       const existingTag = document.querySelector(`meta[name="${name}"]`);
@@ -116,14 +116,14 @@ export default function SEOHead({
         document.head.appendChild(meta);
       }
     };
-    
+
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
     updateTwitterTag("twitter:image", `https://AtlanticCountyGolfCarts.com${ogImage}`);
     updateTwitterTag("twitter:site", "@AtlanticCountyGolfCarts");
     updateTwitterTag("twitter:creator", "@AtlanticCountyGolfCarts");
-    
+
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
@@ -201,7 +201,7 @@ export default function SEOHead({
         },
         "priceRange": "$$"
       };
-      
+
       const existingScript = document.querySelector('script[type="application/ld+json"]');
       if (existingScript) {
         existingScript.textContent = JSON.stringify(structuredData);
