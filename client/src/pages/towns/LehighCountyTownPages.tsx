@@ -358,3 +358,7 @@ export function TrexlertownPage() {
 export function WhitehallPage() {
   return <LehighCountyTownPage townName="Whitehall" townType="Township" slug="/whitehall-township-golf-carts" />;
 }
+
+export function ZionsvillePage() {
+  return <LehighCountyTownPage townName="Zionsville" townType="Borough" slug="/zionsville-borough-golf-carts" />;
+}
