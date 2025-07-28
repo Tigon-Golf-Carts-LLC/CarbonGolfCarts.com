@@ -1,10 +1,11 @@
+
 // Lehigh County, Pennsylvania municipalities for golf cart services
 
 export interface Municipality {
   name: string;
   slug: string;
   url: string;
-  type: 'borough' | 'township' | 'city';
+  type: 'borough' | 'township' | 'city' | 'community';
 }
 
 export const LEHIGH_COUNTY_MUNICIPALITIES: Municipality[] = [
@@ -17,26 +18,25 @@ export const LEHIGH_COUNTY_MUNICIPALITIES: Municipality[] = [
   { name: "Coopersburg", slug: "coopersburg", url: "/towns/coopersburg", type: "borough" },
   { name: "Coplay", slug: "coplay", url: "/towns/coplay", type: "borough" },
   { name: "Emmaus", slug: "emmaus", url: "/towns/emmaus", type: "borough" },
-  { name: "Fountain Hill", slug: "fountain-hill", url: "/towns/fountain-hill", type: "borough" },
   { name: "Macungie", slug: "macungie", url: "/towns/macungie", type: "borough" },
   { name: "Slatington", slug: "slatington", url: "/towns/slatington", type: "borough" },
   
-  // Townships
-  { name: "Hanover Township", slug: "hanover-township", url: "/towns/hanover-township", type: "township" },
-  { name: "Heidelberg Township", slug: "heidelberg-township", url: "/towns/heidelberg-township", type: "township" },
-  { name: "Lehigh Township", slug: "lehigh-township", url: "/towns/lehigh-township", type: "township" },
-  { name: "Lower Macungie Township", slug: "lower-macungie-township", url: "/towns/lower-macungie-township", type: "township" },
-  { name: "Lower Milford Township", slug: "lower-milford-township", url: "/towns/lower-milford-township", type: "township" },
-  { name: "Lynn Township", slug: "lynn-township", url: "/towns/lynn-township", type: "township" },
-  { name: "North Whitehall Township", slug: "north-whitehall-township", url: "/towns/north-whitehall-township", type: "township" },
-  { name: "Salisbury Township", slug: "salisbury-township", url: "/towns/salisbury-township", type: "township" },
-  { name: "South Whitehall Township", slug: "south-whitehall-township", url: "/towns/south-whitehall-township", type: "township" },
-  { name: "Upper Macungie Township", slug: "upper-macungie-township", url: "/towns/upper-macungie-township", type: "township" },
-  { name: "Upper Milford Township", slug: "upper-milford-township", url: "/towns/upper-milford-township", type: "township" },
-  { name: "Upper Saucon Township", slug: "upper-saucon-township", url: "/towns/upper-saucon-township", type: "township" },
-  { name: "Washington Township", slug: "washington-township", url: "/towns/washington-township", type: "township" },
-  { name: "Weisenberg Township", slug: "weisenberg-township", url: "/towns/weisenberg-township", type: "township" },
-  { name: "Whitehall Township", slug: "whitehall-township", url: "/towns/whitehall-township", type: "township" },
+  // Communities and other areas
+  { name: "Breinigsville", slug: "breinigsville", url: "/towns/breinigsville", type: "community" },
+  { name: "Center Valley", slug: "center-valley", url: "/towns/center-valley", type: "community" },
+  { name: "East Texas", slug: "east-texas", url: "/towns/east-texas", type: "community" },
+  { name: "Fogelsville", slug: "fogelsville", url: "/towns/fogelsville", type: "community" },
+  { name: "Germansville", slug: "germansville", url: "/towns/germansville", type: "community" },
+  { name: "Laurys Station", slug: "laurys-station", url: "/towns/laurys-station", type: "community" },
+  { name: "Limeport", slug: "limeport", url: "/towns/limeport", type: "community" },
+  { name: "Neffs", slug: "neffs", url: "/towns/neffs", type: "community" },
+  { name: "New Tripoli", slug: "new-tripoli", url: "/towns/new-tripoli", type: "community" },
+  { name: "Old Zionsville", slug: "old-zionsville", url: "/towns/old-zionsville", type: "community" },
+  { name: "Orefield", slug: "orefield", url: "/towns/orefield", type: "community" },
+  { name: "Schnecksville", slug: "schnecksville", url: "/towns/schnecksville", type: "community" },
+  { name: "Slatedale", slug: "slatedale", url: "/towns/slatedale", type: "community" },
+  { name: "Trexlertown", slug: "trexlertown", url: "/towns/trexlertown", type: "community" },
+  { name: "Whitehall", slug: "whitehall", url: "/towns/whitehall", type: "township" },
 ];
 
 export default LEHIGH_COUNTY_MUNICIPALITIES;

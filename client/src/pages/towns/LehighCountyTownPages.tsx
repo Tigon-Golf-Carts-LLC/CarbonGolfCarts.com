@@ -1,3 +1,4 @@
+
 import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -85,12 +86,12 @@ const LehighCountyMunicipalityPage = ({
                   View Inventory
                 </Button>
               </Link>
-              <Link to="/contact">
+              <a href="tel:1-844-844-6638">
                 <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 text-lg font-semibold">
                   <Phone className="mr-2 h-5 w-5" />
-                  Contact Us
+                  Call 1-844-844-6638
                 </Button>
-              </Link>
+              </a>
             </div>
           </div>
         </section>
@@ -205,7 +206,7 @@ const LehighCountyMunicipalityPage = ({
                     <div className="flex items-center gap-3">
                       <Phone className="h-5 w-5 text-orange-500" />
                       <div>
-                        <p className="font-semibold text-sm">(610) 555-0123</p>
+                        <p className="font-semibold text-sm">1-844-844-6638</p>
                         <p className="text-xs text-gray-600">Call for immediate assistance</p>
                       </div>
                     </div>
@@ -530,17 +531,5 @@ export const WhitehallPage = () => (
     description="Whitehall is one of the largest townships in Lehigh County, featuring diverse neighborhoods, excellent schools, and numerous recreational facilities. Our comprehensive golf cart services serve both residential communities and commercial establishments throughout this growing township."
     localLandmarks={["Whitehall Township Building", "Mickley Run Golf Club", "Lehigh Valley Mall", "Cedar Creek Parkway"]}
     golfCourses={["Mickley Run Golf Club", "Woodstone Country Club", "Whitetail Golf Club"]}
-  />
-);
-
-export const ZionsvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Zionsville"
-    pageUrl="/towns/zionsville"
-    zipCodes={["18092"]}
-    population="1,800"
-    description="Zionsville is a historic community in Lehigh County, maintaining its small-town charm while offering access to modern amenities. Our golf cart services support residential customers and local recreational activities."
-    localLandmarks={["Historic Village Center", "Zionsville Fire Company", "Rural Heritage Sites"]}
-    golfCourses={["Green Pond Country Club", "Northampton Country Club"]}
   />
 );
