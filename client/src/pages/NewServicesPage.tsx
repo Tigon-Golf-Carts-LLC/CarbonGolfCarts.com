@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Wrench, Battery, Paintbrush, Shield, Clock, CheckCircle, Phone, Mail, MapPin } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function NewServicesPage() {
   const services = [
@@ -50,7 +51,7 @@ export default function NewServicesPage() {
       
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-r from-theme-primary to-blue-700 text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+        <section className="relative bg-gradient-to-r from-theme-primary to-blue-700 text-white py-20 px-4 bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("services")}>
           <div className="max-w-7xl mx-auto">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">

@@ -5,6 +5,7 @@ import { Link } from "wouter";
 import { ArrowLeft, Zap, Shield, Settings, Award, Phone, MapPin, Clock, Users, Battery, Gauge, Car } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import classicImage from "@assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function EvolutionClassic4Plus() {
   return (
@@ -32,7 +33,7 @@ export default function EvolutionClassic4Plus() {
         </nav>
 
         {/* Vehicle Hero Section */}
-        <section className="relative py-20 px-4 bg-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+        <section className="relative py-20 px-4 bg-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("vehicle-classic")}>
           <div className="max-w-7xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div className="order-2 lg:order-1">

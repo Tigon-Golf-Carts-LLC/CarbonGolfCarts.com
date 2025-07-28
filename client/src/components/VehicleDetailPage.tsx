@@ -5,6 +5,7 @@ import { Phone, ExternalLink, Check, Star, MapPin, Shield, Zap } from "lucide-re
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 interface VehicleDetailPageProps {
   // Vehicle Information
@@ -124,7 +125,7 @@ export default function VehicleDetailPage({
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className={`relative py-20 px-4 bg-gradient-to-r ${brandColors[brand]} text-white overflow-hidden bg-cover bg-center bg-no-repeat`} style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+        <section className={`relative py-20 px-4 bg-gradient-to-r ${brandColors[brand]} text-white overflow-hidden bg-cover bg-center bg-no-repeat`} style={getHeroBackgroundStyle("vehicle")}>
           <div className="relative max-w-7xl mx-auto z-10">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
