@@ -4,9 +4,9 @@ export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' staffing structure, employment practices, and workforce development in New Jersey."
-        keywords="staffing report, employment, Atlantic County golf carts, workforce New Jersey"
+        title="Staffing Report | Lehigh County Golf Carts"
+        description="Learn about Lehigh County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
+        keywords="staffing report, employment, Lehigh County golf carts, workforce Pennsylvania"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,8 +20,8 @@ export default function StaffingReportPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Executive Summary</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts maintains a dedicated workforce committed to providing 
-                exceptional golf cart sales, rental, and service throughout New Jersey. This 
+                Lehigh County Golf Carts maintains a dedicated workforce committed to providing 
+                exceptional golf cart sales, rental, and service throughout Pennsylvania. This 
                 annual staffing report provides transparency on our employment practices, 
                 workforce composition, and professional development initiatives.
               </p>
@@ -40,8 +40,8 @@ export default function StaffingReportPage() {
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Location Distribution</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li><strong>TIGON Golf Carts Hatfield:</strong> 18 employees</li>
-                <li><strong>TIGON Golf Carts Poconos:</strong> 14 employees</li>
+                <li><strong>TIGON Golf Carts Pocono Pines:</strong> 18 employees</li>
+                <li><strong>TIGON Golf Carts Scranton-Wilkes-Barre:</strong> 14 employees</li>
                 <li><strong>Mobile Service Teams:</strong> 6 employees</li>
               </ul>
 

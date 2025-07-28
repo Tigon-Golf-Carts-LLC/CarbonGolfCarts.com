@@ -4,9 +4,9 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Atlantic County Golf Carts"
-        description="Learn about golf cart storage services and policies at Atlantic County Golf Carts. Seasonal storage, maintenance, and security information for New Jersey customers."
-        keywords="golf cart storage, storage policy, Atlantic County storage, New Jersey golf cart storage"
+        title="Storage Policy | Lehigh County Golf Carts"
+        description="Learn about golf cart storage services and policies at Lehigh County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
+        keywords="golf cart storage, storage policy, Lehigh County storage, Pennsylvania golf cart storage"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,8 +20,8 @@ export default function StoragePolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Storage Services Overview</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts provides secure, climate-controlled storage services for golf carts 
-                at our New Jersey facilities. Our storage policy ensures the protection and maintenance 
+                Lehigh County Golf Carts provides secure, climate-controlled storage services for golf carts 
+                at our Pennsylvania facilities. Our storage policy ensures the protection and maintenance 
                 of your investment during storage periods.
               </p>
 

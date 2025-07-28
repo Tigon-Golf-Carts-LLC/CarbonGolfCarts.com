@@ -4,9 +4,9 @@ export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in New Jersey."
-        keywords="ethics policy, business ethics, Atlantic County golf carts, code of conduct New Jersey"
+        title="Ethics Policy | Lehigh County Golf Carts"
+        description="Learn about Lehigh County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania."
+        keywords="ethics policy, business ethics, Lehigh County golf carts, code of conduct Pennsylvania"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,9 +20,9 @@ export default function EthicsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Ethical Foundation</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts operates with the highest standards of integrity, honesty, 
+                Lehigh County Golf Carts operates with the highest standards of integrity, honesty, 
                 and ethical behavior. Our commitment to ethical business practices guides every 
-                interaction with customers, employees, suppliers, and the New Jersey communities we serve.
+                interaction with customers, employees, suppliers, and the Pennsylvania communities we serve.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Core Ethical Principles</h2>

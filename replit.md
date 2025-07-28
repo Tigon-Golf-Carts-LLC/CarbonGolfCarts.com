@@ -131,6 +131,24 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
 
 ## Recent Changes (January 28, 2025)
 
+### Complete Policy Pages Lehigh County Rebranding (January 28, 2025)
+- ✅ **All 12 Policy Pages Updated to Lehigh County**: Systematically updated all policy pages from Atlantic County to Lehigh County Golf Carts:
+  - **POLICIES**: Terms & Conditions, Return Policy, Privacy Policy
+  - **SERVICE POLICIES**: Delivery Policy, Rental Policy, Storage Policy
+  - **CONTENT POLICIES**: Publishing Policy, Feedback Policy, Corrections Policy
+  - **WORK POLICIES**: Diversity Policy, Ethics Policy, Staffing Report
+- ✅ **Complete Website URL Updates**: Changed all website references from AtlanticCountyGolfCarts.com to lehighgolfcarts.com
+- ✅ **Contact Information Updates**: Updated all email references from info@AtlanticCountyGolfCarts.com to info@lehighgolfcarts.com
+- ✅ **Geographic References**: Updated all county references and service area descriptions from Atlantic County, NJ to Lehigh County, PA
+- ✅ **Business Location Updates**: Updated all TIGON Golf Carts locations to Pennsylvania locations:
+  - TIGON Golf Carts Pocono Pines: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152
+  - TIGON Golf Carts Scranton-Wilkes-Barre: 1225 N Keyser Ave #2, Scranton, PA 18504 | (570) 344-4443
+- ✅ **Legal References**: Updated governing law sections to reference Lehigh County courts and Pennsylvania regulations
+- ✅ **SEO Optimization**: Updated all meta titles, descriptions, and keywords for Lehigh County branding across all policy pages
+- ✅ **Complete Content Consistency**: All policy pages now display unified Lehigh County Golf Carts branding and contact information
+
+## Recent Changes (January 28, 2025)
+
 ### Complete Lehigh County Golf Carts Branding Update (January 28, 2025)
 - ✅ **Site-Wide Logo Update**: Updated logo across all pages with new Lehigh County Golf Carts branding:
   - Updated Navigation component to use new Lehigh County Golf Carts logo PNG

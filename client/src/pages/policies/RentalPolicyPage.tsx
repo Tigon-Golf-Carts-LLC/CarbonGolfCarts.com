@@ -4,9 +4,9 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Atlantic County Golf Carts"
-        description="Complete golf cart rental policy for Atlantic County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for New Jersey golf cart rentals."
-        keywords="rental policy, golf cart rental, Atlantic County rentals, New Jersey golf cart rental policy"
+        title="Rental Policy | Lehigh County Golf Carts"
+        description="Complete golf cart rental policy for Lehigh County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
+        keywords="rental policy, golf cart rental, Lehigh County rentals, Pennsylvania golf cart rental policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">

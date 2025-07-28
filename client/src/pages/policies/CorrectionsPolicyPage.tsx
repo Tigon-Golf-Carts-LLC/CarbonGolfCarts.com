@@ -4,9 +4,9 @@ export default function CorrectionsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Corrections Policy | Atlantic County Golf Carts"
-        description="Learn about Atlantic County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
-        keywords="corrections policy, content accuracy, Atlantic County golf carts, information corrections"
+        title="Corrections Policy | Lehigh County Golf Carts"
+        description="Learn about Lehigh County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        keywords="corrections policy, content accuracy, Lehigh County golf carts, information corrections"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function CorrectionsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Accuracy</h2>
               <p className="mb-6">
-                Atlantic County Golf Carts is committed to providing accurate, up-to-date information across 
+                Lehigh County Golf Carts is committed to providing accurate, up-to-date information across 
                 all our communications channels. When errors occur, we take immediate action to correct 
                 them transparently and prevent similar issues in the future.
               </p>
@@ -56,7 +56,7 @@ export default function CorrectionsPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">How to Report Corrections</h2>
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Reporting Channels</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li><strong>Email:</strong> info@AtlanticCountyGolfCarts.com with "Correction Request" in subject</li>
+                <li><strong>Email:</strong> info@lehighgolfcarts.com with "Correction Request" in subject</li>
                 <li><strong>Phone:</strong> 1-844-844-6638 - ask for corrections department</li>
                 <li><strong>Website:</strong> Contact form with correction details</li>
                 <li><strong>In-Person:</strong> Report to any TIGON Golf Carts location</li>

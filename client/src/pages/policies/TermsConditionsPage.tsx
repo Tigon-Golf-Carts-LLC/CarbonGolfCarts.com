@@ -4,9 +4,9 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Atlantic County Golf Carts"
-        description="Read the complete terms and conditions for Atlantic County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in New Jersey."
-        keywords="terms conditions, Atlantic County golf carts, New Jersey golf cart terms, legal agreement"
+        title="Terms & Conditions | Lehigh County Golf Carts"
+        description="Read the complete terms and conditions for Lehigh County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        keywords="terms conditions, Lehigh County golf carts, Pennsylvania golf cart terms, legal agreement"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function TermsConditionsPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Agreement Overview</h2>
               <p className="mb-6">
-                These Terms & Conditions ("Terms") govern your use of services provided by Atlantic County Golf Carts, 
+                These Terms & Conditions ("Terms") govern your use of services provided by Lehigh County Golf Carts, 
                 including golf cart sales, rentals, service, and related products. By engaging with our services, 
                 you agree to be bound by these Terms.
               </p>
@@ -32,7 +32,7 @@ export default function TermsConditionsPage() {
                 <li>Prices are subject to change without notice until purchase is finalized</li>
                 <li>Payment terms must be agreed upon prior to delivery</li>
                 <li>Title transfer occurs upon full payment completion</li>
-                <li>New Jersey sales tax applies to all purchases</li>
+                <li>Pennsylvania sales tax applies to all purchases</li>
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Warranties and Returns</h3>
@@ -73,7 +73,7 @@ export default function TermsConditionsPage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Limitation of Liability</h2>
               <p className="mb-6">
-                To the maximum extent permitted by Pennsylvania law, Berks County Golf Carts shall not be 
+                To the maximum extent permitted by Pennsylvania law, Lehigh County Golf Carts shall not be 
                 liable for any indirect, incidental, special, or consequential damages. Our total liability 
                 shall not exceed the amount paid for the specific product or service in question.
               </p>
@@ -81,17 +81,17 @@ export default function TermsConditionsPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Governing Law</h2>
               <p className="mb-6">
                 These Terms are governed by Pennsylvania state law. Any disputes shall be resolved in 
-                the courts of Berks County, Pennsylvania.
+                the courts of Lehigh County, Pennsylvania.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Berks County Golf Carts</strong></p>
-                <p className="mb-2">Email: info@berksgolfcarts.com</p>
+                <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
+                <p className="mb-2">Email: info@lehighgolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">TIGON Golf Carts Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440 | (215) 595-8736</p>
-                <p className="mb-2">TIGON Golf Carts Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
-                <p>Website: berksgolfcarts.com</p>
+                <p className="mb-2">TIGON Golf Carts Pocono Pines: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152</p>
+                <p className="mb-2">TIGON Golf Carts Scranton-Wilkes-Barre: 1225 N Keyser Ave #2, Scranton, PA 18504 | (570) 344-4443</p>
+                <p>Website: lehighgolfcarts.com</p>
               </div>
             </div>
           </div>
