@@ -653,8 +653,7 @@ export const WashingtonRentalPage = () => (
 );
 
 export const WeisenbergRentalPage = () => (
-  <LehighCountyLocationRentalPage municipality={```text
-LEHIGH_COUNTY_MUNICIPALITIES.find(m => m.name === 'Weisenberg')!} />
+  <LehighCountyLocationRentalPage municipality={LEHIGH_COUNTY_MUNICIPALITIES.find(m => m.name === 'Weisenberg')!} />
 );
 
 export const LowhillRentalPage = () => (

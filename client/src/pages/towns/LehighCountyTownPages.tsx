@@ -37,7 +37,7 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
         keywords={keywords}
         canonicalUrl={`https://lehighgolfcarts.com${slug}`}
         townName={townName}
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
       />
 
       <LocationSchema 
