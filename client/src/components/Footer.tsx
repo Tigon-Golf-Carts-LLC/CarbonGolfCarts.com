@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { ATLANTIC_COUNTY_MUNICIPALITIES } from "@/data/atlanticCountyMunicipalities";
+import { LEHIGH_COUNTY_MUNICIPALITIES } from "@/data/lehighCountyMunicipalities";
 
 export default function Footer() {
   return (
@@ -137,13 +137,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Towns Served - Atlantic County */}
+        {/* Towns Served - Lehigh County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Atlantic County Municipalities We Serve
+            Lehigh County Municipalities We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {ATLANTIC_COUNTY_MUNICIPALITIES.slice(0, 24).map((municipality) => (
+            {LEHIGH_COUNTY_MUNICIPALITIES.map((municipality) => (
               <Link 
                 key={municipality.slug}
                 href={municipality.url} 
@@ -164,7 +164,7 @@ export default function Footer() {
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Lehigh County Golf Carts - Serving all 27 Atlantic County municipalities with premium golf carts and exceptional service.
+              Lehigh County Golf Carts - Serving all 24 Lehigh County municipalities with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

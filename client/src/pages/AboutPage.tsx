@@ -295,11 +295,10 @@ export default function AboutPage() {
             <h3 className="text-xl font-semibold mb-4 text-center">Lehigh County Municipalities We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Allentown", "Alburtis", "Catasauqua", "Coopersburg", "Coplay", "Emmaus", "Fountain Hill", 
-                "Macungie", "Slatington", "Hanover Township", "Heidelberg Township", "Lehigh Township", 
-                "Lower Macungie Township", "Lower Milford Township", "Lynn Township", "North Whitehall Township", 
-                "Salisbury Township", "South Whitehall Township", "Upper Macungie Township", "Upper Milford Township", 
-                "Upper Saucon Township", "Washington Township", "Weisenberg Township", "Whitehall Township"
+                "Alburtis", "Allentown", "Breinigsville", "Catasauqua", "Center Valley", "Coopersburg",
+                "Coplay", "East Texas", "Emmaus", "Fogelsville", "Germansville", "Laurys Station",
+                "Limeport", "Macungie", "Neffs", "New Tripoli", "Old Zionsville", "Orefield",
+                "Schnecksville", "Slatedale", "Slatington", "Trexlertown", "Whitehall", "Zionsville"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
