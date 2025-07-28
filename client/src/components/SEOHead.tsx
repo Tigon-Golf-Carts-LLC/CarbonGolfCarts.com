@@ -13,10 +13,10 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Atlantic County, electric golf carts, golf cart sales, golf cart service", 
+  keywords = "golf carts, Lehigh County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+  ogImage = "/attached_assets/Lehigh County Golf Carts_1753721745051.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Lehigh County Golf Carts_1753721745051.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png";
+      favicon.href = "/attached_assets/Lehigh County Golf Carts_1753721745051.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Lehigh County Golf Carts_1753721745051.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png";
+      appleIcon.href = "/attached_assets/Lehigh County Golf Carts_1753721745051.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://AtlanticCountyGolfCarts.com${ogImage}`);
-    updateOGTag("og:site_name", "Atlantic County Golf Carts");
+    updateOGTag("og:image", `https://lehighgolfcarts.com${ogImage}`);
+    updateOGTag("og:site_name", "Lehigh County Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
