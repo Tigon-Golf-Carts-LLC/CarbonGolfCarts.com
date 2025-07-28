@@ -45,15 +45,15 @@ import {
   SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage
 } from "@/pages/towns/LehighCountyTownPages";
 
-// Lehigh County Rental Pages
+// New Lehigh County Location-Based Rental Pages
 import {
-  AlburtisRentalPage, AllentownRentalPage, BreinigsvilleRentalPage, CatasauquaRentalPage,
-  CenterValleyRentalPage, CoopersburgRentalPage, CoplayRentalPage, EastTexasRentalPage,
-  EmmausRentalPage, FogelsvilleRentalPage, GermansvilleRentalPage, LaurysStationRentalPage,
-  LimeportRentalPage, MacungieRentalPage, NeffsRentalPage, NewTripoliRentalPage,
-  OldZionsvilleRentalPage, OrefieldRentalPage, SchnecksvilleRentalPage, SlatedaleRentalPage,
-  SlatingtonRentalPage, TrexlertownRentalPage, WhitehallRentalPage, ZionsvilleRentalPage
-} from "@/pages/rentals/LehighCountyMunicipalityRentals";
+  AllentownRentalPage, BethlehemRentalPage, LowerMacungieRentalPage, SouthWhitehallRentalPage,
+  UpperMacungieRentalPage, WhitehallTownshipRentalPage, SalisburyRentalPage, NorthWhitehallRentalPage,
+  UpperSauconRentalPage, LowerMilfordRentalPage, LynnRentalPage, HeidelbergRentalPage,
+  WashingtonRentalPage, WeisenbergRentalPage, LowhillRentalPage, EmmausRentalPage, MacungieRentalPage,
+  CatasauquaRentalPage, CoopersburgRentalPage, FountainHillRentalPage, AlburtisRentalPage,
+  SlatingtonRentalPage, CoplayRentalPage
+} from "@/pages/rentals/LehighCountyLocationRentals";
 
 // Vehicle Detail Pages
 import DenagoEvCityPage from "@/pages/vehicles/DenagoEvCityPage";
@@ -171,31 +171,30 @@ export default function App() {
             <Route path="/towns/trexlertown" component={TrexlertownPage} />
             <Route path="/towns/whitehall" component={WhitehallPage} />
 
-            {/* Lehigh County Rental Pages */}
-            <Route path="/rentals/alburtis" component={AlburtisRentalPage} />
+            {/* Lehigh County Location-Based Rental Pages */}
             <Route path="/rentals/allentown" component={AllentownRentalPage} />
-            <Route path="/rentals/breinigsville" component={BreinigsvilleRentalPage} />
-            <Route path="/rentals/catasauqua" component={CatasauquaRentalPage} />
-            <Route path="/rentals/center-valley" component={CenterValleyRentalPage} />
-            <Route path="/rentals/coopersburg" component={CoopersburgRentalPage} />
-            <Route path="/rentals/coplay" component={CoplayRentalPage} />
-            <Route path="/rentals/east-texas" component={EastTexasRentalPage} />
+            <Route path="/rentals/bethlehem" component={BethlehemRentalPage} />
+            <Route path="/rentals/lower-macungie" component={LowerMacungieRentalPage} />
+            <Route path="/rentals/south-whitehall" component={SouthWhitehallRentalPage} />
+            <Route path="/rentals/upper-macungie" component={UpperMacungieRentalPage} />
+            <Route path="/rentals/whitehall" component={WhitehallTownshipRentalPage} />
+            <Route path="/rentals/salisbury" component={SalisburyRentalPage} />
+            <Route path="/rentals/north-whitehall" component={NorthWhitehallRentalPage} />
+            <Route path="/rentals/upper-saucon" component={UpperSauconRentalPage} />
+            <Route path="/rentals/lower-milford" component={LowerMilfordRentalPage} />
+            <Route path="/rentals/lynn" component={LynnRentalPage} />
+            <Route path="/rentals/heidelberg" component={HeidelbergRentalPage} />
+            <Route path="/rentals/washington" component={WashingtonRentalPage} />
+            <Route path="/rentals/weisenberg" component={WeisenbergRentalPage} />
+            <Route path="/rentals/lowhill" component={LowhillRentalPage} />
             <Route path="/rentals/emmaus" component={EmmausRentalPage} />
-            <Route path="/rentals/fogelsville" component={FogelsvilleRentalPage} />
-            <Route path="/rentals/germansville" component={GermansvilleRentalPage} />
-            <Route path="/rentals/laurys-station" component={LaurysStationRentalPage} />
-            <Route path="/rentals/limeport" component={LimeportRentalPage} />
             <Route path="/rentals/macungie" component={MacungieRentalPage} />
-            <Route path="/rentals/neffs" component={NeffsRentalPage} />
-            <Route path="/rentals/new-tripoli" component={NewTripoliRentalPage} />
-            <Route path="/rentals/old-zionsville" component={OldZionsvilleRentalPage} />
-            <Route path="/rentals/orefield" component={OrefieldRentalPage} />
-            <Route path="/rentals/schnecksville" component={SchnecksvilleRentalPage} />
-            <Route path="/rentals/slatedale" component={SlatedaleRentalPage} />
+            <Route path="/rentals/catasauqua" component={CatasauquaRentalPage} />
+            <Route path="/rentals/coopersburg" component={CoopersburgRentalPage} />
+            <Route path="/rentals/fountain-hill" component={FountainHillRentalPage} />
+            <Route path="/rentals/alburtis" component={AlburtisRentalPage} />
             <Route path="/rentals/slatington" component={SlatingtonRentalPage} />
-            <Route path="/rentals/trexlertown" component={TrexlertownRentalPage} />
-            <Route path="/rentals/whitehall" component={WhitehallRentalPage} />
-            <Route path="/rentals/zionsville" component={ZionsvilleRentalPage} />
+            <Route path="/rentals/coplay" component={CoplayRentalPage} />
 
             {/* Vehicle Detail Pages */}
             {/* DENAGO Vehicles */}
