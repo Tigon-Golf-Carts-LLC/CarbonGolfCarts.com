@@ -5,6 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { MapPin, Phone, Mail, Clock, Star, Calendar, DollarSign, Truck } from "lucide-react";
 import AllSchemas from "@/components/schema/AllSchemas";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 // Generic rental page component for Lehigh County municipalities
 const LehighCountyMunicipalityRentalPage = ({ 
@@ -85,7 +86,10 @@ const LehighCountyMunicipalityRentalPage = ({
 
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
         {/* Hero Section */}
-        <section className="relative py-20 px-4 text-center bg-gradient-to-r from-blue-900 to-blue-700 text-white">
+        <section 
+          className="relative py-20 px-4 text-center text-white bg-cover bg-center bg-no-repeat"
+          style={getHeroBackgroundStyle(pageUrl)}
+        >
           <div className="container mx-auto max-w-6xl">
             <div className="inline-flex items-center gap-2 mb-4 text-blue-200">
               <MapPin className="h-5 w-5" />

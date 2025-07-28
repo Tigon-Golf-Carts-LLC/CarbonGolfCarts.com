@@ -1,3 +1,4 @@
+
 // Hero background images for Lehigh County Golf Carts
 export const HERO_BACKGROUND_IMAGES = [
   '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZRR9v1kzQfaMthBOokf58A_20B5vOAmSkGHA5p1f5W9rQ_1753729066545.png',
@@ -37,6 +38,9 @@ export function getRandomHeroBackground(seed?: string): string {
 export function getHeroBackgroundStyle(seed?: string): React.CSSProperties {
   const backgroundImage = getRandomHeroBackground(seed);
   return {
-    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${backgroundImage}')`
+    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('${backgroundImage}')`,
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat'
   };
 }

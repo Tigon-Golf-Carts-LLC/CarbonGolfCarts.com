@@ -5,6 +5,7 @@ import { Link } from "wouter";
 import { MapPin, Phone, Mail, Clock, Battery, Wrench, Calendar, Star, CheckCircle, Shield, Truck, DollarSign } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import LocationSchema from "@/components/LocationSchema";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 interface LehighCountyTownPageProps {
   townName: string;
@@ -48,8 +49,10 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
       />
 
       {/* Hero Section with Local Focus */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" 
-               style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+      <section 
+        className="relative py-20 px-4 text-white bg-cover bg-center bg-no-repeat" 
+        style={getHeroBackgroundStyle(slug)}
+      >
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>

@@ -1,11 +1,12 @@
+import { Helmet } from "react-helmet-async";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Phone, Mail, Clock, Star, Calendar, DollarSign, Truck, Battery, Users, Award, Shield } from "lucide-react";
-import SEOHead from "@/components/SEOHead";
+import { MapPin, Phone, Mail, Clock, Star, Calendar, DollarSign, Truck } from "lucide-react";
 import AllSchemas from "@/components/schema/AllSchemas";
 import { LEHIGH_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/lehighCountyMunicipalities";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 // Location-specific data for Lehigh County municipalities
 const MUNICIPALITY_DATA: Record<string, {
@@ -263,13 +264,10 @@ const LehighCountyLocationRentalPage = ({
 
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
         {/* Hero Section */}
-        <section className="relative py-20 px-4 text-center bg-gradient-to-r from-blue-900 to-blue-700 text-white"
-                 style={{
-                   backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png')",
-                   backgroundSize: 'cover',
-                   backgroundPosition: 'center',
-                   backgroundRepeat: 'no-repeat'
-                 }}>
+        <section 
+        className="relative py-20 px-4 text-center text-white bg-cover bg-center bg-no-repeat"
+        style={getHeroBackgroundStyle(municipality.url)}
+      >
           <div className="container mx-auto max-w-6xl">
             <div className="inline-flex items-center gap-2 mb-4 text-blue-200">
               <MapPin className="h-5 w-5" />
@@ -655,7 +653,8 @@ export const WashingtonRentalPage = () => (
 );
 
 export const WeisenbergRentalPage = () => (
-  <LehighCountyLocationRentalPage municipality={LEHIGH_COUNTY_MUNICIPALITIES.find(m => m.name === 'Weisenberg')!} />
+  <LehighCountyLocationRentalPage municipality={```text
+LEHIGH_COUNTY_MUNICIPALITIES.find(m => m.name === 'Weisenberg')!} />
 );
 
 export const LowhillRentalPage = () => (

@@ -6,6 +6,7 @@ import { MapPin, Phone, Mail, Clock, Star, Calendar, Users, Award, Shield } from
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
 import { LEHIGH_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/lehighCountyMunicipalities";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 interface LehighCountyMunicipalityPageProps {
   municipalitySlug: string;
@@ -52,10 +53,8 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
 
       {/* Hero Section */}
       <section 
-        className="relative py-20 px-4 text-center text-white bg-cover bg-center"
-        style={{
-          backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.85), rgba(14, 46, 85, 0.85)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OO82J1mtQEyokt1GsD08YQ_vk-WDImPSSq1axdn5SN7Mw_1753301595303.png')`
-        }}
+        className="relative py-20 px-4 text-center text-white bg-cover bg-center bg-no-repeat"
+        style={getHeroBackgroundStyle(municipality.url)}
       >
         <div className="container mx-auto max-w-4xl">
           <div className="flex items-center justify-center gap-2 mb-4">
