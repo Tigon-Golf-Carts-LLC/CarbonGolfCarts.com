@@ -45,6 +45,14 @@ import {
   SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage
 } from "@/pages/towns/LehighCountyTownPages";
 
+// Additional Municipality Pages
+import {
+  BethlehemCityPage, LowerMacungieTownshipPage, SouthWhitehallTownshipPage, UpperMacungieTownshipPage,
+  SalisburyTownshipPage, NorthWhitehallTownshipPage, UpperSauconTownshipPage, LowerMilfordTownshipPage,
+  LynnTownshipPage, HeidelbergTownshipPage, WashingtonTownshipPage, WeisenbergTownshipPage,
+  LowhillTownshipPage, FountainHillBoroughPage
+} from "@/pages/towns/LehighCountyMunicipalityPages";
+
 // New Lehigh County Location-Based Rental Pages
 import {
   AllentownRentalPage, BethlehemRentalPage, LowerMacungieRentalPage, SouthWhitehallRentalPage,
@@ -167,9 +175,22 @@ export default function App() {
             <Route path="/trexlertown-area-golf-carts" component={TrexlertownPage} />
             <Route path="/whitehall-township-golf-carts" component={WhitehallPage} />
             <Route path="/zionsville-borough-golf-carts" component={ZionsvillePage} />
-            <Route path="/towns/slatington" component={SlatingtonPage} />
-            <Route path="/towns/trexlertown" component={TrexlertownPage} />
-            <Route path="/towns/whitehall" component={WhitehallPage} />
+
+            {/* Municipality routes that match the data structure */}
+            <Route path="/bethlehem-city-golf-carts" component={BethlehemCityPage} />
+            <Route path="/lower-macungie-township-golf-carts" component={LowerMacungieTownshipPage} />
+            <Route path="/south-whitehall-township-golf-carts" component={SouthWhitehallTownshipPage} />
+            <Route path="/upper-macungie-township-golf-carts" component={UpperMacungieTownshipPage} />
+            <Route path="/salisbury-township-golf-carts" component={SalisburyTownshipPage} />
+            <Route path="/north-whitehall-township-golf-carts" component={NorthWhitehallTownshipPage} />
+            <Route path="/upper-saucon-township-golf-carts" component={UpperSauconTownshipPage} />
+            <Route path="/lower-milford-township-golf-carts" component={LowerMilfordTownshipPage} />
+            <Route path="/lynn-township-golf-carts" component={LynnTownshipPage} />
+            <Route path="/heidelberg-township-golf-carts" component={HeidelbergTownshipPage} />
+            <Route path="/washington-township-golf-carts" component={WashingtonTownshipPage} />
+            <Route path="/weisenberg-township-golf-carts" component={WeisenbergTownshipPage} />
+            <Route path="/lowhill-township-golf-carts" component={LowhillTownshipPage} />
+            <Route path="/fountain-hill-borough-golf-carts" component={FountainHillBoroughPage} />
 
             {/* Lehigh County Location-Based Rental Pages */}
             <Route path="/rentals/allentown" component={AllentownRentalPage} />
