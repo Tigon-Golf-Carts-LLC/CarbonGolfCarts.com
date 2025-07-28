@@ -1,42 +1,42 @@
 
-// Lehigh County, Pennsylvania municipalities for golf cart services
-
 export interface Municipality {
   name: string;
+  type: 'City' | 'Borough' | 'Township';
   slug: string;
   url: string;
-  type: 'borough' | 'township' | 'city' | 'community';
+  coordinates?: {
+    latitude: string;
+    longitude: string;
+  };
 }
 
 export const LEHIGH_COUNTY_MUNICIPALITIES: Municipality[] = [
-  // City
-  { name: "Allentown", slug: "allentown", url: "/towns/allentown", type: "city" },
+  // Cities & Boroughs
+  { name: 'Alburtis', type: 'Borough', slug: 'alburtis-borough', url: '/alburtis-borough-golf-carts' },
+  { name: 'Allentown', type: 'City', slug: 'allentown-city', url: '/allentown-city-golf-carts' },
+  { name: 'Catasauqua', type: 'Borough', slug: 'catasauqua-borough', url: '/catasauqua-borough-golf-carts' },
+  { name: 'Coopersburg', type: 'Borough', slug: 'coopersburg-borough', url: '/coopersburg-borough-golf-carts' },
+  { name: 'Coplay', type: 'Borough', slug: 'coplay-borough', url: '/coplay-borough-golf-carts' },
+  { name: 'Emmaus', type: 'Borough', slug: 'emmaus-borough', url: '/emmaus-borough-golf-carts' },
+  { name: 'Macungie', type: 'Borough', slug: 'macungie-borough', url: '/macungie-borough-golf-carts' },
+  { name: 'Slatington', type: 'Borough', slug: 'slatington-borough', url: '/slatington-borough-golf-carts' },
+  { name: 'Whitehall', type: 'Township', slug: 'whitehall-township', url: '/whitehall-township-golf-carts' },
   
-  // Boroughs
-  { name: "Alburtis", slug: "alburtis", url: "/towns/alburtis", type: "borough" },
-  { name: "Catasauqua", slug: "catasauqua", url: "/towns/catasauqua", type: "borough" },
-  { name: "Coopersburg", slug: "coopersburg", url: "/towns/coopersburg", type: "borough" },
-  { name: "Coplay", slug: "coplay", url: "/towns/coplay", type: "borough" },
-  { name: "Emmaus", slug: "emmaus", url: "/towns/emmaus", type: "borough" },
-  { name: "Macungie", slug: "macungie", url: "/towns/macungie", type: "borough" },
-  { name: "Slatington", slug: "slatington", url: "/towns/slatington", type: "borough" },
-  
-  // Communities and other areas
-  { name: "Breinigsville", slug: "breinigsville", url: "/towns/breinigsville", type: "community" },
-  { name: "Center Valley", slug: "center-valley", url: "/towns/center-valley", type: "community" },
-  { name: "East Texas", slug: "east-texas", url: "/towns/east-texas", type: "community" },
-  { name: "Fogelsville", slug: "fogelsville", url: "/towns/fogelsville", type: "community" },
-  { name: "Germansville", slug: "germansville", url: "/towns/germansville", type: "community" },
-  { name: "Laurys Station", slug: "laurys-station", url: "/towns/laurys-station", type: "community" },
-  { name: "Limeport", slug: "limeport", url: "/towns/limeport", type: "community" },
-  { name: "Neffs", slug: "neffs", url: "/towns/neffs", type: "community" },
-  { name: "New Tripoli", slug: "new-tripoli", url: "/towns/new-tripoli", type: "community" },
-  { name: "Old Zionsville", slug: "old-zionsville", url: "/towns/old-zionsville", type: "community" },
-  { name: "Orefield", slug: "orefield", url: "/towns/orefield", type: "community" },
-  { name: "Schnecksville", slug: "schnecksville", url: "/towns/schnecksville", type: "community" },
-  { name: "Slatedale", slug: "slatedale", url: "/towns/slatedale", type: "community" },
-  { name: "Trexlertown", slug: "trexlertown", url: "/towns/trexlertown", type: "community" },
-  { name: "Whitehall", slug: "whitehall", url: "/towns/whitehall", type: "township" },
+  // Communities and Areas
+  { name: 'Breinigsville', type: 'Borough', slug: 'breinigsville-area', url: '/breinigsville-area-golf-carts' },
+  { name: 'Center Valley', type: 'Borough', slug: 'center-valley-area', url: '/center-valley-area-golf-carts' },
+  { name: 'East Texas', type: 'Borough', slug: 'east-texas-area', url: '/east-texas-area-golf-carts' },
+  { name: 'Fogelsville', type: 'Borough', slug: 'fogelsville-area', url: '/fogelsville-area-golf-carts' },
+  { name: 'Germansville', type: 'Borough', slug: 'germansville-area', url: '/germansville-area-golf-carts' },
+  { name: 'Laurys Station', type: 'Borough', slug: 'laurys-station-area', url: '/laurys-station-area-golf-carts' },
+  { name: 'Limeport', type: 'Borough', slug: 'limeport-area', url: '/limeport-area-golf-carts' },
+  { name: 'Neffs', type: 'Borough', slug: 'neffs-area', url: '/neffs-area-golf-carts' },
+  { name: 'New Tripoli', type: 'Borough', slug: 'new-tripoli-area', url: '/new-tripoli-area-golf-carts' },
+  { name: 'Old Zionsville', type: 'Borough', slug: 'old-zionsville-area', url: '/old-zionsville-area-golf-carts' },
+  { name: 'Orefield', type: 'Borough', slug: 'orefield-area', url: '/orefield-area-golf-carts' },
+  { name: 'Schnecksville', type: 'Borough', slug: 'schnecksville-area', url: '/schnecksville-area-golf-carts' },
+  { name: 'Slatedale', type: 'Borough', slug: 'slatedale-area', url: '/slatedale-area-golf-carts' },
+  { name: 'Trexlertown', type: 'Borough', slug: 'trexlertown-area', url: '/trexlertown-area-golf-carts' }
 ];
 
 export default LEHIGH_COUNTY_MUNICIPALITIES;

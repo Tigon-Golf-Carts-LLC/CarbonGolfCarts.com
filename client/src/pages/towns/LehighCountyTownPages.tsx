@@ -1,535 +1,360 @@
-
-import { Helmet } from "react-helmet-async";
-import { Link } from "wouter";
+import React from 'react';
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Phone, Mail, Clock, Star, Users, Car, Wrench } from "lucide-react";
-import AllSchemas from "@/components/schema/AllSchemas";
+import { Link } from "wouter";
+import { MapPin, Phone, Mail, Clock, Battery, Wrench, Calendar, Star, CheckCircle, Shield, Truck, DollarSign } from "lucide-react";
+import SEOHead from "@/components/SEOHead";
+import LocationSchema from "@/components/LocationSchema";
 
-// Generic page component for Lehigh County municipalities
-const LehighCountyMunicipalityPage = ({ 
-  municipalityName, 
-  pageUrl, 
-  zipCodes, 
-  population, 
-  description,
-  localLandmarks,
-  golfCourses
-}: {
-  municipalityName: string;
-  pageUrl: string;
-  zipCodes: string[];
-  population: string;
-  description: string;
-  localLandmarks: string[];
-  golfCourses: string[];
-}) => {
-  const pageTitle = `${municipalityName} Golf Cart Sales & Rentals | Lehigh County Golf Carts`;
-  const metaDescription = `Premium golf cart sales, rentals, and service in ${municipalityName}, PA. Serving Lehigh County with EVOLUTION, DENAGO electric golf carts. Free delivery available.`;
+interface LehighCountyTownPageProps {
+  townName: string;
+  townType: 'City' | 'Borough' | 'Township';
+  slug: string;
+}
+
+function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPageProps) {
+  const fullLocationName = `${townName} ${townType}`;
+
+  // SEO optimized titles and descriptions with search intent
+  const pageTitle = `Golf Carts ${townName} PA | Electric Cart Sales & Service | Lehigh County Golf Carts`;
+  const pageDescription = `Professional golf cart sales, service & rentals in ${townName}, PA. Premium Denago & Evolution electric carts with expert service. Free delivery in ${townName}. Call 1-844-844-6638`;
+  const keywords = `golf carts ${townName} PA, electric golf carts ${townName}, golf cart dealer ${townName}, golf cart service ${townName}, Lehigh County golf carts, ${townName} golf cart rental`;
+
+  // Local business information
+  const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM";
   const businessPhone = "1-844-844-6638";
+  const businessEmail = "info@lehighgolfcarts.com";
+
+  // Service area description
+  const serviceDescription = `We proudly serve ${townName} and all surrounding Lehigh County communities with professional golf cart sales, service, and rental solutions.`;
 
   return (
-    <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={metaDescription} />
-        <meta name="keywords" content={`${municipalityName} golf carts, Lehigh County golf cart sales, ${municipalityName} PA golf cart rental, electric golf carts ${municipalityName}, EVOLUTION golf carts, DENAGO golf carts`} />
-        <link rel="canonical" href={`https://lehighgolfcarts.com${pageUrl}`} />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={metaDescription} />
-        <meta property="og:url" content={`https://lehighgolfcarts.com${pageUrl}`} />
-        <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={pageTitle} />
-        <meta name="twitter:description" content={metaDescription} />
-        <meta name="twitter:image" content="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
-        <meta name="twitter:site" content="@LehighCountyGolfCarts" />
-        <meta name="geo.region" content="US-PA" />
-        <meta name="geo.placename" content={`${municipalityName}, Pennsylvania`} />
-        <meta name="geo.position" content="40.6023;-75.4714" />
-        <meta name="ICBM" content="40.6023, -75.4714" />
-      </Helmet>
-
-      <AllSchemas 
-        pageType="location"
-        pageData={{
-          title: `${municipalityName} Golf Cart Sales & Rentals | Lehigh County Golf Carts`,
-          description: metaDescription,
-          url: `https://lehighgolfcarts.com${pageUrl}`,
-          locationName: municipalityName,
-          locationType: "Municipality"
-        }}
+    <div className="min-h-screen">
+      <SEOHead 
+        title={pageTitle}
+        description={pageDescription}
+        keywords={keywords}
+        canonicalUrl={`https://lehighgolfcarts.com${slug}`}
+        townName={townName}
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
       />
 
-      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
-        {/* Hero Section */}
-        <section className="relative py-20 px-4 text-center bg-gradient-to-r from-blue-900 to-blue-700 text-white">
-          <div className="container mx-auto max-w-6xl">
-            <div className="inline-flex items-center gap-2 mb-4 text-blue-200">
-              <MapPin className="h-5 w-5" />
-              <span className="text-sm font-medium">Serving {municipalityName}, Pennsylvania</span>
-            </div>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              {municipalityName} Golf Cart
-              <span className="block text-orange-400">Sales & Rentals</span>
-            </h1>
-            <p className="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto leading-relaxed">
-              Premium EVOLUTION & DENAGO electric golf carts for {municipalityName} residents and businesses. 
-              Professional service, competitive pricing, free local delivery.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Link to="/inventory">
-                <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 text-lg font-semibold">
-                  <Car className="mr-2 h-5 w-5" />
-                  View Inventory
-                </Button>
-              </Link>
-              <a href="tel:1-844-844-6638">
-                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 text-lg font-semibold">
-                  <Phone className="mr-2 h-5 w-5" />
-                  Call 1-844-844-6638
-                </Button>
-              </a>
-            </div>
-          </div>
-        </section>
+      <LocationSchema 
+        municipalityName={townName}
+        municipalityType={townType as 'Borough' | 'Township'}
+        pageType="location"
+        latitude="40.6023"
+        longitude="-75.4911"
+      />
 
-        {/* Municipal Information */}
-        <section className="py-16 px-4">
-          <div className="container mx-auto max-w-6xl">
-            <div className="grid lg:grid-cols-3 gap-8">
-              <div className="lg:col-span-2">
-                <Card className="h-full">
-                  <CardHeader>
-                    <CardTitle className="text-2xl text-blue-900">About {municipalityName}</CardTitle>
-                    <CardDescription className="text-lg">Golf Cart Services in Lehigh County, PA</CardDescription>
-                  </CardHeader>
-                  <CardContent className="space-y-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      {description}
-                    </p>
-
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <div>
-                        <h3 className="font-semibold text-blue-900 mb-3 flex items-center">
-                          <MapPin className="h-5 w-5 mr-2 text-orange-500" />
-                          Local Information
-                        </h3>
-                        <div className="space-y-2 text-sm text-gray-600">
-                          <div><strong>Population:</strong> {population}</div>
-                          <div><strong>ZIP Codes:</strong> {zipCodes.join(", ")}</div>
-                          <div><strong>County:</strong> Lehigh County</div>
-                          <div><strong>State:</strong> Pennsylvania</div>
-                        </div>
-                      </div>
-
-                      <div>
-                        <h3 className="font-semibold text-blue-900 mb-3 flex items-center">
-                          <Clock className="h-5 w-5 mr-2 text-orange-500" />
-                          Service Hours
-                        </h3>
-                        <div className="space-y-1 text-sm text-gray-600">
-                          <div>Monday - Friday: 9:00 AM - 6:00 PM</div>
-                          <div>Saturday: 9:00 AM - 5:00 PM</div>
-                          <div>Sunday: 10:00 AM - 4:00 PM</div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {localLandmarks.length > 0 && (
-                      <div>
-                        <h3 className="font-semibold text-blue-900 mb-3">Local Landmarks & Attractions</h3>
-                        <div className="flex flex-wrap gap-2">
-                          {localLandmarks.map((landmark, index) => (
-                            <Badge key={index} variant="secondary" className="text-xs">
-                              {landmark}
-                            </Badge>
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    {golfCourses.length > 0 && (
-                      <div>
-                        <h3 className="font-semibold text-blue-900 mb-3">Local Golf Courses</h3>
-                        <div className="flex flex-wrap gap-2">
-                          {golfCourses.map((course, index) => (
-                            <Badge key={index} variant="outline" className="text-xs">
-                              {course}
-                            </Badge>
-                          ))}
-                        </div>
-                      </div>
-                    )}
-                  </CardContent>
-                </Card>
-              </div>
-
-              {/* Services Sidebar */}
-              <div className="space-y-6">
-                <Card>
-                  <CardHeader>
-                    <CardTitle className="text-xl text-blue-900">Our Services</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="flex items-start gap-3">
-                      <Car className="h-5 w-5 text-orange-500 mt-0.5" />
-                      <div>
-                        <h4 className="font-semibold text-sm">Golf Cart Sales</h4>
-                        <p className="text-xs text-gray-600">New & used EVOLUTION and DENAGO models</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Users className="h-5 w-5 text-orange-500 mt-0.5" />
-                      <div>
-                        <h4 className="font-semibold text-sm">Rental Services</h4>
-                        <p className="text-xs text-gray-600">Daily, weekly, and monthly rentals</p>
-                      </div>
-                    </div>
-                    <div className="flex items-start gap-3">
-                      <Wrench className="h-5 w-5 text-orange-500 mt-0.5" />
-                      <div>
-                        <h4 className="font-semibold text-sm">Service & Repair</h4>
-                        <p className="text-xs text-gray-600">Professional maintenance and repairs</p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                <Card>
-                  <CardHeader>
-                    <CardTitle className="text-xl text-blue-900">Contact Information</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="flex items-center gap-3">
-                      <Phone className="h-5 w-5 text-orange-500" />
-                      <div>
-                        <p className="font-semibold text-sm">1-844-844-6638</p>
-                        <p className="text-xs text-gray-600">Call for immediate assistance</p>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <Mail className="h-5 w-5 text-orange-500" />
-                      <div>
-                        <p className="font-semibold text-sm">info@lehighgolfcarts.com</p>
-                        <p className="text-xs text-gray-600">Email us your questions</p>
-                      </div>
-                    </div>
-                    <a href={`tel:${businessPhone}`}>
-                      <Button className="w-full bg-blue-900 hover:bg-blue-800">
-                        Call {businessPhone}
-                      </Button>
-                    </a>
-                  </CardContent>
-                </Card>
+      {/* Hero Section with Local Focus */}
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" 
+               style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <Badge className="bg-theme-orange text-white mb-4">
+                Serving {townName}, PA
+              </Badge>
+              <h1 className="text-5xl font-bold mb-6 leading-tight">
+                Golf Carts {townName} PA - Premium Electric Cart Dealer
+              </h1>
+              <p className="text-xl mb-8 text-gray-100">
+                Professional golf cart sales, service, and rentals in {townName}, Pennsylvania. 
+                Premium Denago and Evolution electric golf carts with expert local service and free delivery.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Link href="/inventory">
+                  <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                    View Inventory
+                  </Button>
+                </Link>
+                <a href="tel:1-844-844-6638">
+                  <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">
+                    Call 1-844-844-6638
+                  </Button>
+                </a>
               </div>
             </div>
+            <div className="relative">
+              <img 
+                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                alt={`Golf Cart in ${townName} PA`}
+                className="w-full h-auto max-w-lg mx-auto"
+              />
+            </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* CTA Section */}
-        <section className="py-16 px-4 bg-blue-900 text-white">
-          <div className="container mx-auto max-w-4xl text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Ready to Experience {municipalityName}'s Premier Golf Cart Service?
+      {/* Why Choose Lehigh County Golf Carts for Your Town */}
+      <section className="py-16 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4 text-gray-900">
+              Why {townName} Residents Choose Lehigh County Golf Carts
             </h2>
-            <p className="text-xl mb-8 text-blue-100">
-              Join hundreds of satisfied customers across Lehigh County who trust us for their golf cart needs.
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              {serviceDescription} We understand the unique needs of {townName} customers.
             </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            <div className="text-center bg-white p-6 rounded-lg shadow-sm">
+              <div className="bg-theme-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Truck className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Free Local Delivery</h3>
+              <p className="text-gray-600">
+                Complimentary delivery and setup throughout {townName} and surrounding Lehigh County areas.
+              </p>
+            </div>
+
+            <div className="text-center bg-white p-6 rounded-lg shadow-sm">
+              <div className="bg-theme-orange w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Wrench className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Expert Service</h3>
+              <p className="text-gray-600">
+                Professional maintenance and repair services with certified technicians serving {townName}.
+              </p>
+            </div>
+
+            <div className="text-center bg-white p-6 rounded-lg shadow-sm">
+              <div className="bg-theme-orange w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <DollarSign className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Best Pricing</h3>
+              <p className="text-gray-600">
+                Competitive pricing with 0% financing options available for {townName} customers.
+              </p>
+            </div>
+
+            <div className="text-center bg-white p-6 rounded-lg shadow-sm">
+              <div className="bg-theme-orange w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Full Warranty</h3>
+              <p className="text-gray-600">
+                Comprehensive warranty coverage with local support for all {townName} customers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Local Golf Cart Services */}
+      <section className="py-16 px-4 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">
+                Complete Golf Cart Services in {townName}
+              </h2>
+              <p className="text-lg text-gray-600 mb-8">
+                From sales to service, we provide comprehensive golf cart solutions for {townName} residents and businesses.
+              </p>
+
+              <div className="space-y-4">
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">New Golf Cart Sales</h3>
+                    <p className="text-gray-600">Premium Denago and Evolution electric golf carts with full warranties</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Professional Service & Repair</h3>
+                    <p className="text-gray-600">Expert maintenance and repair services by certified technicians</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Golf Cart Rentals</h3>
+                    <p className="text-gray-600">Daily, weekly, and monthly rental options for temporary needs</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Parts & Accessories</h3>
+                    <p className="text-gray-600">Genuine parts and custom accessories for all golf cart brands</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <iframe 
+                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.4911!3d40.6023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c43e8b1f6c1e5d%3A0x5b2e6f7b5b5e7b5b!2s${encodeURIComponent(townName)}%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus`}
+                  className="w-full h-80"
+                  style={{border: 0}} 
+                  allowFullScreen={true} 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title={`${townName}, PA Golf Cart Service Area Map`}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Information for Local Customers */}
+      <section className="py-16 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold mb-4 text-gray-900">
+              Contact Lehigh County Golf Carts - Serving {townName}
+            </h2>
+            <p className="text-xl text-gray-600">
+              Ready to find your perfect golf cart? Contact us today for personalized service.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
+              <Phone className="w-8 h-8 text-theme-orange mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Call Us</h3>
+              <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">
+                1-844-844-6638
+              </a>
+              <p className="text-sm text-gray-600 mt-2">{businessHours}</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
+              <Mail className="w-8 h-8 text-theme-orange mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Email Us</h3>
+              <a href={`mailto:${businessEmail}`} className="text-theme-orange hover:underline">
+                {businessEmail}
+              </a>
+              <p className="text-sm text-gray-600 mt-2">Quick response guaranteed</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
+              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Service Area</h3>
+              <p className="text-gray-600">{townName} & All Lehigh County</p>
+              <p className="text-sm text-gray-600 mt-2">Free delivery available</p>
+            </div>
+          </div>
+
+          <div className="text-center">
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/inventory">
-                <Button size="lg" className="bg-orange-500 hover:bg-orange-600 px-8 py-3">
-                  Browse Inventory
+              <Link href="/inventory">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  View Our Inventory
                 </Button>
               </Link>
-              <Link to={`/rentals/${municipalityName.toLowerCase().replace(/\s+/g, '-')}`}>
-                <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3">
-                  View Rentals
+              <Link href="/contact">
+                <Button size="lg" variant="outline" className="text-gray-900 border-gray-900 hover:bg-gray-900 hover:text-white">
+                  Get a Quote
                 </Button>
               </Link>
             </div>
           </div>
-        </section>
-      </div>
-    </>
+        </div>
+      </section>
+    </div>
   );
-};
+}
 
-// Individual municipality pages
-export const AlburtisPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Alburtis"
-    pageUrl="/towns/alburtis"
-    zipCodes={["18011"]}
-    population="2,596"
-    description="Alburtis is a charming borough in Lehigh County, Pennsylvania, known for its close-knit community and suburban charm. Our golf cart services serve both residential customers and local businesses, providing reliable transportation solutions for this growing community."
-    localLandmarks={["Alburtis Community Park", "Lock Ridge Trail", "Lehigh County Historical Society"]}
-    golfCourses={["Olde Homestead Golf Club", "Rolling Green Golf Course"]}
-  />
-);
+// Generate all Lehigh County town pages
+export function AlburtisPage() {
+  return <LehighCountyTownPage townName="Alburtis" townType="Borough" slug="/alburtis-borough-golf-carts" />;
+}
 
-export const AllentownPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Allentown"
-    pageUrl="/towns/allentown"
-    zipCodes={["18101", "18102", "18103", "18104", "18105", "18106", "18109"]}
-    population="125,845"
-    description="As the largest city in Lehigh County and third-largest in Pennsylvania, Allentown is a major economic hub with diverse neighborhoods and extensive recreational facilities. Our golf cart services cater to the city's numerous golf courses, residential communities, and commercial establishments."
-    localLandmarks={["PPL Center", "Allentown Art Museum", "Coca-Cola Park", "Cedar Creek Parkway", "West Park"]}
-    golfCourses={["Allentown Municipal Golf Course", "Woodstone Country Club", "Whitetail Golf Club"]}
-  />
-);
+export function AllentownPage() {
+  return <LehighCountyTownPage townName="Allentown" townType="City" slug="/allentown-city-golf-carts" />;
+}
 
-export const BreinigsvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Breinigsville"
-    pageUrl="/towns/breinigsville"
-    zipCodes={["18031"]}
-    population="7,495"
-    description="Breinigsville is a rapidly growing community in Lehigh County, featuring new residential developments and modern amenities. Our golf cart services support the area's expanding suburban lifestyle and recreational needs."
-    localLandmarks={["Breinigsville Park", "Upper Macungie Township Building", "Lehigh Valley Mall"]}
-    golfCourses={["Bear Creek Golf Club", "Shepherd Hills Golf Club"]}
-  />
-);
+export function BreinigsvillePage() {
+  return <LehighCountyTownPage townName="Breinigsville" townType="Borough" slug="/breinigsville-area-golf-carts" />;
+}
 
-export const CatasauquaPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Catasauqua"
-    pageUrl="/towns/catasauqua"
-    zipCodes={["18032"]}
-    population="6,518"
-    description="Historic Catasauqua, known as 'The Cement City,' is a borough rich in industrial heritage along the Lehigh River. Our golf cart services serve both the historic downtown area and surrounding residential neighborhoods."
-    localLandmarks={["Catasauqua Park & Pool", "Historic Downtown Catasauqua", "Lehigh River Trail", "George Taylor House"]}
-    golfCourses={["Northampton Country Club", "Green Pond Country Club"]}
-  />
-);
+export function CatasauquaPage() {
+  return <LehighCountyTownPage townName="Catasauqua" townType="Borough" slug="/catasauqua-borough-golf-carts" />;
+}
 
-export const CenterValleyPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Center Valley"
-    pageUrl="/towns/center-valley"
-    zipCodes={["18034"]}
-    population="8,500"
-    description="Center Valley is an upscale unincorporated community known for its excellent schools, shopping centers, and proximity to DeSales University. Our premium golf cart services cater to the area's affluent residential communities and recreational facilities."
-    localLandmarks={["DeSales University", "Center Valley Club", "Promenade Shops", "Saucon Valley Country Club"]}
-    golfCourses={["Saucon Valley Country Club", "Bethlehem Golf Club", "Green Pond Country Club"]}
-  />
-);
+export function CenterValleyPage() {
+  return <LehighCountyTownPage townName="Center Valley" townType="Borough" slug="/center-valley-area-golf-carts" />;
+}
 
-export const CoopersburgPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Coopersburg"
-    pageUrl="/towns/coopersburg"
-    zipCodes={["18036"]}
-    population="2,447"
-    description="Coopersburg is a small borough in southern Lehigh County, offering small-town charm with modern conveniences. Our golf cart services support the community's recreational activities and local businesses."
-    localLandmarks={["Coopersburg Borough Park", "Coopersburg Community Day", "Liberty Bell Museum Replica"]}
-    golfCourses={["Limekiln Golf Club", "Shepherd Hills Golf Club"]}
-  />
-);
+export function CoopersburgPage() {
+  return <LehighCountyTownPage townName="Coopersburg" townType="Borough" slug="/coopersburg-borough-golf-carts" />;
+}
 
-export const CoplayPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Coplay"
-    pageUrl="/towns/coplay"
-    zipCodes={["18037"]}
-    population="3,348"
-    description="Coplay is a historic borough known for its cement manufacturing heritage and close community ties. Our golf cart services serve residential areas and support local recreational activities along the Lehigh River."
-    localLandmarks={["Coplay Cement Company Kilns", "Coplay Borough Park", "Lehigh River Trail"]}
-    golfCourses={["Northampton Country Club", "Green Pond Country Club"]}
-  />
-);
+export function CoplayPage() {
+  return <LehighCountyTownPage townName="Coplay" townType="Borough" slug="/coplay-borough-golf-carts" />;
+}
 
-export const EastTexasPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="East Texas"
-    pageUrl="/towns/east-texas"
-    zipCodes={["18046"]}
-    population="1,200"
-    description="East Texas is a small rural community in Lehigh County, characterized by agricultural lands and residential properties. Our golf cart services provide convenient transportation for rural properties and recreational use."
-    localLandmarks={["East Texas Fire Company", "Local Farmlands", "Rural Heritage Sites"]}
-    golfCourses={["Center Valley Club", "Brookside Country Club"]}
-  />
-);
+export function EastTexasPage() {
+  return <LehighCountyTownPage townName="East Texas" townType="Borough" slug="/east-texas-area-golf-carts" />;
+}
 
-export const EmmausPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Emmaus"
-    pageUrl="/towns/emmaus"
-    zipCodes={["18049"]}
-    population="11,652"
-    description="Emmaus is a vibrant borough known as 'The Borough of Parks' with over 20 parks and recreational facilities. Our golf cart services support the community's active lifestyle and numerous outdoor activities."
-    localLandmarks={["Emmaus Community Park", "Kemmerer Park", "East Penn School District", "Emmaus Theatre"]}
-    golfCourses={["Whitetail Golf Club", "Steel Club"]}
-  />
-);
+export function EmmausPage() {
+  return <LehighCountyTownPage townName="Emmaus" townType="Borough" slug="/emmaus-borough-golf-carts" />;
+}
 
-export const FogelsvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Fogelsville"
-    pageUrl="/towns/fogelsville"
-    zipCodes={["18051"]}
-    population="3,500"
-    description="Fogelsville is an unincorporated community in Lehigh County, featuring a mix of residential and commercial development. Our golf cart services cater to both residential customers and local businesses in this growing area."
-    localLandmarks={["Fogelsville Hotel", "Route 100 Corridor", "Local Shopping Centers"]}
-    golfCourses={["Olde Homestead Golf Club", "Iron Lakes Country Club"]}
-  />
-);
+export function FogelsvillePage() {
+  return <LehighCountyTownPage townName="Fogelsville" townType="Borough" slug="/fogelsville-area-golf-carts" />;
+}
 
-export const GermansvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Germansville"
-    pageUrl="/towns/germansville"
-    zipCodes={["18053"]}
-    population="850"
-    description="Germansville is a small rural community in northern Lehigh County, surrounded by scenic countryside and agricultural lands. Our golf cart services provide practical transportation solutions for rural properties and recreational activities."
-    localLandmarks={["Germansville Fire Company", "Rural Countryside", "Historic Farmsteads"]}
-    golfCourses={["Bucknell Golf Club", "Woodstone Country Club"]}
-  />
-);
+export function GermansvillePage() {
+  return <LehighCountyTownPage townName="Germansville" townType="Borough" slug="/germansville-area-golf-carts" />;
+}
 
-export const LaurysStationPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Laurys Station"
-    pageUrl="/towns/laurys-station"
-    zipCodes={["18059"]}
-    population="1,100"
-    description="Laurys Station is a historic railroad community in Lehigh County, maintaining its rural character while offering modern amenities. Our golf cart services support both residential needs and recreational activities in this charming area."
-    localLandmarks={["Historic Railroad Heritage", "Laurys Station Fire Company", "Scenic Rural Roads"]}
-    golfCourses={["Center Valley Club", "Woodstone Country Club"]}
-  />
-);
+export function LaurysStationPage() {
+  return <LehighCountyTownPage townName="Laurys Station" townType="Borough" slug="/laurys-station-area-golf-carts" />;
+}
 
-export const LimeportPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Limeport"
-    pageUrl="/towns/limeport"
-    zipCodes={["18060"]}
-    population="650"
-    description="Limeport is a small unincorporated community known for its historic lime industry heritage and rural setting. Our golf cart services provide convenient transportation for residents and support local recreational activities."
-    localLandmarks={["Historic Lime Quarries", "Limeport Stadium", "Rural Heritage Sites"]}
-    golfCourses={["Green Pond Country Club", "Northampton Country Club"]}
-  />
-);
+export function LimeportPage() {
+  return <LehighCountyTownPage townName="Limeport" townType="Borough" slug="/limeport-area-golf-carts" />;
+}
 
-export const MacungiePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Macungie"
-    pageUrl="/towns/macungie"
-    zipCodes={["18062"]}
-    population="3,257"
-    description="Macungie is a historic borough in Lehigh County, famous for its annual Das Awkscht Fescht and well-preserved Victorian architecture. Our golf cart services serve both the historic downtown area and surrounding residential neighborhoods."
-    localLandmarks={["Macungie Memorial Park", "Historic Main Street", "Das Awkscht Fescht Grounds", "Macungie Institute"]}
-    golfCourses={["Olde Homestead Golf Club", "Bear Creek Golf Club"]}
-  />
-);
+export function MacungiePage() {
+  return <LehighCountyTownPage townName="Macungie" townType="Borough" slug="/macungie-borough-golf-carts" />;
+}
 
-export const NeffsPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Neffs"
-    pageUrl="/towns/neffs"
-    zipCodes={["18065"]}
-    population="900"
-    description="Neffs is a small rural community in Lehigh County, characterized by its agricultural heritage and scenic countryside. Our golf cart services provide practical transportation solutions for rural properties and recreational use."
-    localLandmarks={["Neffs Fire Company", "Agricultural Lands", "Historic Rural Roads"]}
-    golfCourses={["Center Valley Club", "Woodstone Country Club"]}
-  />
-);
+export function NeffsPage() {
+  return <LehighCountyTownPage townName="Neffs" townType="Borough" slug="/neffs-area-golf-carts" />;
+}
 
-export const NewTripoliPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="New Tripoli"
-    pageUrl="/towns/new-tripoli"
-    zipCodes={["18066"]}
-    population="2,800"
-    description="New Tripoli is a charming rural community in Lehigh County, known for its scenic beauty and outdoor recreation opportunities. Our golf cart services support residential customers and recreational activities in this picturesque area."
-    localLandmarks={["New Tripoli Fire Company", "Scenic Mountain Views", "Rural Heritage Trail"]}
-    golfCourses={["Woodstone Country Club", "Bucknell Golf Club"]}
-  />
-);
+export function NewTripoliPage() {
+  return <LehighCountyTownPage townName="New Tripoli" townType="Borough" slug="/new-tripoli-area-golf-carts" />;
+}
 
-export const OldZionsvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Old Zionsville"
-    pageUrl="/towns/old-zionsville"
-    zipCodes={["18068"]}
-    population="1,200"
-    description="Old Zionsville is a historic community in Lehigh County, maintaining its rural character and agricultural roots. Our golf cart services provide convenient transportation for residents and support local recreational activities."
-    localLandmarks={["Historic Village Center", "Old Zionsville Fire Company", "Rural Heritage Sites"]}
-    golfCourses={["Green Pond Country Club", "Northampton Country Club"]}
-  />
-);
+export function OldZionsvillePage() {
+  return <LehighCountyTownPage townName="Old Zionsville" townType="Borough" slug="/old-zionsville-area-golf-carts" />;
+}
 
-export const OrefieldPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Orefield"
-    pageUrl="/towns/orefield"
-    zipCodes={["18069"]}
-    population="6,500"
-    description="Orefield is a growing unincorporated community in Lehigh County, featuring modern residential developments and convenient access to major highways. Our golf cart services cater to the area's suburban lifestyle and recreational needs."
-    localLandmarks={["Orefield Middle School", "Route 309 Corridor", "Residential Communities"]}
-    golfCourses={["Whitetail Golf Club", "Steel Club"]}
-  />
-);
+export function OrefieldPage() {
+  return <LehighCountyTownPage townName="Orefield" townType="Borough" slug="/orefield-area-golf-carts" />;
+}
 
-export const SchnecksvillePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Schnecksville"
-    pageUrl="/towns/schnecksville"
-    zipCodes={["18078"]}
-    population="8,200"
-    description="Schnecksville is a vibrant community in Lehigh County, home to Lehigh Carbon Community College and various recreational facilities. Our golf cart services support both residential and educational institution needs."
-    localLandmarks={["Lehigh Carbon Community College", "Trexler Memorial Park", "Schnecksville Fire Company"]}
-    golfCourses={["Woodstone Country Club", "Steel Club"]}
-  />
-);
+export function SchnecksvillePage() {
+  return <LehighCountyTownPage townName="Schnecksville" townType="Borough" slug="/schnecksville-area-golf-carts" />;
+}
 
-export const SlatedalePage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Slatedale"
-    pageUrl="/towns/slatedale"
-    zipCodes={["18079"]}
-    population="2,100"
-    description="Slatedale is a historic community in Lehigh County, known for its slate industry heritage and rural setting. Our golf cart services provide practical transportation solutions for residents and support recreational activities."
-    localLandmarks={["Historic Slate Quarries", "Slatedale Fire Company", "Rural Heritage Trail"]}
-    golfCourses={["Bucknell Golf Club", "Woodstone Country Club"]}
-  />
-);
+export function SlatedalePage() {
+  return <LehighCountyTownPage townName="Slatedale" townType="Borough" slug="/slatedale-area-golf-carts" />;
+}
 
-export const SlatingtonPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Slatington"
-    pageUrl="/towns/slatington"
-    zipCodes={["18080"]}
-    population="4,232"
-    description="Slatington is the 'Slate Capital of the World,' a historic borough with a rich industrial heritage. Our golf cart services serve both the historic downtown area and surrounding residential neighborhoods."
-    localLandmarks={["Slatington Main Street", "Historic Slate Works", "Slatington Community Park", "Memorial Park"]}
-    golfCourses={["Bucknell Golf Club", "Mountain Manor Inn & Golf Club"]}
-  />
-);
+export function SlatingtonPage() {
+  return <LehighCountyTownPage townName="Slatington" townType="Borough" slug="/slatington-borough-golf-carts" />;
+}
 
-export const TrexlertownPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Trexlertown"
-    pageUrl="/towns/trexlertown"
-    zipCodes={["18087"]}
-    population="2,500"
-    description="Trexlertown is a small community in Lehigh County, known for its bicycle racing velodrome and suburban residential areas. Our golf cart services cater to the community's recreational activities and residential needs."
-    localLandmarks={["Trexlertown Velodrome", "Trexler Memorial Park", "Lehigh Valley Velodrome"]}
-    golfCourses={["Steel Club", "Whitetail Golf Club"]}
-  />
-);
+export function TrexlertownPage() {
+  return <LehighCountyTownPage townName="Trexlertown" townType="Borough" slug="/trexlertown-area-golf-carts" />;
+}
 
-export const WhitehallPage = () => (
-  <LehighCountyMunicipalityPage
-    municipalityName="Whitehall"
-    pageUrl="/towns/whitehall"
-    zipCodes={["18052"]}
-    population="27,436"
-    description="Whitehall is one of the largest townships in Lehigh County, featuring diverse neighborhoods, excellent schools, and numerous recreational facilities. Our comprehensive golf cart services serve both residential communities and commercial establishments throughout this growing township."
-    localLandmarks={["Whitehall Township Building", "Mickley Run Golf Club", "Lehigh Valley Mall", "Cedar Creek Parkway"]}
-    golfCourses={["Mickley Run Golf Club", "Woodstone Country Club", "Whitetail Golf Club"]}
-  />
-);
+export function WhitehallPage() {
+  return <LehighCountyTownPage townName="Whitehall" townType="Township" slug="/whitehall-township-golf-carts" />;
+}
