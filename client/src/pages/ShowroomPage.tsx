@@ -273,10 +273,12 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
-              <Phone className="w-5 h-5 mr-2" />
-              Call Today
-            </Button>
+            <a href="tel:1-844-844-6638">
+              <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
+                <Phone className="w-5 h-5 mr-2" />
+                Call Today
+              </Button>
+            </a>
           </div>
         </div>
       </section>
