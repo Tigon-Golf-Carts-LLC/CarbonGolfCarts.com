@@ -42,7 +42,7 @@ import {
   CoopersburgPage, CoplayPage, EastTexasPage, EmmausPage, FogelsvillePage,
   GermansvillePage, LaurysStationPage, LimeportPage, MacungiePage, NeffsPage,
   NewTripoliPage, OldZionsvillePage, OrefieldPage, SchnecksvillePage, SlatedalePage,
-  SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage
+  SlatingtonPage, TrexlertownPage, WhitehallPage,
 } from "@/pages/towns/LehighCountyTownPages";
 
 // Lehigh County Rental Pages
@@ -102,7 +102,7 @@ export default function App() {
             <Route path="/showroom" component={ShowroomPage} />
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
-            
+
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
             <Route path="/policies/return-policy" component={ReturnPolicyPage} />
@@ -115,7 +115,7 @@ export default function App() {
             <Route path="/policies/diversity-policy" component={DiversityPolicyPage} />
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
-            
+
             {/* Lehigh County Municipality Pages */}
             <Route path="/towns/alburtis" component={AlburtisPage} />
             <Route path="/towns/allentown" component={AllentownPage} />
@@ -140,8 +140,7 @@ export default function App() {
             <Route path="/towns/slatington" component={SlatingtonPage} />
             <Route path="/towns/trexlertown" component={TrexlertownPage} />
             <Route path="/towns/whitehall" component={WhitehallPage} />
-            <Route path="/towns/zionsville" component={ZionsvillePage} />
-            
+
             {/* Lehigh County Rental Pages */}
             <Route path="/rentals/alburtis" component={AlburtisRentalPage} />
             <Route path="/rentals/allentown" component={AllentownRentalPage} />
@@ -167,7 +166,7 @@ export default function App() {
             <Route path="/rentals/trexlertown" component={TrexlertownRentalPage} />
             <Route path="/rentals/whitehall" component={WhitehallRentalPage} />
             <Route path="/rentals/zionsville" component={ZionsvilleRentalPage} />
-            
+
             {/* Vehicle Detail Pages */}
             {/* DENAGO Vehicles */}
             <Route path="/vehicles/denago-ev-city" component={DenagoEvCityPage} />
@@ -176,7 +175,7 @@ export default function App() {
             <Route path="/vehicles/denago-ev-rover-xl" component={DenagoEvRoverXlPage} />
             <Route path="/vehicles/denago-ev-rover-xl6" component={DenagoEvRoverXl6Page} />
             <Route path="/vehicles/denago-ev-rover-xxl" component={DenagoEvRoverXxlPage} />
-            
+
             {/* EVOLUTION Vehicles */}
             <Route path="/vehicles/evolution-d5-ranger-4-plus" component={EvolutionD5Ranger4PlusPage} />
             <Route path="/vehicles/evolution-d5-ranger-6-plus" component={EvolutionD5Ranger6PlusPage} />
@@ -184,7 +183,7 @@ export default function App() {
             <Route path="/vehicles/evolution-classic-4-plus" component={EvolutionClassic4PlusPage} />
             <Route path="/vehicles/evolution-carrier-6-plus" component={EvolutionCarrier6PlusPage} />
             <Route path="/vehicles/evolution-d6-max-xt4" component={EvolutionD6MaxXt4Page} />
-            
+
             {/* 404 Page */}
             <Route component={NotFound} />
           </Switch>

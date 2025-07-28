@@ -29,12 +29,12 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2010", event: "Lehigh County Golf Carts founded in Lehigh County" },
-    { year: "2012", event: "Became authorized EVOLUTION dealer" },
-    { year: "2015", event: "Expanded to serve all of Pennsylvania" },
-    { year: "2018", event: "Added DENAGO to our brand portfolio" },
-    { year: "2020", event: "Opened second service location" },
-    { year: "2023", event: "Reached 500+ satisfied customers" }
+    { year: "2008", event: "Lehigh County Golf Carts founded in Allentown" },
+    { year: "2010", event: "Became authorized EVOLUTION dealer" },
+    { year: "2013", event: "Expanded to serve all Lehigh County municipalities" },
+    { year: "2016", event: "Added DENAGO to our brand portfolio" },
+    { year: "2019", event: "Opened service center in Bethlehem" },
+    { year: "2024", event: "Reached 750+ satisfied customers across Pennsylvania" }
   ];
 
   return (
@@ -99,7 +99,7 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2010 in Lehigh County, Pennsylvania, Lehigh County Golf Carts began with a simple mission: 
+                Founded in 2008 in Lehigh County, Pennsylvania, Lehigh County Golf Carts began with a simple mission: 
                 to provide high-quality golf carts and exceptional service to customers throughout eastern Pennsylvania.
               </p>
               <p className="text-lg text-gray-600 mb-6">
@@ -124,11 +124,11 @@ export default function AboutPage() {
               <div className="bg-blue-100 p-8 rounded-lg">
                 <div className="grid grid-cols-2 gap-6 text-center">
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">500+</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">750+</div>
                     <div className="text-gray-700">Happy Customers</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">15+</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">16+</div>
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
@@ -255,15 +255,15 @@ export default function AboutPage() {
               <div className="space-y-4 mb-6">
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">TIGON Golf Carts Poconos</span>
+                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Allentown</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">TIGON Golf Carts Hatfield</span>
+                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Bethlehem</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">TIGON Golf Carts Pennsylvania</span>
+                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Emmaus</span>
                 </div>
               </div>
               <div className="flex items-center gap-4 mb-6">
