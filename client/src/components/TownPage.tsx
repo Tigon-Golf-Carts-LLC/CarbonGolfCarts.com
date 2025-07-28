@@ -352,12 +352,11 @@ export default function TownPage({ townName, townType }: TownPageProps) {
               </Card>
             </div>
 
-            {/* Google Maps Embed for the specific town */}
+            {/* Google Maps Embed for the specific town - Mobile Responsive */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
                 src={getGoogleMapsEmbedUrl(townName, townType)}
-                width="100%" 
-                height="450" 
+                className="w-full h-64 sm:h-80 md:h-96"
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 

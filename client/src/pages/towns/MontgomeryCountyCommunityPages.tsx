@@ -124,7 +124,7 @@ function MontgomeryCountyCommunityPage({ communityName, isUnincorporated = false
                 <div className="rounded-lg overflow-hidden shadow-lg">
                   <iframe 
                     src={generateSimpleGoogleMapsEmbed(communityName)} 
-                    className="w-full h-96"
+                    className="w-full h-64 sm:h-80 md:h-96"
                     style={{border: 0}} 
                     allowFullScreen={true} 
                     loading="lazy" 

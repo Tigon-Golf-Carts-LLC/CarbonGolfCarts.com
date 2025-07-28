@@ -262,7 +262,7 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
               <div className="aspect-w-16 aspect-h-9">
                 <iframe
                   src={getGoogleMapsEmbedUrl(municipality)}
-                  className="w-full h-96 border-0"
+                  className="w-full h-64 sm:h-80 md:h-96 border-0"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
