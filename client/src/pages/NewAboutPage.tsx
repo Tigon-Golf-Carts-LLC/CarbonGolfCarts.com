@@ -126,8 +126,8 @@ export default function NewAboutPage() {
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
-                    From the coastal barrier islands of Brigantine and Longport to the pine forests of Hammonton and Buena, we proudly serve all 
-                    27 municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
+                    From the rural townships of Lynn and Heidelberg to the bustling boroughs of Emmaus and Macungie, we proudly serve all 
+                    Lehigh County municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
                     less than the finest quality and service.
                   </p>
                 </div>
@@ -135,14 +135,14 @@ export default function NewAboutPage() {
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Atlantic County</div>
+                    <div className="text-sm text-gray-600">Years Serving Lehigh County</div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">500+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">27</div>
+                    <div className="text-2xl font-bold text-theme-orange">24</div>
                     <div className="text-sm text-gray-600">Municipalities Served</div>
                   </div>
                 </div>
@@ -151,24 +151,24 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200550.43524843836!2d-74.65!3d39.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c0e7e1e7e1e7e1%3A0x7e7e7e7e7e7e7e7e!2sAtlantic%20County%2C%20NJ%2C%20USA!5e0!3m2!1sen!2sus!4v1753386600000!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.4911!3d40.6023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c43e8b1f6c1e5d%3A0x5b2e6f7b5b5e7b5b!2sLehigh%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Atlantic County Service Area Map"
+                    title="Lehigh County Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Atlantic County Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Lehigh County Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Atlantic County Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Atlantic County, NJ</p>
+                      <h4 className="font-semibold text-theme-orange">Lehigh County Golf Carts</h4>
+                      <p className="text-gray-600">Serving all Lehigh County, PA</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@AtlanticCountyGolfCarts.com</p>
+                      <p className="text-gray-600">info@lehighgolfcarts.com</p>
                     </div>
                   </div>
                 </div>
