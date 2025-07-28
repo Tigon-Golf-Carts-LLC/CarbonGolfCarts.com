@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { useForm } from "react-hook-form";
@@ -72,8 +73,8 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Atlantic County Golf Carts Showroom",
-      value: "Serving Atlantic County, NJ - Call for Location",
+      label: "Lehigh County Golf Carts Showroom",
+      value: "Serving Lehigh County, PA - Call for Location",
     },
     {
       icon: Phone,
@@ -83,13 +84,13 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@AtlanticCountyGolfCarts.com",
+      value: "info@lehighgolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "AtlanticCountyGolfCarts.com",
-      link: "https://AtlanticCountyGolfCarts.com",
+      value: "lehighgolfcarts.com",
+      link: "https://lehighgolfcarts.com",
     },
   ];
 
@@ -102,10 +103,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Atlantic County Golf Carts - Get in Touch for Sales & Service"
-        description="Contact Atlantic County Golf Carts for sales, service, and support. Call 1-844-844-6638. Serving all 27 Atlantic County municipalities in New Jersey."
-        keywords="contact Atlantic County golf carts, golf cart sales New Jersey, Atlantic County showroom, golf cart service NJ"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/contact"
+        title="Contact Lehigh County Golf Carts - Get in Touch for Sales & Service"
+        description="Contact Lehigh County Golf Carts for sales, service, and support. Call 1-844-844-6638. Serving all 24 Lehigh County municipalities in Pennsylvania."
+        keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Lehigh County showroom, golf cart service PA"
+        canonicalUrl="https://lehighgolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -113,10 +114,10 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Atlantic County Golf Carts
+          Contact Lehigh County Golf Carts
         </h1>
         <p className="text-xl text-gray-600">
-          Get in touch with our team for sales, service, and support throughout Atlantic County, NJ
+          Get in touch with our team for sales, service, and support throughout Lehigh County, PA
         </p>
       </div>
 

@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Wrench, Settings, Battery, Truck, Shield, Star } from "lucide-react";
@@ -85,23 +86,23 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lehigh County Golf Cart Services - Expert Maintenance & Repair in NJ"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Lehigh County NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://LehighCountyGolfCarts.com/services"
+        title="Lehigh County Golf Cart Services - Expert Maintenance & Repair in PA"
+        description="Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
+        keywords="golf cart service Lehigh County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://lehighgolfcarts.com/services"
       />
       <AllSchemas 
         pageType="services" 
         pageData={{
           title: "Lehigh County Golf Cart Services",
-          description: "Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey. Certified technicians, quality parts, and comprehensive care.",
-          url: "https://LehighCountyGolfCarts.com/services",
+          description: "Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania. Certified technicians, quality parts, and comprehensive care.",
+          url: "https://lehighgolfcarts.com/services",
           breadcrumbs: [
-            { name: "Home", url: "https://LehighCountyGolfCarts.com/" },
-            { name: "Services", url: "https://LehighCountyGolfCarts.com/services" }
+            { name: "Home", url: "https://lehighgolfcarts.com/" },
+            { name: "Services", url: "https://lehighgolfcarts.com/services" }
           ],
           serviceName: "Golf Cart Services",
-          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Lehigh County, New Jersey",
+          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania",
           serviceOffers: [
             { price: "Contact for pricing", description: "Maintenance & Repair Services" },
             { price: "Contact for pricing", description: "Battery Service & Replacement" },
@@ -214,15 +215,15 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Service Areas</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout Montgomery County and surrounding areas
+            We proudly serve customers throughout Lehigh County and surrounding areas
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
             {[
-              "King of Prussia", "Lansdale", "Norristown", "Pottstown",
-              "Abington Township", "Upper Merion Township", "Lower Merion Township", "Cheltenham Township",
-              "Plymouth Township", "Upper Dublin Township", "Horsham Township", "Lower Providence Township",
-              "Conshohocken", "North Wales", "Ambler", "Bridgeport"
+              "Allentown", "Alburtis", "Breinigsville", "Catasauqua",
+              "Center Valley", "Coopersburg", "Coplay", "East Texas",
+              "Emmaus", "Fogelsville", "Germansville", "Laurys Station",
+              "Limeport", "Macungie", "Neffs", "New Tripoli"
             ].map((town, index) => (
               <div key={index} className="bg-gray-50 p-3 rounded-lg">
                 {town}

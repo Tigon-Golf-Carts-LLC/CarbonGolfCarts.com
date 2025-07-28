@@ -8,63 +8,25 @@ import SEOHead from "@/components/SEOHead";
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "TIGON Golf Carts Bayville",
-      address: "155 Atlantic City Blvd Bayville, NJ 08721",
-      phone: "(732) 908-7166",
-      coordinates: "39.9277698,-74.1748497",
-      googleMapsUrl: "https://www.google.com/maps?cid=16812778070531162551",
-      facebookUrl: "https://www.facebook.com/TigonGolfCartsBayville/",
-      websiteUrl: "https://tigongolfcarts.com/bayville/",
-      reviewUrl: "https://g.page/r/CbfBfMWT_FLpEBM/review",
-      city: "Bayville",
-      type: "physical"
-    },
-    {
-      name: "TIGON Golf Carts Waretown",
-      address: "526 US-9 Waretown, NJ 08758",
-      phone: "(732) 998-8146",
-      coordinates: "39.7761,-74.1968",
-      googleMapsUrl: "https://www.google.com/maps?cid=11595558320608622005",
-      facebookUrl: "https://www.facebook.com/TigonGolfCartsWaretown/",
-      websiteUrl: "https://tigongolfcarts.com/waretown/",
-      reviewUrl: "https://g.page/r/CbW1M1DbsuugEBM/review",
-      city: "Waretown",
-      type: "physical"
-    },
-    {
-      name: "TIGON Golf Carts Pleasantville",
-      address: "7000 Black Horse Pike, Pleasantville, NJ 08232",
-      phone: "(640) 444-3094",
-      coordinates: "39.38812835576412,-74.5186949022294",
-      googleMapsUrl: "https://www.google.com/maps?cid=7635149767591436869",
-      facebookUrl: "https://www.facebook.com/TigonGolfCartPleasantville",
-      websiteUrl: "https://tigongolfcarts.com/pleasantville/",
-      pinterestUrl: "https://www.pinterest.com/tigongolfcarts/tigon-golf-carts-in-pleasantville-nj/",
-      reviewUrl: "https://g.page/r/CUWiMchCgPVpEBM/review",
-      city: "Pleasantville",
-      type: "physical"
-    },
-    {
-      name: "TIGON Golf Carts New Jersey",
-      address: "Serving All of New Jersey",
+      name: "Lehigh County Golf Carts Main Showroom",
+      address: "Serving Lehigh County, PA - Call for Location",
       phone: "1-844-844-6638",
-      coordinates: "40.073132,-74.724323",
-      googleMapsUrl: "https://www.google.com/maps?cid=15178469885958324473",
-      youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsNewJersey",
-      websiteUrl: "https://tigongolfcarts.com/new-jersey/",
-      reviewUrl: "https://g.page/r/CfmAgjrxwaTSEBM/review",
-      city: "New Jersey",
-      type: "online"
+      coordinates: "40.6031, -75.4901",
+      googleMapsUrl: "https://www.google.com/maps?q=Lehigh+County,+PA",
+      websiteUrl: "https://lehighgolfcarts.com/",
+      reviewUrl: "https://g.page/r/lehighgolfcarts",
+      city: "Lehigh County",
+      type: "physical"
     }
   ];
 
   return (
     <>
       <SEOHead 
-        title="Atlantic County Golf Cart Showroom | TIGON Golf Carts Locations NJ"
-        description="Visit our TIGON Golf Cart showroom locations serving Atlantic County, NJ. Bayville, Waretown, Pleasantville, and statewide locations with complete DENAGO and EVOLUTION golf cart lineup."
-        keywords="golf cart showroom Atlantic County, TIGON Golf Carts New Jersey, golf cart dealership Bayville, golf cart sales Waretown NJ, Pleasantville golf carts, DENAGO EVOLUTION showroom"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/showroom"
+        title="Lehigh County Golf Cart Showroom | Golf Cart Sales PA"
+        description="Visit our Lehigh County Golf Cart showroom serving all of Pennsylvania. Complete DENAGO and EVOLUTION golf cart lineup with expert service and support."
+        keywords="golf cart showroom Lehigh County, golf cart dealership Pennsylvania, golf cart sales Allentown, DENAGO EVOLUTION showroom"
+        canonicalUrl="https://lehighgolfcarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -73,11 +35,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Atlantic County Golf Cart Showroom
+            Lehigh County Golf Cart Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Visit our TIGON Golf Cart dealership locations serving Atlantic County, New Jersey. 
-            Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person or online.
+            Visit our Lehigh County Golf Cart dealership serving all of Pennsylvania. 
+            Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -92,11 +54,11 @@ export default function ShowroomPage() {
       <section className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Four convenient locations serving Atlantic County and all of New Jersey</p>
+            <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Location</h2>
+            <p className="text-xl text-gray-600">Serving Lehigh County and all of Pennsylvania</p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-1 lg:grid-cols-1 xl:grid-cols-1 gap-8 max-w-2xl mx-auto">
             {locations.map((location, index) => (
               <Card key={index} className="hover:shadow-xl transition-shadow border border-gray-200 hover:border-theme-orange h-full">
                 <CardHeader className="pb-3">
@@ -121,7 +83,7 @@ export default function ShowroomPage() {
                     </div>
                   </div>
                 </CardHeader>
-                
+
                 <CardContent>
                   <div className="space-y-3">
                     {/* Address */}
@@ -145,15 +107,9 @@ export default function ShowroomPage() {
                       <Clock className="w-4 h-4 text-theme-orange mt-0.5 flex-shrink-0" />
                       <div>
                         <p className="text-sm font-medium text-gray-900">Business Hours</p>
-                        {location.type === "physical" ? (
-                          <>
-                            <p className="text-gray-600 text-xs">Mon-Fri: 9:00 AM - 5:00 PM</p>
-                            <p className="text-gray-600 text-xs">Sat: 9:00 AM - 5:00 PM</p>
-                            <p className="text-gray-600 text-xs">Sun: CLOSED</p>
-                          </>
-                        ) : (
-                          <p className="text-gray-600 text-xs">24 Hours - Online Store</p>
-                        )}
+                        <p className="text-gray-600 text-xs">Mon-Fri: 9:00 AM - 5:00 PM</p>
+                        <p className="text-gray-600 text-xs">Sat: 9:00 AM - 5:00 PM</p>
+                        <p className="text-gray-600 text-xs">Sun: CLOSED</p>
                       </div>
                     </div>
 
@@ -175,18 +131,6 @@ export default function ShowroomPage() {
 
                     {/* Social Links */}
                     <div className="flex gap-2 pt-2 justify-center">
-                      {location.facebookUrl && (
-                        <a href={location.facebookUrl} target="_blank" rel="noopener noreferrer" 
-                           className="text-gray-500 hover:text-blue-600 transition-colors">
-                          <Facebook className="w-4 h-4" />
-                        </a>
-                      )}
-                      {location.youtubeUrl && (
-                        <a href={location.youtubeUrl} target="_blank" rel="noopener noreferrer"
-                           className="text-gray-500 hover:text-red-600 transition-colors">
-                          <Youtube className="w-4 h-4" />
-                        </a>
-                      )}
                       <a href={location.websiteUrl} target="_blank" rel="noopener noreferrer"
                          className="text-gray-500 hover:text-theme-orange transition-colors">
                         <ExternalLink className="w-4 h-4" />
@@ -258,6 +202,29 @@ export default function ShowroomPage() {
         </div>
       </section>
 
+      {/* Service Areas */}
+      <section className="py-16 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
+          <p className="text-xl text-gray-600 mb-8">
+            We proudly serve customers throughout Lehigh County and surrounding Pennsylvania areas
+          </p>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
+            {[
+              "Alburtis", "Allentown", "Breinigsville", "Catasauqua",
+              "Center Valley", "Coopersburg", "Coplay", "East Texas",
+              "Emmaus", "Fogelsville", "Germansville", "Laurys Station",
+              "Limeport", "Macungie", "Neffs", "New Tripoli"
+            ].map((town, index) => (
+              <div key={index} className="bg-gray-50 p-3 rounded-lg">
+                {town}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-16 px-4 bg-theme-primary text-white">
         <div className="max-w-4xl mx-auto text-center">
@@ -265,7 +232,7 @@ export default function ShowroomPage() {
             Ready to Visit Our Showroom?
           </h2>
           <p className="text-xl mb-8">
-            Visit our showroom locations in Atlantic County or shop online to see our full inventory of DENAGO and EVOLUTION golf carts.
+            Visit our showroom in Lehigh County or call us to see our full inventory of DENAGO and EVOLUTION golf carts.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">

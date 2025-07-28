@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -199,7 +200,7 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Lehigh County Golf Carts"
+        title="Golf Cart Rentals - Lehigh County Golf Carts PA"
         description="Rent premium golf carts in Lehigh County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
         keywords="golf cart rental, Lehigh County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://lehighgolfcarts.com/rentals"
@@ -208,13 +209,30 @@ export default function RentalsPage() {
       />
 
       <div className="min-h-screen bg-gray-50">
+        {/* Hero Section */}
+        <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png')"}}>
+          <div className="max-w-7xl mx-auto text-center">
+            <h1 className="text-5xl font-bold mb-6">
+              Golf Cart Rentals in Lehigh County
+            </h1>
+            <p className="text-xl mb-8 max-w-3xl mx-auto">
+              Rent premium electric golf carts throughout Lehigh County, Pennsylvania. Perfect for events, vacations, and special occasions.
+            </p>
+            <a href="tel:1-844-844-6638">
+              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                Call 1-844-844-6638
+              </Button>
+            </a>
+          </div>
+        </section>
+
         {/* Why Choose Our Rentals Section */}
         <section className="py-16 px-4 bg-gray-100">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
-              <h1 className="text-4xl font-bold mb-8 text-gray-900">
-                Why Choose Our Golf Cart Rentals?
-              </h1>
+              <h2 className="text-4xl font-bold mb-8 text-gray-900">
+                Why Choose Lehigh County Golf Cart Rentals?
+              </h2>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
