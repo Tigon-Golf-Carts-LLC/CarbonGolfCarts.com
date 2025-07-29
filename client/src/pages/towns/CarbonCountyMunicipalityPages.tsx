@@ -214,73 +214,64 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
       </section>
 
       {/* Featured Golf Carts Section */}
-      <section className="py-16 px-4 bg-white">
+      <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Featured Golf Carts Available in {municipality.name}
+              Featured Golf Carts
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Discover our premium selection of electric golf carts perfect for {municipality.name} {municipality.type} residents and businesses.
+              Check out some of our most popular models
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {featuredVehicles.map((vehicle: any) => (
-              <Card key={vehicle.id} className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  {vehicle.images && vehicle.images.length > 0 ? (
-                    <img 
-                      src={vehicle.images[0]} 
-                      alt={vehicle.name}
-                      className="w-full h-full object-cover"
-                    />
-                  ) : (
-                    <Car className="w-16 h-16 text-gray-400" />
+              <div key={vehicle.id} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <div className="relative">
+                  <div className="aspect-[4/3] bg-gray-100 flex items-center justify-center">
+                    {vehicle.images && vehicle.images.length > 0 ? (
+                      <img 
+                        src={vehicle.images[0]} 
+                        alt={vehicle.name}
+                        className="w-full h-full object-cover"
+                      />
+                    ) : (
+                      <Car className="w-16 h-16 text-gray-400" />
+                    )}
+                  </div>
+                  {vehicle.isNew && (
+                    <div className="absolute top-3 right-3 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                      NEW
+                    </div>
                   )}
                 </div>
-                <CardHeader>
-                  <div className="flex justify-between items-start">
-                    <div>
-                      <CardTitle className="text-lg">{vehicle.name}</CardTitle>
-                      <p className="text-sm text-gray-600">{vehicle.brand}</p>
-                    </div>
-                    <Badge variant={vehicle.inStock ? "default" : "secondary"}>
-                      {vehicle.inStock ? "In Stock" : "Out of Stock"}
-                    </Badge>
-                  </div>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-2 mb-4">
-                    <div className="flex justify-between text-sm">
-                      <span className="text-gray-600">Seating:</span>
-                      <span>{vehicle.specifications?.seatingCapacity || 'N/A'}</span>
-                    </div>
-                    <div className="flex justify-between text-sm">
-                      <span className="text-gray-600">Battery:</span>
-                      <span>{vehicle.specifications?.batteryType || 'Electric'}</span>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center mb-4">
-                    <span className="text-2xl font-bold text-theme-primary">
+                <div className="p-6">
+                  <h3 className="text-xl font-bold text-gray-900 mb-2">
+                    {vehicle.name}
+                  </h3>
+                  <p className="text-gray-600 text-sm mb-4 line-clamp-2">
+                    {vehicle.description || `Premium electric golf cart with advanced features and superior performance. ${vehicle.specifications?.seatingCapacity ? `Seats ${vehicle.specifications.seatingCapacity} passengers` : ''} with extended range capability.`}
+                  </p>
+                  <div className="flex justify-between items-center">
+                    <span className="text-2xl font-bold text-blue-600">
                       ${vehicle.price?.toLocaleString()}
                     </span>
+                    <Link href={`/vehicle/${vehicle.id}`}>
+                      <Button className="bg-theme-orange hover:bg-orange-600 text-white px-6 py-2 rounded-md font-semibold">
+                        View Details
+                      </Button>
+                    </Link>
                   </div>
-                  <Link href={`/vehicle/${vehicle.id}`}>
-                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
-                      View Details
-                    </Button>
-                  </Link>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             ))}
           </div>
 
           <div className="text-center">
             <Link href="/inventory">
-              <Button size="lg" className="bg-theme-primary hover:bg-blue-800 text-white px-8 py-3">
-                View All Vehicles
-                <ArrowRight className="w-5 h-5 ml-2" />
+              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3 rounded-md font-semibold">
+                View Full Inventory
               </Button>
             </Link>
           </div>
