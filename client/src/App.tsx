@@ -120,30 +120,53 @@ export default function App() {
 
             {/* Carbon County Municipality Pages - Boroughs (9) */}
             <Route path="/towns/beaver-meadows" component={BeaverMeadowsBoroughPage} />
+            <Route path="/towns/beaver-meadows-borough" component={BeaverMeadowsBoroughPage} />
             <Route path="/towns/east-side" component={EastSideBoroughPage} />
+            <Route path="/towns/east-side-borough" component={EastSideBoroughPage} />
             <Route path="/towns/jim-thorpe" component={JimThorpeBoroughPage} />
+            <Route path="/towns/jim-thorpe-borough" component={JimThorpeBoroughPage} />
             <Route path="/towns/lansford" component={LansfordBoroughPage} />
+            <Route path="/towns/lansford-borough" component={LansfordBoroughPage} />
             <Route path="/towns/lehighton" component={LehightonBoroughPage} />
+            <Route path="/towns/lehighton-borough" component={LehightonBoroughPage} />
             <Route path="/towns/parryville" component={ParryvilleBoroughPage} />
+            <Route path="/towns/parryville-borough" component={ParryvilleBoroughPage} />
             <Route path="/towns/summit-hill" component={SummitHillBoroughPage} />
+            <Route path="/towns/summit-hill-borough" component={SummitHillBoroughPage} />
             <Route path="/towns/weatherly" component={WeatherlyBoroughPage} />
+            <Route path="/towns/weatherly-borough" component={WeatherlyBoroughPage} />
             <Route path="/towns/weissport" component={WeissportBoroughPage} />
+            <Route path="/towns/weissport-borough" component={WeissportBoroughPage} />
             
             {/* Carbon County Municipality Pages - Townships (14) */}
             <Route path="/towns/banks" component={BanksTownshipPage} />
+            <Route path="/towns/banks-township" component={BanksTownshipPage} />
             <Route path="/towns/east-penn" component={EastPennTownshipPage} />
+            <Route path="/towns/east-penn-township" component={EastPennTownshipPage} />
             <Route path="/towns/franklin" component={FranklinTownshipPage} />
+            <Route path="/towns/franklin-township" component={FranklinTownshipPage} />
             <Route path="/towns/kidder" component={KidderTownshipPage} />
+            <Route path="/towns/kidder-township" component={KidderTownshipPage} />
             <Route path="/towns/kline" component={KlineTownshipPage} />
+            <Route path="/towns/kline-township" component={KlineTownshipPage} />
             <Route path="/towns/lausanne" component={LausanneTownshipPage} />
+            <Route path="/towns/lausanne-township" component={LausanneTownshipPage} />
             <Route path="/towns/lehigh" component={LehighTownshipPage} />
+            <Route path="/towns/lehigh-township" component={LehighTownshipPage} />
             <Route path="/towns/lower-towamensing" component={LowerTowamensingTownshipPage} />
+            <Route path="/towns/lower-towamensing-township" component={LowerTowamensingTownshipPage} />
             <Route path="/towns/mahoning" component={MahoningTownshipPage} />
+            <Route path="/towns/mahoning-township" component={MahoningTownshipPage} />
             <Route path="/towns/nesquehoning" component={NesquehoningTownshipPage} />
+            <Route path="/towns/nesquehoning-township" component={NesquehoningTownshipPage} />
             <Route path="/towns/packer" component={PackerTownshipPage} />
+            <Route path="/towns/packer-township" component={PackerTownshipPage} />
             <Route path="/towns/palmerton" component={PalmertonTownshipPage} />
+            <Route path="/towns/palmerton-township" component={PalmertonTownshipPage} />
             <Route path="/towns/penn-forest" component={PennForestTownshipPage} />
+            <Route path="/towns/penn-forest-township" component={PennForestTownshipPage} />
             <Route path="/towns/towamensing" component={TowamensingTownshipPage} />
+            <Route path="/towns/towamensing-township" component={TowamensingTownshipPage} />
 
             {/* SEO-friendly URL routes for Carbon County municipalities */}
             <Route path="/beaver-meadows-borough-golf-carts" component={BeaverMeadowsBoroughPage} />
