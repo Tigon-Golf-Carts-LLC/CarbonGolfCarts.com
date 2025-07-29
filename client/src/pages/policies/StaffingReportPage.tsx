@@ -4,9 +4,9 @@ export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
-        keywords="staffing report, employment, Lehigh County golf carts, workforce Pennsylvania"
+        title="Staffing Report | Carbon County Golf Carts"
+        description="Learn about Carbon County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
+        keywords="staffing report, employment, Carbon County golf carts, workforce Pennsylvania"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function StaffingReportPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Executive Summary</h2>
               <p className="mb-6">
-                Lehigh County Golf Carts maintains a dedicated workforce committed to providing 
+                Carbon County Golf Carts maintains a dedicated workforce committed to providing 
                 exceptional golf cart sales, rental, and service throughout Pennsylvania. This 
                 annual staffing report provides transparency on our employment practices, 
                 workforce composition, and professional development initiatives.
@@ -206,20 +206,20 @@ export default function StaffingReportPage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Community Impact</h2>
               <ul className="list-disc pl-6 mb-6">
-                <li><strong>Local Hiring:</strong> 85% of employees are Atlantic County residents</li>
+                <li><strong>Local Hiring:</strong> 85% of employees are Carbon County residents</li>
                 <li><strong>Economic Impact:</strong> $2.1 million in local payroll annually</li>
                 <li><strong>Volunteer Hours:</strong> 240 hours of community service by employees</li>
                 <li><strong>Educational Partnerships:</strong> Internship programs with 3 local schools</li>
-                <li><strong>Local Supplier Preference:</strong> Supporting New Jersey businesses</li>
+                <li><strong>Local Supplier Preference:</strong> Supporting Pennsylvania businesses</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Human Resources</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
-                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Carbon County Golf Carts</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p className="mb-2">Website: carbongolfcarts.com</p>
                 <p>Career opportunities and employment inquiries welcome</p>
               </div>

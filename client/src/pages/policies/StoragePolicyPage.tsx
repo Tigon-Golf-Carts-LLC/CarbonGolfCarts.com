@@ -4,9 +4,9 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Lehigh County Golf Carts"
-        description="Learn about golf cart storage services and policies at Lehigh County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
-        keywords="golf cart storage, storage policy, Lehigh County storage, Pennsylvania golf cart storage"
+        title="Storage Policy | Carbon County Golf Carts"
+        description="Learn about golf cart storage services and policies at Carbon County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
+        keywords="golf cart storage, storage policy, Carbon County storage, Pennsylvania golf cart storage"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function StoragePolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Storage Services Overview</h2>
               <p className="mb-6">
-                Lehigh County Golf Carts provides secure, climate-controlled storage services for golf carts 
+                Carbon County Golf Carts provides secure, climate-controlled storage services for golf carts 
                 at our Pennsylvania facilities. Our storage policy ensures the protection and maintenance 
                 of your investment during storage periods.
               </p>
@@ -180,10 +180,10 @@ export default function StoragePolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Storage Department</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Storage Services</strong></p>
-                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Carbon County Golf Carts</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p>Website: carbongolfcarts.com</p>
               </div>
             </div>

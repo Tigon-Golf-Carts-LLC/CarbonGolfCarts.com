@@ -4,9 +4,9 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Lehigh County Golf Carts"
-        description="Learn about Lehigh County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
-        keywords="diversity policy, equity inclusion, Lehigh County golf carts, workplace diversity Pennsylvania"
+        title="Diversity Policy | Carbon County Golf Carts"
+        description="Learn about Carbon County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
+        keywords="diversity policy, equity inclusion, Carbon County golf carts, workplace diversity Pennsylvania"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function DiversityPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Diversity</h2>
               <p className="mb-6">
-                Lehigh County Golf Carts is committed to fostering a diverse, equitable, and inclusive 
+                Carbon County Golf Carts is committed to fostering a diverse, equitable, and inclusive 
                 environment for all employees, customers, and business partners. We believe that 
                 diversity strengthens our organization and enhances our ability to serve the 
                 Pennsylvania community effectively.
@@ -198,7 +198,7 @@ export default function DiversityPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Leadership Commitment</h2>
               <p className="mb-6">
                 Our leadership team is personally committed to advancing diversity, equity, and 
-                inclusion throughout Atlantic County Golf Carts. This commitment is demonstrated 
+                inclusion throughout Carbon County Golf Carts. This commitment is demonstrated 
                 through resource allocation, policy development, and personal accountability 
                 for creating an inclusive workplace culture.
               </p>
@@ -206,10 +206,10 @@ export default function DiversityPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
-                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Carbon County Golf Carts</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p className="mb-2">Website: carbongolfcarts.com</p>
                 <p>Confidential reporting and support available</p>
               </div>

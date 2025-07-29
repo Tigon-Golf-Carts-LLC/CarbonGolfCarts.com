@@ -4,9 +4,9 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lehigh County Golf Carts"
-        description="Learn how to provide feedback to Lehigh County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
-        keywords="feedback policy, customer feedback, Lehigh County golf carts, customer service policy"
+        title="Feedback Policy | Carbon County Golf Carts"
+        description="Learn how to provide feedback to Carbon County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
+        keywords="feedback policy, customer feedback, Carbon County golf carts, customer service policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function FeedbackPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Customer Feedback</h2>
               <p className="mb-6">
-                At Lehigh County Golf Carts, we value every customer's voice. Your feedback drives our 
+                At Carbon County Golf Carts, we value every customer's voice. Your feedback drives our 
                 continuous improvement efforts and helps us provide exceptional service throughout 
                 Pennsylvania. This policy outlines how we collect, process, and act on customer feedback.
               </p>
@@ -179,10 +179,10 @@ export default function FeedbackPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Our Feedback Team</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Customer Feedback Department</strong></p>
-                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Carbon County Golf Carts</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p className="mb-2">Website: carbongolfcarts.com</p>
                 <p>We appreciate your feedback and look forward to serving you better!</p>
               </div>

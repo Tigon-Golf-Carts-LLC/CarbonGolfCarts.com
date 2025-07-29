@@ -4,9 +4,9 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Lehigh County Golf Carts"
-        description="Complete golf cart rental policy for Lehigh County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
-        keywords="rental policy, golf cart rental, Lehigh County rentals, Pennsylvania golf cart rental policy"
+        title="Rental Policy | Carbon County Golf Carts"
+        description="Complete golf cart rental policy for Carbon County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
+        keywords="rental policy, golf cart rental, Carbon County rentals, Pennsylvania golf cart rental policy"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -64,7 +64,7 @@ export default function RentalPolicyPage() {
                 <li>Keep golf cart clean and in good condition</li>
                 <li>No smoking, pets, or food/beverages in golf cart</li>
                 <li>Maximum speed and weight limits must be observed</li>
-                <li>Golf cart must remain within New Jersey unless approved</li>
+                <li>Golf cart must remain within Pennsylvania unless approved</li>
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Prohibited Uses</h3>
@@ -133,14 +133,14 @@ export default function RentalPolicyPage() {
                 <li>Cancellations within 24 hours: 50% refund</li>
                 <li>No-shows: No refund</li>
                 <li>Weather cancellations: Full refund or rescheduling available</li>
-                <li>Berks County Golf Carts may cancel due to vehicle unavailability with full refund</li>
+                <li>Carbon County Golf Carts may cancel due to vehicle unavailability with full refund</li>
               </ul>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Emergency Procedures</h2>
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Accidents</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li>Contact 911 if anyone is injured</li>
-                <li>Call Berks County Golf Carts immediately: 1-844-844-6638</li>
+                <li>Call Carbon County Golf Carts immediately: 1-844-844-6638</li>
                 <li>Do not admit fault or make statements about the incident</li>
                 <li>Take photos of damage and scene if safe to do so</li>
                 <li>Obtain contact information from other parties involved</li>
@@ -159,10 +159,10 @@ export default function RentalPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Rental Department</strong></p>
-                <p className="mb-2">Lehigh County Golf Carts</p>
+                <p className="mb-2">Carbon County Golf Carts</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638 (24/7 Support)</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p>Website: carbongolfcarts.com</p>
               </div>
             </div>

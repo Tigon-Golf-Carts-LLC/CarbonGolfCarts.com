@@ -4,9 +4,9 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Lehigh County Golf Carts"
-        description="Read the complete terms and conditions for Lehigh County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
-        keywords="terms conditions, Lehigh County golf carts, Pennsylvania golf cart terms, legal agreement"
+        title="Terms & Conditions | Carbon County Golf Carts"
+        description="Read the complete terms and conditions for Carbon County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        keywords="terms conditions, Carbon County golf carts, Pennsylvania golf cart terms, legal agreement"
       />
       
       <div className="min-h-screen bg-gray-50 py-12">
@@ -20,7 +20,7 @@ export default function TermsConditionsPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Agreement Overview</h2>
               <p className="mb-6">
-                These Terms & Conditions ("Terms") govern your use of services provided by Lehigh County Golf Carts, 
+                These Terms & Conditions ("Terms") govern your use of services provided by Carbon County Golf Carts, 
                 including golf cart sales, rentals, service, and related products. By engaging with our services, 
                 you agree to be bound by these Terms.
               </p>
@@ -73,7 +73,7 @@ export default function TermsConditionsPage() {
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Limitation of Liability</h2>
               <p className="mb-6">
-                To the maximum extent permitted by Pennsylvania law, Lehigh County Golf Carts shall not be 
+                To the maximum extent permitted by Pennsylvania law, Carbon County Golf Carts shall not be 
                 liable for any indirect, incidental, special, or consequential damages. Our total liability 
                 shall not exceed the amount paid for the specific product or service in question.
               </p>
@@ -81,15 +81,15 @@ export default function TermsConditionsPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Governing Law</h2>
               <p className="mb-6">
                 These Terms are governed by Pennsylvania state law. Any disputes shall be resolved in 
-                the courts of Lehigh County, Pennsylvania.
+                the courts of Carbon County, Pennsylvania.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
+                <p className="mb-2"><strong>Carbon County Golf Carts</strong></p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
+                <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p>Website: carbongolfcarts.com</p>
               </div>
             </div>
