@@ -1,5 +1,6 @@
 import { Route, Switch } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { HelmetProvider } from "react-helmet-async";
 import { Toaster } from "@/components/ui/toaster";
 import useScrollToTop from "@/hooks/useScrollToTop";
 import Navigation from "@/components/Navigation";
@@ -79,10 +80,11 @@ export default function App() {
   useScrollToTop();
 
   return (
-    <QueryClientProvider client={queryClient}>
-      <div className="min-h-screen flex flex-col">
-        <Navigation />
-        <main className="flex-1">
+    <HelmetProvider>
+      <QueryClientProvider client={queryClient}>
+        <div className="min-h-screen flex flex-col">
+          <Navigation />
+          <main className="flex-1">
           <Switch>
             {/* Main Pages */}
             <Route path="/" component={HomePage} />
@@ -214,8 +216,9 @@ export default function App() {
           </Switch>
         </main>
         <Footer />
+        <Toaster />
       </div>
-      <Toaster />
     </QueryClientProvider>
+  </HelmetProvider>
   );
 }
