@@ -7,6 +7,7 @@ import { MapPin, Phone, Clock, Navigation, Car, DollarSign, ArrowRight } from "l
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup from "@/components/SchemaMarkup";
 import { useQuery } from "@tanstack/react-query";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 // LocationSchema component not yet created, so commenting out for now
 // import LocationSchema from "@/components/LocationSchema";
 
@@ -49,7 +50,7 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
       {/* LocationSchema component to be added later */}
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-theme-primary to-blue-800 text-white py-16 px-4">
+      <section className="bg-gradient-to-br from-theme-primary to-blue-800 text-white py-16 px-4 bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle(`municipality-${municipality.slug}`)}>
         <div className="max-w-7xl mx-auto">
           <div className="max-w-4xl mx-auto text-center">
             <Badge variant="secondary" className="mb-4 bg-theme-orange text-white">

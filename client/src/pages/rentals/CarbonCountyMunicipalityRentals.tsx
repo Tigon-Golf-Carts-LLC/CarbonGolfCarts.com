@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { MapPin, Clock, Phone, Calendar, DollarSign, Check } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup from "@/components/SchemaMarkup";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 interface CarbonCountyMunicipalityRentalPageProps {
   municipalityName: string;
@@ -36,7 +37,7 @@ export const CarbonCountyMunicipalityRentalPage = ({
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-theme-primary to-blue-800 text-white py-16 px-4">
+        <section className="bg-gradient-to-br from-theme-primary to-blue-800 text-white py-16 px-4 bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle(`rental-${municipalityName.toLowerCase().replace(/\s+/g, '-')}`)}>
           <div className="max-w-7xl mx-auto">
             <div className="max-w-4xl mx-auto text-center">
               <Badge variant="secondary" className="mb-4 bg-theme-orange text-white">
