@@ -11,14 +11,14 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753721745051.png</image:loc>
+      <image:loc>https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753809066044.png</image:loc>
       <image:title>Carbon County Golf Carts - Premium Golf Cart Dealer</image:title>
       <image:caption>Carbon County Golf Carts logo and professional branding for Pennsylvania's premier golf cart dealership</image:caption>
       <image:geo_location>Carbon County, Pennsylvania</image:geo_location>
       <image:license>https://carbongolfcarts.com/policies/terms-conditions</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png</image:loc>
+      <image:loc>https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png</image:loc>
       <image:title>Modern Golf Cart Dealership Showroom</image:title>
       <image:caption>Professional Carbon County Golf Carts showroom featuring DENAGO and EVOLUTION electric golf carts</image:caption>
       <image:geo_location>Carbon County, Pennsylvania</image:geo_location>
@@ -295,65 +295,165 @@
     </image:image>
   </url>
 
-  <!-- Carbon County Municipality Location Pages -->
+  <!-- Carbon County Municipality Location Pages - All 23 Municipalities -->
+  <!-- Boroughs (9) -->
   <url>
-    <loc>https://carbongolfcarts.com/allentown-city-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/beaver-meadows-borough-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/east-side-borough-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/jim-thorpe-borough-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/bethlehem-city-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/lansford-borough-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/lehighton-borough-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/lower-macungie-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/parryville-borough-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/south-whitehall-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/summit-hill-borough-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/upper-macungie-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/weatherly-borough-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/whitehall-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/weissport-borough-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Townships (14) -->
+  <url>
+    <loc>https://carbongolfcarts.com/east-penn-township-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/salisbury-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/franklin-township-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/north-whitehall-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/kidder-township-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/upper-saucon-township-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/kline-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/lausanne-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/lehigh-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/lower-towamensing-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/mahoning-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/packer-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/penn-forest-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/towamensing-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/banks-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/nesquehoning-township-golf-carts</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/palmerton-township-golf-carts</loc>
     <lastmod>2025-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -415,211 +515,169 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- Carbon County Municipality Rental Pages - All 23 Rental Pages -->
+  <!-- Borough Rental Pages (9) -->
   <url>
-    <loc>https://carbongolfcarts.com/catasauqua-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/beaver-meadows-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/coopersburg-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/east-side-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/fountain-hill-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/jim-thorpe-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/lansford-borough-rentals</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/alburtis-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/lehighton-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://carbongolfcarts.com/parryville-borough-rentals</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/slatington-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/summit-hill-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/coplay-borough-golf-carts</loc>
+    <loc>https://carbongolfcarts.com/weatherly-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- Carbon County Municipality Rental Pages -->
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/allentown</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/bethlehem</loc>
+    <loc>https://carbongolfcarts.com/weissport-borough-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Township Rental Pages (14) -->
+  <url>
+    <loc>https://carbongolfcarts.com/east-penn-township-rentals</loc>
+    <lastmod>2025-01-29</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/lower-macungie</loc>
+    <loc>https://carbongolfcarts.com/franklin-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/south-whitehall</loc>
+    <loc>https://carbongolfcarts.com/kidder-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/upper-macungie</loc>
+    <loc>https://carbongolfcarts.com/kline-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/whitehall</loc>
+    <loc>https://carbongolfcarts.com/lausanne-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/salisbury</loc>
+    <loc>https://carbongolfcarts.com/lehigh-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/north-whitehall</loc>
+    <loc>https://carbongolfcarts.com/lower-towamensing-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/upper-saucon</loc>
+    <loc>https://carbongolfcarts.com/mahoning-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/lower-milford</loc>
+    <loc>https://carbongolfcarts.com/packer-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/lynn</loc>
+    <loc>https://carbongolfcarts.com/penn-forest-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/heidelberg</loc>
+    <loc>https://carbongolfcarts.com/towamensing-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/washington</loc>
+    <loc>https://carbongolfcarts.com/banks-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/weisenberg</loc>
+    <loc>https://carbongolfcarts.com/nesquehoning-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://carbongolfcarts.com/rentals/lowhill</loc>
+    <loc>https://carbongolfcarts.com/palmerton-township-rentals</loc>
     <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/emmaus</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/macungie</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/catasauqua</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/coopersburg</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/fountain-hill</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/alburtis</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/slatington</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/coplay</loc>
-    <lastmod>2025-01-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-
 
   <!-- Policy Pages -->
   <url>
