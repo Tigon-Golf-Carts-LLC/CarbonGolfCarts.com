@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { LEHIGH_COUNTY_MUNICIPALITIES } from "@/data/lehighCountyMunicipalities";
+import { CARBON_COUNTY_MUNICIPALITIES } from "@/data/carbonCountyMunicipalities";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              Lehigh County's premier golf cart dealership serving customers across 
+              Carbon County's premier golf cart dealership serving customers across 
               the region with quality carts and expert service.
             </p>
           </div>
@@ -51,7 +51,7 @@ export default function Footer() {
           <div className="md:hidden">
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-              <p className="text-gray-600 text-sm">Email: info@LehighCountyGolfCarts.com</p>
+              <p className="text-gray-600 text-sm">Email: info@CarbonCountyGolfCarts.com</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-5PM</p>
                 <p>Sat: 9AM-5PM</p>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                Lehigh County's premier golf cart dealership serving customers across 
+                Carbon County's premier golf cart dealership serving customers across 
                 the region with quality carts and expert service.
               </p>
             </div>
@@ -126,7 +126,7 @@ export default function Footer() {
               </ul>
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-                <p className="text-gray-600 text-sm">Email: info@LehighCountyGolfCarts.com</p>
+                <p className="text-gray-600 text-sm">Email: info@CarbonCountyGolfCarts.com</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-5PM</p>
                   <p>Sat: 9AM-5PM</p>
@@ -137,13 +137,13 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Towns Served - Lehigh County */}
+        {/* Towns Served - Carbon County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Lehigh County Municipalities We Serve
+            Carbon County Municipalities We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {LEHIGH_COUNTY_MUNICIPALITIES.map((municipality) => (
+            {CARBON_COUNTY_MUNICIPALITIES.map((municipality) => (
               <Link 
                 key={municipality.slug}
                 href={municipality.url} 
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Lehigh County Golf Carts. All rights reserved. | 
+              © 2025 Carbon County Golf Carts. All rights reserved. | 
               <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
               <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Lehigh County Golf Carts - Serving all 24 Lehigh County municipalities with premium golf carts and exceptional service.
+              Carbon County Golf Carts - Serving all 24 Carbon County municipalities with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

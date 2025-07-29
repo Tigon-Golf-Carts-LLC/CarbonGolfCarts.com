@@ -1,0 +1,296 @@
+import { CARBON_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/carbonCountyMunicipalities";
+import { Link } from "wouter";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { MapPin, Phone, Clock, Navigation } from "lucide-react";
+import SEOHead from "@/components/SEOHead";
+import SchemaMarkup from "@/components/SchemaMarkup";
+// LocationSchema component not yet created, so commenting out for now
+// import LocationSchema from "@/components/LocationSchema";
+
+interface CarbonCountyMunicipalityPageProps {
+  municipalitySlug: string;
+}
+
+export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyMunicipalityPageProps) {
+  const municipality = CARBON_COUNTY_MUNICIPALITIES.find(m => m.slug === municipalitySlug);
+  
+  if (!municipality) {
+    return <div>Municipality not found</div>;
+  }
+
+  const pageTitle = `${municipality.name} ${municipality.type} Golf Carts | Carbon County Golf Carts`;
+  const metaDescription = `Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Carbon County, PA. EVOLUTION & DENAGO electric golf carts. Professional installation & maintenance.`;
+
+  // Google Maps embed URL
+  const mapsUrl = `https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=${municipality.name}, PA`;
+
+  return (
+    <div className="min-h-screen bg-gray-50">
+      <SEOHead 
+        title={pageTitle}
+        description={metaDescription}
+        keywords={`${municipality.name} golf carts, ${municipality.name} ${municipality.type} PA, Carbon County golf cart sales, electric golf carts ${municipality.name}`}
+        canonicalUrl={`https://carbongolfcarts.com${municipality.url}`}
+        ogImage="https://carbongolfcarts.com/assets/carbon-county-golf-carts-logo.png"
+      />
+
+      {/* LocationSchema component to be added later */}
+
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-theme-primary to-blue-800 text-white py-16 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-4xl mx-auto text-center">
+            <Badge variant="secondary" className="mb-4 bg-theme-orange text-white">
+              Carbon County Golf Carts
+            </Badge>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+              Golf Carts in {municipality.name} {municipality.type}
+            </h1>
+            <p className="text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
+              Premium electric golf carts, professional service, and expert maintenance 
+              delivered directly to {municipality.name} {municipality.type}, Carbon County, Pennsylvania.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="/inventory">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  View Our Inventory
+                </Button>
+              </Link>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
+                  Call 1-844-844-6638
+                </Button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <section className="py-16 px-4">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 mb-16">
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                Professional Golf Cart Services in {municipality.name} {municipality.type}
+              </h2>
+              <div className="space-y-4 text-gray-600">
+                <p>
+                  Carbon County Golf Carts proudly serves {municipality.name} {municipality.type} with 
+                  premium electric golf carts from leading manufacturers EVOLUTION and DENAGO. 
+                  Our comprehensive services include sales, rentals, maintenance, and parts.
+                </p>
+                <p>
+                  Whether you need a golf cart for recreational use, commercial applications, 
+                  or community transportation in {municipality.name} {municipality.type}, 
+                  our expert team provides personalized solutions tailored to your specific needs.
+                </p>
+                <p>
+                  We deliver throughout Carbon County, Pennsylvania, ensuring residents of 
+                  {municipality.name} {municipality.type} receive prompt, professional service 
+                  and reliable golf cart solutions.
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-6">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center">
+                    <MapPin className="w-5 h-5 mr-2 text-theme-orange" />
+                    Service Coverage
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-gray-600 mb-4">
+                    We provide complete golf cart services throughout Carbon County, including:
+                  </p>
+                  <ul className="text-sm text-gray-600 space-y-1">
+                    <li>• {municipality.name} {municipality.type}</li>
+                    <li>• All Carbon County municipalities</li>
+                    <li>• Surrounding Pennsylvania communities</li>
+                    <li>• Regional delivery available</li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center">
+                    <Phone className="w-5 h-5 mr-2 text-theme-orange" />
+                    Contact Information
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="space-y-2">
+                    <p className="font-semibold">Phone: <a href="tel:1-844-844-6638" className="text-theme-orange hover:underline">1-844-844-6638</a></p>
+                    <p className="text-gray-600">Email: info@CarbonCountyGolfCarts.com</p>
+                    <div className="flex items-center text-gray-600">
+                      <Clock className="w-4 h-4 mr-2" />
+                      <span>Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</span>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+
+          {/* Services Grid */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <div className="w-12 h-12 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Navigation className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="font-semibold mb-2">Sales</h3>
+                <p className="text-sm text-gray-600">New and certified pre-owned golf carts delivered to {municipality.name}</p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <div className="w-12 h-12 bg-theme-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Clock className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="font-semibold mb-2">Rentals</h3>
+                <p className="text-sm text-gray-600">Daily, weekly, and monthly rental options for {municipality.name} residents</p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <div className="w-12 h-12 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Phone className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="font-semibold mb-2">Service</h3>
+                <p className="text-sm text-gray-600">Professional maintenance and repair services</p>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center">
+              <CardContent className="pt-6">
+                <div className="w-12 h-12 bg-theme-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                  <MapPin className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="font-semibold mb-2">Delivery</h3>
+                <p className="text-sm text-gray-600">Free delivery throughout Carbon County</p>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Call to Action */}
+          <div className="text-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="/inventory">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+                  View Our Inventory
+                </Button>
+              </Link>
+              <Link href="/contact">
+                <Button size="lg" variant="outline" className="text-gray-900 border-gray-900 hover:bg-gray-900 hover:text-white">
+                  Get a Quote
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+// Generate all Carbon County municipality pages
+export function BeaverMeadowsBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="beaver-meadows-borough" />;
+}
+
+export function BowmanstownBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="bowmanstown-borough" />;
+}
+
+export function CoaldaleBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="coaldale-borough" />;
+}
+
+export function EastSideBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="east-side-borough" />;
+}
+
+export function JimThorpeBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="jim-thorpe-borough" />;
+}
+
+export function LansfordBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="lansford-borough" />;
+}
+
+export function LehightonBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="lehighton-borough" />;
+}
+
+export function NesquehoningBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="nesquehoning-borough" />;
+}
+
+export function PalmertonBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="palmerton-borough" />;
+}
+
+export function ParryvilleBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="parryville-borough" />;
+}
+
+export function SummitHillBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="summit-hill-borough" />;
+}
+
+export function WeatherlyBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="weatherly-borough" />;
+}
+
+export function WeissportBoroughPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="weissport-borough" />;
+}
+
+// Township Pages
+export function BanksTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="banks-township" />;
+}
+
+export function EastPennTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="east-penn-township" />;
+}
+
+export function FranklinTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="franklin-township" />;
+}
+
+export function KidderTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="kidder-township" />;
+}
+
+export function LausanneTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="lausanne-township" />;
+}
+
+export function LehighTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="lehigh-township" />;
+}
+
+export function MahoningTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="mahoning-township" />;
+}
+
+export function PackerTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="packer-township" />;
+}
+
+export function PennForestTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="penn-forest-township" />;
+}
+
+export function TowamensingTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="towamensing-township" />;
+}

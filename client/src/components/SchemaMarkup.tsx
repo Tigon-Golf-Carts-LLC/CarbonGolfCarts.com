@@ -15,14 +15,14 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Lehigh County Golf Carts",
-  "alternateName": "LCGC",
-  "description": "Premier golf cart dealer in Lehigh County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://lehighgolfcarts.com",
-  "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png",
+  "name": "Carbon County Golf Carts",
+  "alternateName": "CCGC",
+  "description": "Premier golf cart dealer in Carbon County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://carbongolfcarts.com",
+  "logo": "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753721745051.png",
   "image": [
-    "https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png",
-    "https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+    "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753721745051.png",
+    "https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
@@ -30,7 +30,7 @@ export const generateOrganizationSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "PA",
     "addressCountry": "US",
-    "addressLocality": "Lehigh County"
+    "addressLocality": "Carbon County"
   },
   "areaServed": {
     "@type": "State",
@@ -40,8 +40,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.6023,
-      "longitude": -75.4714
+      "latitude": 40.8473,
+      "longitude": -75.7413
     },
     "geoRadius": "50000"
   },
@@ -50,8 +50,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/lehighgolfcarts",
-    "https://www.instagram.com/lehighgolfcarts"
+    "https://www.facebook.com/carbongolfcarts",
+    "https://www.instagram.com/carbongolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",

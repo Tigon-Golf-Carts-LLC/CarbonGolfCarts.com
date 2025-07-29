@@ -79,12 +79,12 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Lehigh County Golf Carts",
+          "name": "Carbon County Golf Carts",
           "telephone": "1-844-844-6638",
           "email": "info@lehighgolfcarts.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lehigh County",
+            "addressLocality": "Carbon County",
             "addressRegion": "PA",
             "addressCountry": "US"
           }

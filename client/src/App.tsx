@@ -38,32 +38,25 @@ import DiversityPolicyPage from "@/pages/policies/DiversityPolicyPage";
 import EthicsPolicyPage from "@/pages/policies/EthicsPolicyPage";
 import StaffingReportPage from "@/pages/policies/StaffingReportPage";
 
-// Lehigh County Town Pages
+// Carbon County Municipality Pages
 import {
-  AlburtisPage, AllentownPage, BreinigsvillePage, CatasauquaPage, CenterValleyPage,
-  CoopersburgPage, CoplayPage, EastTexasPage, EmmausPage, FogelsvillePage,
-  GermansvillePage, LaurysStationPage, LimeportPage, MacungiePage, NeffsPage,
-  NewTripoliPage, OldZionsvillePage, OrefieldPage, SchnecksvillePage, SlatedalePage,
-  SlatingtonPage, TrexlertownPage, WhitehallPage, ZionsvillePage
-} from "@/pages/towns/LehighCountyTownPages";
+  BeaverMeadowsBoroughPage, BowmanstownBoroughPage, CoaldaleBoroughPage, EastSideBoroughPage,
+  JimThorpeBoroughPage, LansfordBoroughPage, LehightonBoroughPage, NesquehoningBoroughPage,
+  PalmertonBoroughPage, ParryvilleBoroughPage, SummitHillBoroughPage, WeatherlyBoroughPage,
+  WeissportBoroughPage, BanksTownshipPage, EastPennTownshipPage, FranklinTownshipPage,
+  KidderTownshipPage, LausanneTownshipPage, LehighTownshipPage, MahoningTownshipPage,
+  PackerTownshipPage, PennForestTownshipPage, TowamensingTownshipPage
+} from "@/pages/towns/CarbonCountyMunicipalityPages";
 
-// Additional Municipality Pages
+// Carbon County Rental Pages
 import {
-  BethlehemCityPage, LowerMacungieTownshipPage, SouthWhitehallTownshipPage, UpperMacungieTownshipPage,
-  SalisburyTownshipPage, NorthWhitehallTownshipPage, UpperSauconTownshipPage, LowerMilfordTownshipPage,
-  LynnTownshipPage, HeidelbergTownshipPage, WashingtonTownshipPage, WeisenbergTownshipPage,
-  LowhillTownshipPage, FountainHillBoroughPage
-} from "@/pages/towns/LehighCountyMunicipalityPages";
-
-// New Lehigh County Location-Based Rental Pages
-import {
-  AllentownRentalPage, BethlehemRentalPage, LowerMacungieRentalPage, SouthWhitehallRentalPage,
-  UpperMacungieRentalPage, WhitehallTownshipRentalPage, SalisburyRentalPage, NorthWhitehallRentalPage,
-  UpperSauconRentalPage, LowerMilfordRentalPage, LynnRentalPage, HeidelbergRentalPage,
-  WashingtonRentalPage, WeisenbergRentalPage, LowhillRentalPage, EmmausRentalPage, MacungieRentalPage,
-  CatasauquaRentalPage, CoopersburgRentalPage, FountainHillRentalPage, AlburtisRentalPage,
-  SlatingtonRentalPage, CoplayRentalPage
-} from "@/pages/rentals/LehighCountyLocationRentals";
+  BeaverMeadowsRentalPage, BowmanstownRentalPage, CoaldaleRentalPage, EastSideRentalPage,
+  JimThorpeRentalPage, LansfordRentalPage, LehightonRentalPage, NesquehoningRentalPage,
+  PalmertonRentalPage, ParryvilleRentalPage, SummitHillRentalPage, WeatherlyRentalPage,
+  WeissportRentalPage, BanksRentalPage, EastPennRentalPage, FranklinRentalPage,
+  KidderRentalPage, LausanneRentalPage, LehighRentalPage, MahoningRentalPage,
+  PackerRentalPage, PennForestRentalPage, TowamensingRentalPage
+} from "@/pages/rentals/CarbonCountyMunicipalityRentals";
 
 // Note: Individual vehicle detail pages removed - using dynamic VehicleDetailPage instead
 
@@ -76,23 +69,31 @@ const queryClient = new QueryClient({
   },
 });
 
+const fetcher = async (url: string) => {
+  const res = await fetch(url);
+  if (!res.ok) {
+    throw new Error(`HTTP error! status: ${res.status}`);
+  }
+  return res.json();
+};
+
+queryClient.setQueryDefaults(['get'], { queryFn: ({ queryKey }) => fetcher(queryKey[0] as string) });
+
 export default function App() {
   useScrollToTop();
 
   return (
-    <HelmetProvider>
-      <QueryClientProvider client={queryClient}>
-        <div className="min-h-screen flex flex-col">
-          <Navigation />
-          <main className="flex-1">
+  <HelmetProvider>
+    <QueryClientProvider client={queryClient}>
+      <div className="min-h-screen bg-gray-50">
+        <Navigation />
+        <main>
           <Switch>
-            {/* Main Pages */}
             <Route path="/" component={HomePage} />
             <Route path="/inventory" component={NewInventoryPage} />
             <Route path="/rentals" component={RentalsPage} />
             <Route path="/services" component={NewServicesPage} />
             <Route path="/about" component={NewAboutPage} />
-
             <Route path="/denago" component={DenagoPage} />
             <Route path="/evolution" component={EvolutionPage} />
             <Route path="/vehicle/:id" component={VehicleDetailPage} />
@@ -117,98 +118,82 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Lehigh County Municipality Pages */}
-            <Route path="/towns/alburtis" component={AlburtisPage} />
-            <Route path="/towns/allentown" component={AllentownPage} />
-            <Route path="/towns/breinigsville" component={BreinigsvillePage} />
-            <Route path="/towns/catasauqua" component={CatasauquaPage} />
-            <Route path="/towns/center-valley" component={CenterValleyPage} />
-            <Route path="/towns/coopersburg" component={CoopersburgPage} />
-            <Route path="/towns/coplay" component={CoplayPage} />
-            <Route path="/towns/east-texas" component={EastTexasPage} />
-            <Route path="/towns/emmaus" component={EmmausPage} />
-            <Route path="/towns/fogelsville" component={FogelsvillePage} />
-            <Route path="/towns/germansville" component={GermansvillePage} />
-            <Route path="/towns/laurys-station" component={LaurysStationPage} />
-            <Route path="/towns/limeport" component={LimeportPage} />
-            <Route path="/towns/macungie" component={MacungiePage} />
-            <Route path="/towns/neffs" component={NeffsPage} />
-            <Route path="/towns/new-tripoli" component={NewTripoliPage} />
-            <Route path="/towns/old-zionsville" component={OldZionsvillePage} />
-            <Route path="/towns/orefield" component={OrefieldPage} />
-            <Route path="/towns/schnecksville" component={SchnecksvillePage} />
-            <Route path="/towns/slatedale" component={SlatedalePage} />
-            <Route path="/towns/slatington" component={SlatingtonPage} />
-            <Route path="/towns/trexlertown" component={TrexlertownPage} />
-            <Route path="/towns/whitehall" component={WhitehallPage} />
-            <Route path="/towns/zionsville" component={ZionsvillePage} />
+            {/* Carbon County Municipality Pages - Boroughs */}
+            <Route path="/towns/beaver-meadows" component={BeaverMeadowsBoroughPage} />
+            <Route path="/towns/bowmanstown" component={BowmanstownBoroughPage} />
+            <Route path="/towns/coaldale" component={CoaldaleBoroughPage} />
+            <Route path="/towns/east-side" component={EastSideBoroughPage} />
+            <Route path="/towns/jim-thorpe" component={JimThorpeBoroughPage} />
+            <Route path="/towns/lansford" component={LansfordBoroughPage} />
+            <Route path="/towns/lehighton" component={LehightonBoroughPage} />
+            <Route path="/towns/nesquehoning" component={NesquehoningBoroughPage} />
+            <Route path="/towns/palmerton" component={PalmertonBoroughPage} />
+            <Route path="/towns/parryville" component={ParryvilleBoroughPage} />
+            <Route path="/towns/summit-hill" component={SummitHillBoroughPage} />
+            <Route path="/towns/weatherly" component={WeatherlyBoroughPage} />
+            <Route path="/towns/weissport" component={WeissportBoroughPage} />
+            
+            {/* Carbon County Municipality Pages - Townships */}
+            <Route path="/towns/banks" component={BanksTownshipPage} />
+            <Route path="/towns/east-penn" component={EastPennTownshipPage} />
+            <Route path="/towns/franklin" component={FranklinTownshipPage} />
+            <Route path="/towns/kidder" component={KidderTownshipPage} />
+            <Route path="/towns/lausanne" component={LausanneTownshipPage} />
+            <Route path="/towns/lehigh" component={LehighTownshipPage} />
+            <Route path="/towns/mahoning" component={MahoningTownshipPage} />
+            <Route path="/towns/packer" component={PackerTownshipPage} />
+            <Route path="/towns/penn-forest" component={PennForestTownshipPage} />
+            <Route path="/towns/towamensing" component={TowamensingTownshipPage} />
 
-            {/* SEO-friendly URL routes matching footer links */}
-            <Route path="/alburtis-borough-golf-carts" component={AlburtisPage} />
-            <Route path="/allentown-city-golf-carts" component={AllentownPage} />
-            <Route path="/breinigsville-area-golf-carts" component={BreinigsvillePage} />
-            <Route path="/catasauqua-borough-golf-carts" component={CatasauquaPage} />
-            <Route path="/center-valley-area-golf-carts" component={CenterValleyPage} />
-            <Route path="/coopersburg-borough-golf-carts" component={CoopersburgPage} />
-            <Route path="/coplay-borough-golf-carts" component={CoplayPage} />
-            <Route path="/east-texas-area-golf-carts" component={EastTexasPage} />
-            <Route path="/emmaus-borough-golf-carts" component={EmmausPage} />
-            <Route path="/fogelsville-area-golf-carts" component={FogelsvillePage} />
-            <Route path="/germansville-area-golf-carts" component={GermansvillePage} />
-            <Route path="/laurys-station-area-golf-carts" component={LaurysStationPage} />
-            <Route path="/limeport-area-golf-carts" component={LimeportPage} />
-            <Route path="/macungie-borough-golf-carts" component={MacungiePage} />
-            <Route path="/neffs-area-golf-carts" component={NeffsPage} />
-            <Route path="/new-tripoli-area-golf-carts" component={NewTripoliPage} />
-            <Route path="/old-zionsville-area-golf-carts" component={OldZionsvillePage} />
-            <Route path="/orefield-area-golf-carts" component={OrefieldPage} />
-            <Route path="/schnecksville-area-golf-carts" component={SchnecksvillePage} />
-            <Route path="/slatedale-area-golf-carts" component={SlatedalePage} />
-            <Route path="/slatington-borough-golf-carts" component={SlatingtonPage} />
-            <Route path="/trexlertown-area-golf-carts" component={TrexlertownPage} />
-            <Route path="/whitehall-township-golf-carts" component={WhitehallPage} />
-            <Route path="/zionsville-borough-golf-carts" component={ZionsvillePage} />
+            {/* SEO-friendly URL routes for Carbon County municipalities */}
+            <Route path="/beaver-meadows-borough-golf-carts" component={BeaverMeadowsBoroughPage} />
+            <Route path="/bowmanstown-borough-golf-carts" component={BowmanstownBoroughPage} />
+            <Route path="/coaldale-borough-golf-carts" component={CoaldaleBoroughPage} />
+            <Route path="/east-side-borough-golf-carts" component={EastSideBoroughPage} />
+            <Route path="/jim-thorpe-borough-golf-carts" component={JimThorpeBoroughPage} />
+            <Route path="/lansford-borough-golf-carts" component={LansfordBoroughPage} />
+            <Route path="/lehighton-borough-golf-carts" component={LehightonBoroughPage} />
+            <Route path="/nesquehoning-borough-golf-carts" component={NesquehoningBoroughPage} />
+            <Route path="/palmerton-borough-golf-carts" component={PalmertonBoroughPage} />
+            <Route path="/parryville-borough-golf-carts" component={ParryvilleBoroughPage} />
+            <Route path="/summit-hill-borough-golf-carts" component={SummitHillBoroughPage} />
+            <Route path="/weatherly-borough-golf-carts" component={WeatherlyBoroughPage} />
+            <Route path="/weissport-borough-golf-carts" component={WeissportBoroughPage} />
+            <Route path="/banks-township-golf-carts" component={BanksTownshipPage} />
+            <Route path="/east-penn-township-golf-carts" component={EastPennTownshipPage} />
+            <Route path="/franklin-township-golf-carts" component={FranklinTownshipPage} />
+            <Route path="/kidder-township-golf-carts" component={KidderTownshipPage} />
+            <Route path="/lausanne-township-golf-carts" component={LausanneTownshipPage} />
+            <Route path="/lehigh-township-golf-carts" component={LehighTownshipPage} />
+            <Route path="/mahoning-township-golf-carts" component={MahoningTownshipPage} />
+            <Route path="/packer-township-golf-carts" component={PackerTownshipPage} />
+            <Route path="/penn-forest-township-golf-carts" component={PennForestTownshipPage} />
+            <Route path="/towamensing-township-golf-carts" component={TowamensingTownshipPage} />
 
-            {/* Municipality routes that match the data structure */}
-            <Route path="/bethlehem-city-golf-carts" component={BethlehemCityPage} />
-            <Route path="/lower-macungie-township-golf-carts" component={LowerMacungieTownshipPage} />
-            <Route path="/south-whitehall-township-golf-carts" component={SouthWhitehallTownshipPage} />
-            <Route path="/upper-macungie-township-golf-carts" component={UpperMacungieTownshipPage} />
-            <Route path="/salisbury-township-golf-carts" component={SalisburyTownshipPage} />
-            <Route path="/north-whitehall-township-golf-carts" component={NorthWhitehallTownshipPage} />
-            <Route path="/upper-saucon-township-golf-carts" component={UpperSauconTownshipPage} />
-            <Route path="/lower-milford-township-golf-carts" component={LowerMilfordTownshipPage} />
-            <Route path="/lynn-township-golf-carts" component={LynnTownshipPage} />
-            <Route path="/heidelberg-township-golf-carts" component={HeidelbergTownshipPage} />
-            <Route path="/washington-township-golf-carts" component={WashingtonTownshipPage} />
-            <Route path="/weisenberg-township-golf-carts" component={WeisenbergTownshipPage} />
-            <Route path="/lowhill-township-golf-carts" component={LowhillTownshipPage} />
-            <Route path="/fountain-hill-borough-golf-carts" component={FountainHillBoroughPage} />
-
-            {/* Lehigh County Location-Based Rental Pages */}
-            <Route path="/rentals/allentown" component={AllentownRentalPage} />
-            <Route path="/rentals/bethlehem" component={BethlehemRentalPage} />
-            <Route path="/rentals/lower-macungie" component={LowerMacungieRentalPage} />
-            <Route path="/rentals/south-whitehall" component={SouthWhitehallRentalPage} />
-            <Route path="/rentals/upper-macungie" component={UpperMacungieRentalPage} />
-            <Route path="/rentals/whitehall" component={WhitehallTownshipRentalPage} />
-            <Route path="/rentals/salisbury" component={SalisburyRentalPage} />
-            <Route path="/rentals/north-whitehall" component={NorthWhitehallRentalPage} />
-            <Route path="/rentals/upper-saucon" component={UpperSauconRentalPage} />
-            <Route path="/rentals/lower-milford" component={LowerMilfordRentalPage} />
-            <Route path="/rentals/lynn" component={LynnRentalPage} />
-            <Route path="/rentals/heidelberg" component={HeidelbergRentalPage} />
-            <Route path="/rentals/washington" component={WashingtonRentalPage} />
-            <Route path="/rentals/weisenberg" component={WeisenbergRentalPage} />
-            <Route path="/rentals/lowhill" component={LowhillRentalPage} />
-            <Route path="/rentals/emmaus" component={EmmausRentalPage} />
-            <Route path="/rentals/macungie" component={MacungieRentalPage} />
-            <Route path="/rentals/catasauqua" component={CatasauquaRentalPage} />
-            <Route path="/rentals/coopersburg" component={CoopersburgRentalPage} />
-            <Route path="/rentals/fountain-hill" component={FountainHillRentalPage} />
-            <Route path="/rentals/alburtis" component={AlburtisRentalPage} />
-            <Route path="/rentals/slatington" component={SlatingtonRentalPage} />
-            <Route path="/rentals/coplay" component={CoplayRentalPage} />
+            {/* Carbon County Municipality Rental Pages */}
+            <Route path="/rentals/beaver-meadows" component={BeaverMeadowsRentalPage} />
+            <Route path="/rentals/bowmanstown" component={BowmanstownRentalPage} />
+            <Route path="/rentals/coaldale" component={CoaldaleRentalPage} />
+            <Route path="/rentals/east-side" component={EastSideRentalPage} />
+            <Route path="/rentals/jim-thorpe" component={JimThorpeRentalPage} />
+            <Route path="/rentals/lansford" component={LansfordRentalPage} />
+            <Route path="/rentals/lehighton" component={LehightonRentalPage} />
+            <Route path="/rentals/nesquehoning" component={NesquehoningRentalPage} />
+            <Route path="/rentals/palmerton" component={PalmertonRentalPage} />
+            <Route path="/rentals/parryville" component={ParryvilleRentalPage} />
+            <Route path="/rentals/summit-hill" component={SummitHillRentalPage} />
+            <Route path="/rentals/weatherly" component={WeatherlyRentalPage} />
+            <Route path="/rentals/weissport" component={WeissportRentalPage} />
+            <Route path="/rentals/banks" component={BanksRentalPage} />
+            <Route path="/rentals/east-penn" component={EastPennRentalPage} />
+            <Route path="/rentals/franklin" component={FranklinRentalPage} />
+            <Route path="/rentals/kidder" component={KidderRentalPage} />
+            <Route path="/rentals/lausanne" component={LausanneRentalPage} />
+            <Route path="/rentals/lehigh" component={LehighRentalPage} />
+            <Route path="/rentals/mahoning" component={MahoningRentalPage} />
+            <Route path="/rentals/packer" component={PackerRentalPage} />
+            <Route path="/rentals/penn-forest" component={PennForestRentalPage} />
+            <Route path="/rentals/towamensing" component={TowamensingRentalPage} />
 
             {/* All vehicle detail pages handled by dynamic VehicleDetailPage component */}
 

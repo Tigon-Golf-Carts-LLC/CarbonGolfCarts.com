@@ -1,15 +1,18 @@
-# Lehigh County Golf Carts - Replit Project Guide
+# Carbon County Golf Carts - Replit Project Guide
 
 ## Overview
 
-Lehigh County Golf Carts is a full-stack web application for a Pennsylvania-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
+Carbon County Golf Carts is a full-stack web application for a Pennsylvania-based golf cart dealership. The application serves as both a marketing website and a business management platform, featuring inventory management, customer inquiries, rental systems, and comprehensive service information.
+
+**Recent Transformation**: The project has been comprehensively migrated from Lehigh County Golf Carts to Carbon County Golf Carts, including complete rebranding of domain (carbongolfcarts.com), geographic data, municipality structure, and all related content.
 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
 Theme Colors: Primary theme color #0e2e55 (dark blue), Orange accent #ff6100 for buttons and highlights.
 SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. Robots.txt allowing all bots and algorithms to crawl and index site.
-Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all pages.
+Logo: Carbon County Golf Carts logo used as primary logo and favicon across all pages.
+Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (11 boroughs, 12 townships) - no cities in Carbon County.
 
 ## System Architecture
 
@@ -61,6 +64,24 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
 - **Brand Showcase** - Featured manufacturer information
 - **Global Scroll-to-Top** - Automatic page scroll to top on route changes across all devices
 - **SEO Optimization** - Complete sitemap.xml with all pages, vehicle images, and town pages; robots.txt allowing full crawling
+
+## Recent Changes
+
+### January 29, 2025 - Comprehensive Carbon County Migration
+- **Domain Migration**: Complete transformation from lehighgolfcarts.com to carbongolfcarts.com
+- **Geographic Data**: Updated to Carbon County with 23 municipalities (11 boroughs, 12 townships)
+- **Municipality Structure**: Created new data structure in `client/src/data/carbonCountyMunicipalities.ts`
+- **Core Components Updated**: 
+  - SchemaMarkup.tsx: Updated organization data and coordinates
+  - HomePage.tsx: Complete rebranding and municipality integration
+  - Navigation.tsx: Logo and branding updates
+  - Footer.tsx: Contact information and municipality links
+- **New Pages Created**:
+  - CarbonCountyMunicipalityPages.tsx: 23 municipality pages with SEO optimization
+  - CarbonCountyMunicipalityRentals.tsx: Rental pages for all municipalities
+- **Routing System**: Complete overhaul of App.tsx with new Carbon County routes
+- **Schema Files**: Updated all schema components for Carbon County branding
+- **Infrastructure**: Updated client/index.html, server/email.ts, sitemap.xml with new domain
 
 ## Data Flow
 
@@ -120,7 +141,7 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
 ```
 
 ### SEO Implementation
-- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 23 vehicle detail pages, and all 24 Lehigh County municipality pages with proper priority settings and image metadata
+- **sitemap.xml**: Comprehensive XML sitemap including all 8 main pages, 2 brand pages, 23 vehicle detail pages, and all 22 Carbon County municipality pages with proper priority settings and image metadata
 - **robots.txt**: Configured to allow all search engines and crawlers full access with 1-second crawl delay and sitemap reference
 - **Schema Markup**: Complete structured data implementation across all page types:
   - OrganizationSchema component for business information with LocalBusiness markup

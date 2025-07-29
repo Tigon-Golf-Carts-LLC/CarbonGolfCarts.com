@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { LEHIGH_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/lehighCountyMunicipalities";
+import { CARBON_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/carbonCountyMunicipalities";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -24,31 +24,31 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lehigh County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania"
-        description="Discover premium electric golf carts from Denago and Evolution at Lehigh County Golf Carts. Expert sales, service, rentals, and financing throughout Lehigh County, PA."
-        keywords="golf carts Lehigh County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
-        canonicalUrl="https://lehighgolfcarts.com/"
+        title="Carbon County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania"
+        description="Discover premium electric golf carts from Denago and Evolution at Carbon County Golf Carts. Expert sales, service, rentals, and financing throughout Carbon County, PA."
+        keywords="golf carts Carbon County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
+        canonicalUrl="https://carbongolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Lehigh County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania",
-          description: "Discover premium electric golf carts from Denago and Evolution at Lehigh County Golf Carts. Expert sales, service, rentals, and financing throughout Lehigh County, PA.",
-          url: "https://lehighgolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://lehighgolfcarts.com/" }],
+          title: "Carbon County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania",
+          description: "Discover premium electric golf carts from Denago and Evolution at Carbon County Golf Carts. Expert sales, service, rentals, and financing throughout Carbon County, PA.",
+          url: "https://carbongolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://carbongolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Lehigh County Golf Carts helped me find the perfect cart for my needs.",
+              reviewBody: "Excellent service and quality golf carts. The team at Carbon County Golf Carts helped me find the perfect cart for my needs.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Lehigh County.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Carbon County.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -69,11 +69,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Lehigh County Golf Carts Premier Dealership
+                Carbon County Golf Carts Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Discover our extensive selection of new electric golf carts from Evolution and Denago with professional services. 
-                Serving Lehigh County, and all surrounding towns, townships, and Pennsylvania communities in Lehigh County.
+                Serving Carbon County, and all surrounding towns, townships, and Pennsylvania communities in Carbon County.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -103,7 +103,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Lehigh County Golf Carts?
+            Why Choose Carbon County Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -365,13 +365,13 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.4911!3d40.6023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c43e8b1f6c1e5d%3A0x5b2e6f7b5b5e7b5b!2sLehigh%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.7413!3d40.8473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c36b1e7b5c1e5d%3A0x5b2e6f7b5b5e7b5b!2sCarbon%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
                   loading="lazy" 
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Lehigh County, PA Map"
+                  title="Carbon County, PA Map"
                 />
               </div>
             </div>
@@ -379,18 +379,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Lehigh County Municipalities Section */}
+      {/* Carbon County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Lehigh County Municipality
+            Golf Carts for Every Carbon County Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             Professional golf cart services delivered to your city, borough, or township
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Lehigh County Municipality List - dynamically generated */}
-            {LEHIGH_COUNTY_MUNICIPALITIES.map((municipality: Municipality) => (
+            {/* Complete Carbon County Municipality List - dynamically generated */}
+            {CARBON_COUNTY_MUNICIPALITIES.map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -404,7 +404,7 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {LEHIGH_COUNTY_MUNICIPALITIES.length} Lehigh County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
+            Serving all {CARBON_COUNTY_MUNICIPALITIES.length} Carbon County municipalities! Professional golf cart sales, service, and rentals delivered throughout the region.
           </p>
         </div>
       </section>

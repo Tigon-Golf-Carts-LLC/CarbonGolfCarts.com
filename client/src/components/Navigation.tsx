@@ -35,14 +35,14 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/Lehigh County Golf Carts_1753721745051.png" 
-                alt="Lehigh County Golf Carts Logo" 
+                src="/attached_assets/Carbon County Golf Carts_1753721745051.png" 
+                alt="Carbon County Golf Carts Logo" 
                 className="h-16 w-16"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
-                <div className="text-lg font-bold text-theme-primary">LEHIGH COUNTY</div>
+                <div className="text-lg font-bold text-theme-primary">CARBON COUNTY</div>
                 <div className="text-lg font-bold text-theme-primary -mt-1">GOLF CARTS</div>
               </div>
             </Link>
