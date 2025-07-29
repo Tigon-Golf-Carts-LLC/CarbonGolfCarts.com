@@ -29,11 +29,11 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Lehigh County Golf Carts founded in Allentown" },
+    { year: "2008", event: "Carbon County Golf Carts founded in Jim Thorpe" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Lehigh County municipalities" },
+    { year: "2013", event: "Expanded to serve all Carbon County municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened service center in Bethlehem" },
+    { year: "2019", event: "Opened service center in Palmerton" },
     { year: "2024", event: "Reached 750+ satisfied customers across Pennsylvania" }
   ];
 
@@ -41,39 +41,39 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Lehigh County Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Lehigh County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://lehighgolfcarts.com/about"
+        title="About Carbon County Golf Carts - Premier Golf Cart Dealership Since 2008"
+        description="Learn about Carbon County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        keywords="about Carbon County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://carbongolfcarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Lehigh County Golf Carts",
-          description: "Learn about Lehigh County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://lehighgolfcarts.com/about",
+          title: "About Carbon County Golf Carts",
+          description: "Learn about Carbon County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
+          url: "https://carbongolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://lehighgolfcarts.com/" },
-            { name: "About", url: "https://lehighgolfcarts.com/about" }
+            { name: "Home", url: "https://carbongolfcarts.com/" },
+            { name: "About", url: "https://carbongolfcarts.com/about" }
           ],
           people: [
             {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
+              image: "/attached_assets/Carbon County Golf Carts_1753806477719.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
+              image: "/attached_assets/Carbon County Golf Carts_1753806477719.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/Lehigh County Golf Carts_1753457095668.png"
+              image: "/attached_assets/Carbon County Golf Carts_1753806477719.png"
             }
           ]
         }}
@@ -83,12 +83,12 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Lehigh County Golf Carts
+            About Carbon County Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Lehigh County's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all 24 municipalities 
-            across eastern Pennsylvania with pride and professionalism.
+            Since 2008, we've been Carbon County's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all 23 municipalities 
+            across northeastern Pennsylvania with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -108,22 +108,22 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2008 in Lehigh County, Pennsylvania, Lehigh County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout eastern Pennsylvania.
+                Founded in 2008 in Carbon County, Pennsylvania, Carbon County Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout northeastern Pennsylvania.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Lehigh County is home to Pennsylvania's third-largest city, Allentown, along with vibrant communities like 
-                Bethlehem, Emmaus, and Macungie. Our location in the heart of the Lehigh Valley drives our commitment to excellence 
-                and serves the dynamic business and residential communities throughout the region.
+                Carbon County is home to the historic town of Jim Thorpe, along with vibrant communities like 
+                Lehighton, Palmerton, and Nesquehoning. Our location in the heart of the Pocono Mountains region drives our commitment to excellence 
+                and serves the outdoor recreation and residential communities throughout the area.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Our county is known for its rich industrial heritage and modern innovation, home to major corporations and thriving 
-                small businesses. This tradition of excellence continues in our approach to golf cart sales and service, where we 
+                Our county is known for its rich outdoor recreation heritage and scenic beauty, home to state parks and thriving 
+                tourism businesses. This tradition of excellence continues in our approach to golf cart sales and service, where we 
                 combine cutting-edge technology with personalized customer care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Lehigh County's 24 municipalities, from Allentown 
-                to Emmaus, from Macungie to Slatington, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve the diverse communities across Carbon County's 23 municipalities, from Jim Thorpe 
+                to Weatherly, from Palmerton to Lansford, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -141,7 +141,7 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">24</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">23</div>
                     <div className="text-gray-700">Municipalities Served</div>
                   </div>
                   <div>
@@ -255,24 +255,24 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Lehigh County</h2>
+              <h2 className="text-4xl font-bold mb-6 text-gray-900">Serving Carbon County</h2>
               <p className="text-lg text-gray-600 mb-6">
-                From our locations serving Lehigh County and beyond, we proudly serve customers throughout 
-                the Lehigh Valley. Our commitment to quality service extends across our 
+                From our locations serving Carbon County and beyond, we proudly serve customers throughout 
+                the Pocono Mountains region. Our commitment to quality service extends across our 
                 entire service area with multiple convenient locations.
               </p>
               <div className="space-y-4 mb-6">
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Allentown</span>
+                  <span className="text-gray-700 font-medium">Carbon County Golf Carts - Jim Thorpe</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Bethlehem</span>
+                  <span className="text-gray-700 font-medium">Carbon County Golf Carts - Lehighton</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <MapPin className="w-6 h-6 text-theme-orange" />
-                  <span className="text-gray-700 font-medium">Lehigh County Golf Carts - Emmaus</span>
+                  <span className="text-gray-700 font-medium">Carbon County Golf Carts - Palmerton</span>
                 </div>
               </div>
               <div className="flex items-center gap-4 mb-6">
@@ -287,26 +287,26 @@ export default function AboutPage() {
             {/* Google Maps Embed - Mobile Responsive */}
             <div className="bg-gray-100 rounded-lg overflow-hidden shadow-lg">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.4911!3d40.6023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c43e8b1f6c1e5d%3A0x5b2e6f7b5b5e7b5b!2sLehigh%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97175.20062851234!2d-75.7413!3d40.8473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c36b1e7b5c1e5d%3A0x5b2e6f7b5b5e7b5b!2sCarbon%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1753472406041!5m2!1sen!2sus" 
                 className="w-full h-64 sm:h-80 md:h-96"
                 style={{border:0}}
                 allowFullScreen 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Lehigh County, PA Map"
+                title="Carbon County, PA Map"
               />
             </div>
           </div>
 
           {/* Towns List Below Map */}
           <div className="mt-12 bg-blue-50 p-8 rounded-lg">
-            <h3 className="text-xl font-semibold mb-4 text-center">Lehigh County Municipalities We Serve</h3>
+            <h3 className="text-xl font-semibold mb-4 text-center">Carbon County Municipalities We Serve</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 text-sm text-gray-700">
               {[
-                "Alburtis", "Allentown", "Breinigsville", "Catasauqua", "Center Valley", "Coopersburg",
-                "Coplay", "East Texas", "Emmaus", "Fogelsville", "Germansville", "Laurys Station",
-                "Limeport", "Macungie", "Neffs", "New Tripoli", "Old Zionsville", "Orefield",
-                "Schnecksville", "Slatedale", "Slatington", "Trexlertown", "Whitehall", "Zionsville"
+                "Banks Township", "Beaver Meadows", "Bowmanstown", "East Side", "Hauto", "Jim Thorpe",
+                "Lansford", "Lehighton", "Nesquehoning", "New Ringgold", "Palmerton", "Parryville",
+                "Penn Forest Township", "Summit Hill", "Tresckow", "Weatherly", "Weissport", "Andreas",
+                "Ashfield", "Christmans", "Hickory Run", "Lake Harmony", "Penn Lake Park", "White Haven"
               ].map((town, index) => (
                 <div key={index} className="py-1">
                   {town}
@@ -324,7 +324,7 @@ export default function AboutPage() {
             Ready to Join Our Family?
           </h2>
           <p className="text-xl mb-8">
-            Experience the Lehigh County Golf Carts difference in the Lehigh Valley
+            Experience the Carbon County Golf Carts difference in the Pocono Mountains
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

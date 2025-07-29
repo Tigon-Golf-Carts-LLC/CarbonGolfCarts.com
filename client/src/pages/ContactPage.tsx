@@ -91,13 +91,13 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@lehighgolfcarts.com",
+      value: "info@carbongolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "lehighgolfcarts.com",
-      link: "https://lehighgolfcarts.com",
+      value: "carbongolfcarts.com",
+      link: "https://carbongolfcarts.com",
     },
   ];
 
@@ -110,10 +110,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Lehigh County Golf Carts - Sales & Service"
-        description="Contact Lehigh County Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
-        keywords="contact Lehigh County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
-        canonicalUrl="https://lehighgolfcarts.com/contact"
+        title="Contact Carbon County Golf Carts - Sales & Service"
+        description="Contact Carbon County Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
+        keywords="contact Carbon County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
+        canonicalUrl="https://carbongolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -121,10 +121,10 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 py-8">
       <div className="text-center mb-12">
         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          Contact Lehigh County Golf Carts
+          Contact Carbon County Golf Carts
         </h1>
         <p className="text-xl text-gray-600">
-          Get in touch with our team for sales, service, and support throughout Pennsylvania
+          Get in touch with our team for sales, service, and support throughout Carbon County, Pennsylvania
         </p>
       </div>
 

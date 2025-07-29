@@ -47,29 +47,29 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://lehighgolfcarts.com" },
-    { name: "Inventory", url: "https://lehighgolfcarts.com/inventory" }
+    { name: "Home", url: "https://carbongolfcarts.com" },
+    { name: "Inventory", url: "https://carbongolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Lehigh County Golf Carts | New Electric Golf Carts PA"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lehigh County, Pennsylvania with expert service."
-        keywords="golf cart inventory Lehigh County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
-        canonicalUrl="https://lehighgolfcarts.com/inventory"
+        title="Golf Cart Inventory - Carbon County Golf Carts | New Electric Golf Carts PA"
+        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Carbon County, Pennsylvania with expert service."
+        keywords="golf cart inventory Carbon County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
+        canonicalUrl="https://carbongolfcarts.com/inventory"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Lehigh County Golf Carts",
-          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Lehigh County, Pennsylvania with expert service.",
-          url: "https://lehighgolfcarts.com/inventory",
+          title: "Golf Cart Inventory - Carbon County Golf Carts",
+          description: "Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Carbon County, Pennsylvania with expert service.",
+          url: "https://carbongolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           collectionItems: vehicles?.map(vehicle => ({
             name: vehicle.name,
-            url: `https://lehighgolfcarts.com/vehicle/${vehicle.id}`,
+            url: `https://carbongolfcarts.com/vehicle/${vehicle.id}`,
             description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
             image: vehicle.images[0]
           })) || [],

@@ -69,10 +69,10 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Carbon County Golf Carts Premier Dealership
+                Carbon County Golf Carts - Premier Pennsylvania Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Discover our extensive selection of new electric golf carts from Evolution and Denago with professional services. 
+                Serving all 23 Carbon County municipalities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions. 
                 Serving Carbon County, and all surrounding towns, townships, and Pennsylvania communities in Carbon County.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -158,7 +158,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Lehigh County Golf Carts - Top Golf Cart and LSV Brands
+            Carbon County Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -338,10 +338,10 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Lehigh County Golf Carts
+                About Carbon County Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
-                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Lehigh County and surrounding Pennsylvania areas.
+                With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Carbon County and surrounding Pennsylvania areas.
               </p>
               
               <div className="grid grid-cols-2 gap-4 md:gap-8 mb-6 md:mb-8">
@@ -437,7 +437,7 @@ export default function HomePage() {
 
           <div className="bg-white p-8 rounded-lg shadow-sm">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
-            <p className="text-gray-600 mb-4">For general inquiries and support throughout Lehigh County</p>
+            <p className="text-gray-600 mb-4">For general inquiries and support throughout Carbon County</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
               <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
               <Link href="/contact">

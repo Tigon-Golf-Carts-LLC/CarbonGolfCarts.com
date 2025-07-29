@@ -63,11 +63,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Lehigh County Golf Carts LSV Showrooms
+            Carbon County Golf Carts LSV Showrooms
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our TIGON Golf Carts showrooms in Pocono Pines and Scranton, Pennsylvania. 
-            Experience our full lineup of DENAGO and EVOLUTION electric vehicles in person.
+            Experience our full lineup of DENAGO and EVOLUTION electric vehicles serving Carbon County.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

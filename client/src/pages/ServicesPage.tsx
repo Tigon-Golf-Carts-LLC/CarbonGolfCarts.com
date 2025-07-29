@@ -86,23 +86,23 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lehigh County Golf Cart Services - Expert Maintenance & Repair in PA"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
-        keywords="golf cart service Lehigh County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
-        canonicalUrl="https://lehighgolfcarts.com/services"
+        title="Carbon County Golf Cart Services - Expert Maintenance & Repair in PA"
+        description="Professional golf cart maintenance, repair, customization, and warranty services in Carbon County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
+        keywords="golf cart service Carbon County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
+        canonicalUrl="https://carbongolfcarts.com/services"
       />
       <AllSchemas 
         pageType="services" 
         pageData={{
-          title: "Lehigh County Golf Cart Services",
-          description: "Professional golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania. Certified technicians, quality parts, and comprehensive care.",
-          url: "https://lehighgolfcarts.com/services",
+          title: "Carbon County Golf Cart Services",
+          description: "Professional golf cart maintenance, repair, customization, and warranty services in Carbon County, Pennsylvania. Certified technicians, quality parts, and comprehensive care.",
+          url: "https://carbongolfcarts.com/services",
           breadcrumbs: [
-            { name: "Home", url: "https://lehighgolfcarts.com/" },
-            { name: "Services", url: "https://lehighgolfcarts.com/services" }
+            { name: "Home", url: "https://carbongolfcarts.com/" },
+            { name: "Services", url: "https://carbongolfcarts.com/services" }
           ],
           serviceName: "Golf Cart Services",
-          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Lehigh County, Pennsylvania",
+          serviceDescription: "Comprehensive golf cart maintenance, repair, customization, and warranty services in Carbon County, Pennsylvania",
           serviceOffers: [
             { price: "Contact for pricing", description: "Maintenance & Repair Services" },
             { price: "Contact for pricing", description: "Battery Service & Replacement" },
@@ -116,10 +116,10 @@ export default function ServicesPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Services in Lehigh County
+              Golf Cart Services in Carbon County
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Professional maintenance, repair, and customization services for all golf cart brands throughout Lehigh County, Pennsylvania.
+              Professional maintenance, repair, and customization services for all golf cart brands throughout Carbon County, Pennsylvania.
             </p>
           <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
             Schedule Service
@@ -215,7 +215,7 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Service Areas</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout Lehigh County and surrounding areas
+            We proudly serve customers throughout Carbon County and surrounding areas
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
