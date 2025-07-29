@@ -88,26 +88,26 @@ export default function VehicleDetailPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://lehighgolfcarts.com" },
-    { name: "Inventory", url: "https://lehighgolfcarts.com/inventory" },
-    { name: vehicle.name, url: `https://lehighgolfcarts.com/vehicle/${vehicle.id}` }
+    { name: "Home", url: "https://carbongolfcarts.com" },
+    { name: "Inventory", url: "https://carbongolfcarts.com/inventory" },
+    { name: vehicle.name, url: `https://carbongolfcarts.com/vehicle/${vehicle.id}` }
   ];
 
   return (
     <>
       {/* Dynamic SEO Head */}
       <Helmet>
-        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lehigh County Golf Carts</title>
-        <meta name="description" content={`${vehicle.name} for sale at Lehigh County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
-        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Lehigh County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
-        <link rel="canonical" href={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`} />
+        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Carbon County Golf Carts</title>
+        <meta name="description" content={`${vehicle.name} for sale at Carbon County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
+        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Carbon County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
+        <link rel="canonical" href={`https://carbongolfcarts.com/vehicle/${vehicle.id}`} />
         
         {/* Open Graph */}
-        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Lehigh County Golf Carts`} />
-        <meta property="og:description" content={`${vehicle.description} Available now at Lehigh County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
-        <meta property="og:url" content={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`} />
+        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Carbon County Golf Carts`} />
+        <meta property="og:description" content={`${vehicle.description} Available now at Carbon County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
+        <meta property="og:url" content={`https://carbongolfcarts.com/vehicle/${vehicle.id}`} />
         <meta property="og:type" content="product" />
-        <meta property="og:image" content={`https://lehighgolfcarts.com${vehicle.images[0]}`} />
+        <meta property="og:image" content={`https://carbongolfcarts.com${vehicle.images[0]}`} />
         <meta property="product:price:amount" content={vehicle.price.toString()} />
         <meta property="product:price:currency" content="USD" />
         <meta property="product:availability" content={vehicle.inStock ? "in stock" : "out of stock"} />
@@ -117,7 +117,7 @@ export default function VehicleDetailPage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()}`} />
         <meta name="twitter:description" content={vehicle.description} />
-        <meta name="twitter:image" content={`https://lehighgolfcarts.com${vehicle.images[0]}`} />
+        <meta name="twitter:image" content={`https://carbongolfcarts.com${vehicle.images[0]}`} />
       </Helmet>
 
       {/* Schema Markup */}
@@ -128,7 +128,7 @@ export default function VehicleDetailPage() {
       <div 
         className="min-h-screen bg-cover bg-center bg-fixed"
         style={{
-          backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')`
+          backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-bright-modern-golf-car_u6D-irm-RomC9mf5uMth3g_a7tYq6ZKR1OnepiIFEfJBg_1753809417446.png')`
         }}
       >
         <div className="max-w-7xl mx-auto px-4 py-8">

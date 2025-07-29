@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Leaf, Zap, TreePine, Recycle, Globe, Wind } from "lucide-react";
 import AllSchemas from "@/components/schema/AllSchemas";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function EcoImpactPage() {
   const benefits = [
@@ -66,21 +67,21 @@ export default function EcoImpactPage() {
     <>
       {/* SEO Head */}
       <Helmet>
-        <title>Eco-Impact Calculator - Environmental Benefits | Lehigh County Golf Carts</title>
+        <title>Eco-Impact Calculator - Environmental Benefits | Carbon County Golf Carts</title>
         <meta 
           name="description" 
-          content="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free eco-impact calculator for Lehigh County." 
+          content="Calculate your environmental impact and savings with electric golf carts. See CO₂ reduction, fuel savings, and carbon offset benefits. Free eco-impact calculator for Carbon County." 
         />
         <meta 
           name="keywords" 
-          content="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Lehigh County, green golf carts Pennsylvania" 
+          content="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Carbon County, green golf carts Pennsylvania" 
         />
-        <link rel="canonical" href="https://lehighgolfcarts.com/eco-impact" />
+        <link rel="canonical" href="https://carbongolfcarts.com/eco-impact" />
         
         {/* Open Graph */}
         <meta property="og:title" content="Eco-Impact Calculator - Calculate Your Environmental Savings" />
         <meta property="og:description" content="See how much CO₂, fuel, and money you save by choosing electric golf carts. Interactive calculator with real environmental data." />
-        <meta property="og:url" content="https://lehighgolfcarts.com/eco-impact" />
+        <meta property="og:url" content="https://carbongolfcarts.com/eco-impact" />
         <meta property="og:type" content="website" />
         
         {/* Twitter Card */}
@@ -183,7 +184,7 @@ export default function EcoImpactPage() {
         </div>
 
         {/* Call to Action */}
-        <div className="py-16 px-4 bg-gradient-to-r from-green-600 to-blue-600 text-white">
+        <div className="py-16 px-4 bg-gradient-to-r from-green-600 to-blue-600 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("eco-cta")}>
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Ready to Make a Difference?

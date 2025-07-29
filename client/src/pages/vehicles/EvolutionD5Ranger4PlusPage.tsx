@@ -9,10 +9,10 @@ export default function EvolutionD5Ranger4PlusPage() {
       series="D5 RANGER"
       price="$9,595"
       image={evolutionD5Ranger4PlusImage}
-      seoTitle="EVOLUTION D5 RANGER 4 PLUS - Premium 4-Seat Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 RANGER 4 PLUS electric golf cart in Atlantic County, NJ. Premium 4-passenger vehicle with enhanced comfort and performance features."
-      seoKeywords="EVOLUTION D5 RANGER 4 PLUS, 4-seat golf cart, premium electric vehicle, Atlantic County, New Jersey"
-      canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d5-ranger-4-plus"
+      seoTitle="EVOLUTION D5 RANGER 4 PLUS - Premium 4-Seat Golf Cart | Carbon County Golf Carts"
+      seoDescription="Discover the EVOLUTION D5 RANGER 4 PLUS electric golf cart in Carbon County, PA. Premium 4-passenger vehicle with enhanced comfort and performance features."
+      seoKeywords="EVOLUTION D5 RANGER 4 PLUS, 4-seat golf cart, premium electric vehicle, Carbon County, Pennsylvania"
+      canonicalUrl="https://carbongolfcarts.com/vehicles/evolution-d5-ranger-4-plus"
       seats="4"
       range="45 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Ranger4PlusPage() {
         "Weather Protection",
         "Quality Materials"
       ]}
-      description="Premium 4-passenger golf cart with enhanced comfort and performance features. The EVOLUTION D5 RANGER 4 PLUS delivers reliable performance with premium appointments for Atlantic County families."
+      description="Premium 4-passenger golf cart with enhanced comfort and performance features. The EVOLUTION D5 RANGER 4 PLUS delivers reliable performance with premium appointments for Carbon County families."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-ranger/4-plus/"
     />
   );

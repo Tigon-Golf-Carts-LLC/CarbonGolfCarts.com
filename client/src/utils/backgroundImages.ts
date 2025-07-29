@@ -1,12 +1,15 @@
 
-// Hero background images for Lehigh County Golf Carts
+// Hero background images for Carbon County Golf Carts - New professional showroom images
 export const HERO_BACKGROUND_IMAGES = [
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZRR9v1kzQfaMthBOokf58A_20B5vOAmSkGHA5p1f5W9rQ_1753729066545.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_QWZMkdU-T1G1R0gIQj27Ig_20B5vOAmSkGHA5p1f5W9rQ_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_Y7yKhWLXRMumrUjs_hxvAA_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7Njsr0XSQESldJLCA09jRQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png',
-  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_4Zm8GRf0Tq-PhiXkQeyN0w_ZqW2atbRQBmR7FYMnoTMSA_1753729066547.png'
+  '/attached_assets/a-photograph-of-a-bright-modern-golf-car_u6D-irm-RomC9mf5uMth3g_a7tYq6ZKR1OnepiIFEfJBg_1753809417446.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_sufJKDCRRdSp-eEPty6hVA_a7tYq6ZKR1OnepiIFEfJBg_1753809417447.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_sTyTxPqASveZcJBie2Fg0g_a7tYq6ZKR1OnepiIFEfJBg_1753809417447.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_G9b7ybQHSTeiN4qyVJ1Kkg_a7tYq6ZKR1OnepiIFEfJBg_1753809417447.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_QSNn4HeARLeAI14rpyl8Dw_9xjSwy6eTpy0urOeGOZzFw_1753809417447.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_B5oBzd3YRtOsEGxOh5CbJw_9xjSwy6eTpy0urOeGOZzFw_1753809417448.png',
+  '/attached_assets/a-photograph-showcasing-a-bright-and-mod_j7clSZ4QQV64UvoXuzkElw_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png',
+  '/attached_assets/a-photograph-of-a-bright-and-airy-dealer_Ctb79ev8Rkmz4JiuA8kWzQ_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png',
+  '/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png'
 ];
 
 /**
