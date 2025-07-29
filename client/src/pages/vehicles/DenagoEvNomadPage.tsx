@@ -12,7 +12,7 @@ export default function DenagoEvNomadPage() {
       seoTitle="DENAGO EV NOMAD - Adventure Electric Golf Cart | Atlantic County Golf Carts"
       seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Atlantic County, NJ. Adventure-ready vehicles built for exploration and off-road adventures."
       seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Atlantic County, New Jersey, all-terrain"
-      canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-nomad"
+      canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-nomad"
       seats="4"
       range="45 miles"
       topSpeed="25 mph"

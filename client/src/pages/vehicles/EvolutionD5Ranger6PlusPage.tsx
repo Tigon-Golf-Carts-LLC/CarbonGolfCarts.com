@@ -12,7 +12,7 @@ export default function EvolutionD5Ranger6PlusPage() {
       seoTitle="EVOLUTION D5 RANGER 6 PLUS - Premium 6-Seat Golf Cart | Atlantic County Golf Carts"
       seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Atlantic County, NJ. Extended 6-passenger seating with premium comfort and enhanced features."
       seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Atlantic County, New Jersey"
-      canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
+      canonicalUrl="https://carbongolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
       seats="6"
       range="40 miles"
       topSpeed="25 mph"

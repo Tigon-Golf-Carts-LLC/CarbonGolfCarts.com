@@ -51,16 +51,16 @@ const LehighCountyMunicipalityRentalPage = ({
         <title>{pageTitle}</title>
         <meta name="description" content={metaDescription} />
         <meta name="keywords" content={`${municipalityName} golf cart rental, Lehigh County golf cart rental, ${municipalityName} PA golf cart, daily golf cart rental, weekly golf cart rental, monthly golf cart rental`} />
-        <link rel="canonical" href={`https://lehighgolfcarts.com${pageUrl}`} />
+        <link rel="canonical" href={`https://carbongolfcarts.com${pageUrl}`} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={metaDescription} />
-        <meta property="og:url" content={`https://lehighgolfcarts.com${pageUrl}`} />
+        <meta property="og:url" content={`https://carbongolfcarts.com${pageUrl}`} />
         <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
+        <meta property="og:image" content="https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={metaDescription} />
-        <meta name="twitter:image" content="https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
+        <meta name="twitter:image" content="https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png" />
         <meta name="twitter:site" content="@LehighCountyGolfCarts" />
         <meta name="geo.region" content="US-PA" />
         <meta name="geo.placename" content={`${municipalityName}, Pennsylvania`} />
@@ -73,7 +73,7 @@ const LehighCountyMunicipalityRentalPage = ({
         pageData={{
           title: pageTitle,
           description: metaDescription,
-          url: `https://lehighgolfcarts.com${pageUrl}`,
+          url: `https://carbongolfcarts.com${pageUrl}`,
           serviceName: "Golf Cart Rentals",
           serviceDescription: `Professional golf cart rental services in ${municipalityName}, Lehigh County, Pennsylvania`,
           serviceOffers: rentalPlans.map(plan => ({
@@ -245,7 +245,7 @@ const LehighCountyMunicipalityRentalPage = ({
               <div className="flex items-center gap-3">
                 <Mail className="h-6 w-6 text-orange-400" />
                 <div className="text-left">
-                  <div className="font-semibold">info@lehighgolfcarts.com</div>
+                  <div className="font-semibold">info@carbongolfcarts.com</div>
                   <div className="text-sm text-blue-200">Email us your requirements</div>
                 </div>
               </div>

@@ -31,8 +31,8 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
         title={pageTitle}
         description={metaDescription}
         keywords={`${municipality.name} golf carts, ${municipality.name} ${municipality.type} PA, Lehigh County golf cart sales, electric golf carts ${municipality.name}`}
-        canonicalUrl={`https://lehighgolfcarts.com${municipality.url}`}
-        ogImage="https://lehighgolfcarts.com/assets/lehigh-county-golf-carts-logo.png"
+        canonicalUrl={`https://carbongolfcarts.com${municipality.url}`}
+        ogImage="https://carbongolfcarts.com/assets/lehigh-county-golf-carts-logo.png"
       />
 
       <AllSchemas 
@@ -40,7 +40,7 @@ export function LehighCountyMunicipalityPage({ municipalitySlug }: LehighCountyM
         pageData={{
           title: pageTitle,
           description: metaDescription,
-          url: `https://lehighgolfcarts.com${municipality.url}`,
+          url: `https://carbongolfcarts.com${municipality.url}`,
           serviceName: "Golf Cart Sales & Service",
           serviceDescription: `Professional golf cart sales, rentals, and service in ${municipality.name} ${municipality.type}, Lehigh County, Pennsylvania`,
           serviceOffers: [

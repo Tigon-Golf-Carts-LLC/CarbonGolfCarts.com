@@ -29,7 +29,7 @@ export default function VehicleSchema({
         "name": brand
       },
       "description": description,
-      "image": `https://lehighgolfcarts.com/attached_assets/${image}`,
+      "image": `https://carbongolfcarts.com/attached_assets/${image}`,
       "url": url,
       "category": "Golf Cart",
       "manufacturer": {
@@ -45,7 +45,7 @@ export default function VehicleSchema({
           "@type": "Organization",
           "name": "Lehigh County Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@lehighgolfcarts.com",
+          "email": "info@carbongolfcarts.com",
           "address": {
             "@type": "PostalAddress",
             "addressRegion": "PA",

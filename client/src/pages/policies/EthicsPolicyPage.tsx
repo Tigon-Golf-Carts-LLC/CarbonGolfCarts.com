@@ -227,10 +227,10 @@ export default function EthicsPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
-                <p className="mb-2">Email: info@lehighgolfcarts.com (Confidential Ethics Reports)</p>
+                <p className="mb-2">Email: info@carbongolfcarts.com (Confidential Ethics Reports)</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
-                <p className="mb-2">Website: lehighgolfcarts.com</p>
+                <p className="mb-2">Website: carbongolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>
               </div>
             </div>

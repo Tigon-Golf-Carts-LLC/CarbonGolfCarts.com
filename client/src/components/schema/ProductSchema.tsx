@@ -57,7 +57,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://lehighgolfcarts.com/attached_assets/${image}`,
+        "url": `https://carbongolfcarts.com/attached_assets/${image}`,
         "width": 800,
         "height": 600
       },
@@ -81,7 +81,7 @@ export default function ProductSchema({
           "@type": "Organization",
           "name": "Carbon County Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@lehighgolfcarts.com",
+          "email": "info@carbongolfcarts.com",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Carbon County",

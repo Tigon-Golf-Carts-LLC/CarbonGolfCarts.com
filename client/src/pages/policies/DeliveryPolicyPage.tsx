@@ -142,7 +142,7 @@ export default function DeliveryPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Delivery Scheduling</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
-                <p className="mb-2">Email: info@lehighgolfcarts.com</p>
+                <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
                 <p className="mb-2">Hours: Monday-Saturday 8:00 AM - 6:00 PM</p>

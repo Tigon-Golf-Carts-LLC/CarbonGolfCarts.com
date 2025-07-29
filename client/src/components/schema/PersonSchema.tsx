@@ -44,7 +44,7 @@ export default function PersonSchema({
       "worksFor": {
         "@type": "Organization",
         "name": worksFor,
-        "url": "https://lehighgolfcarts.com"
+        "url": "https://carbongolfcarts.com"
       },
       ...(sameAs.length > 0 && { "sameAs": sameAs })
     };

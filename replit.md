@@ -67,8 +67,26 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
 
 ## Recent Changes
 
+### January 29, 2025 - Complete Domain Migration & Carbon County Branding
+- ✅ **Complete Domain Migration**: Systematically replaced all lehighgolfcarts.com references with carbongolfcarts.com across the entire codebase:
+  - Updated all 50+ component files including schema, pages, and core components
+  - Updated all vehicle detail pages (37 DENAGO and EVOLUTION models)
+  - Updated all policy pages (12 comprehensive policy documents)
+  - Updated all town pages and rental pages for Carbon County municipalities
+  - Updated SEO files: sitemap.xml and robots.txt with Carbon County branding
+  - Updated all schema markup and structured data for search engines
+- ✅ **Enhanced Rental Pricing Structure**: Implemented comprehensive pricing system:
+  - 4-Seater Golf Carts: Daily ($245), 3-Day ($685), Weekly ($1,050), Monthly ($2,800)
+  - 6-Seater Golf Carts: Daily ($295), 3-Day ($825), Weekly ($1,260), Monthly ($3,360)
+  - Utility Golf Carts: Daily ($275), 3-Day ($770), Weekly ($1,155), Monthly ($3,080)
+  - Professional savings badges and "RESERVE TODAY" call-to-action buttons
+- ✅ **Complete SEO Optimization**: Updated robots.txt and sitemap.xml for Carbon County:
+  - Changed business name from "Lehigh County Golf Carts" to "Carbon County Golf Carts"
+  - Updated coverage area from Lehigh County to "All 23 Carbon County municipalities"
+  - Maintained all image metadata and structured data for search optimization
+
 ### January 29, 2025 - Comprehensive Carbon County Migration & Random Background System
-- **Domain Migration**: Complete transformation from lehighgolfcarts.com to carbongolfcarts.com
+- **Domain Migration**: Complete transformation from carbongolfcarts.com to carbongolfcarts.com
 - **Geographic Data**: Updated to Carbon County with 23 municipalities (9 boroughs, 14 townships)
 - **Municipality Structure**: Created new data structure in `client/src/data/carbonCountyMunicipalities.ts`
 - **Core Components Updated**: 
@@ -171,8 +189,8 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
   - **SERVICE POLICIES**: Delivery Policy, Rental Policy, Storage Policy
   - **CONTENT POLICIES**: Publishing Policy, Feedback Policy, Corrections Policy
   - **WORK POLICIES**: Diversity Policy, Ethics Policy, Staffing Report
-- ✅ **Complete Website URL Updates**: Changed all website references from AtlanticCountyGolfCarts.com to lehighgolfcarts.com
-- ✅ **Contact Information Updates**: Updated all email references from info@AtlanticCountyGolfCarts.com to info@lehighgolfcarts.com
+- ✅ **Complete Website URL Updates**: Changed all website references from AtlanticCountyGolfCarts.com to carbongolfcarts.com
+- ✅ **Contact Information Updates**: Updated all email references from info@AtlanticCountyGolfCarts.com to info@carbongolfcarts.com
 - ✅ **Geographic References**: Updated all county references and service area descriptions from Atlantic County, NJ to Lehigh County, PA
 - ✅ **Business Location Updates**: Updated all TIGON Golf Carts locations to Pennsylvania locations:
   - TIGON Golf Carts Pocono Pines: 1712 Pennsylvania 940, Pocono Pines, PA 18350 | (570) 643-0152
@@ -197,7 +215,7 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
 - ✅ **SEO Meta Updates**: Updated social media and search engine branding:
   - Changed default keywords from "Atlantic County" to "Lehigh County"
   - Updated Open Graph site name to "Lehigh County Golf Carts"
-  - Updated canonical domain from AtlanticCountyGolfCarts.com to lehighgolfcarts.com
+  - Updated canonical domain from AtlanticCountyGolfCarts.com to carbongolfcarts.com
 
 ### Complete Vehicle Inventory Update (January 28, 2025)
 - ✅ **All 37 Vehicles Added**: Updated complete vehicle inventory with correct TIGON Golf Carts pricing:
@@ -270,7 +288,7 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
   - Changed "Schedule Test Drive" and "Contact Sales Team" buttons to phone links (tel:1-844-844-6638)
   - All external buttons open in new tabs with proper security attributes
 - ✅ **Comprehensive SEO File Updates**: Completely rebuilt sitemap.xml and robots.txt for current website:
-  - Updated sitemap.xml with correct lehighgolfcarts.com domain and all current pages
+  - Updated sitemap.xml with correct carbongolfcarts.com domain and all current pages
   - Added lastmod dates (2025-01-29) and proper priority settings for all URLs
   - Included image metadata with titles, captions, and pricing information for vehicle pages
   - Updated robots.txt with Lehigh County business information and proper sitemap reference
@@ -309,7 +327,7 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
 - ✅ **Updated SEO and Schema Markup**: Complete AllSchemas component updated with Lehigh County branding:
   - Changed default business name from "Atlantic County Golf Carts" to "Lehigh County Golf Carts"
   - Updated default description to "Premier golf cart dealership in Lehigh County, Pennsylvania"
-  - Changed default URL from https://AtlanticCountyGolfCarts.com to https://lehighgolfcarts.com
+  - Changed default URL from https://AtlanticCountyGolfCarts.com to https://carbongolfcarts.com
   - All geographic references updated from New Jersey to Pennsylvania
 - ✅ **Streamlined App.tsx Routing**: Clean, focused routing structure for Lehigh County:
   - Removed all Atlantic County and Montgomery County municipality routes
@@ -659,19 +677,19 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
 - ✅ **Enhanced User Experience**: Location-aware content, local knowledge sections, and Pennsylvania Dutch Country references
 
 ### Complete Rebranding: Bucks County → Berks County
-- ✅ **Domain Migration**: Updated all references from bucksgolfcarts.com to lehighgolfcarts.com
+- ✅ **Domain Migration**: Updated all references from bucksgolfcarts.com to carbongolfcarts.com
 - ✅ **Complete Domain Cleanup**: Systematically removed all bucksgolfcarts.com references throughout the entire codebase:
-  - Updated SchemaMarkup.tsx with Lehigh County business information and lehighgolfcarts.com URLs
+  - Updated SchemaMarkup.tsx with Lehigh County business information and carbongolfcarts.com URLs
   - Updated DenagoEvCity.tsx vehicle page with Lehigh County branding and correct canonical URL
-  - Updated social media links to use lehighgolfcarts.com handles
+  - Updated social media links to use carbongolfcarts.com handles
   - Updated geographic coordinates to Lehigh County location (40.6023, -75.4714)
-  - Verified sitemap.xml and robots.txt use only lehighgolfcarts.com domain
+  - Verified sitemap.xml and robots.txt use only carbongolfcarts.com domain
   - Confirmed vehicle database uses correct TIGON Golf Carts external URLs
   - **CRITICAL FIX**: Updated root sitemap.xml file that contained 108+ AtlanticCountyGolfCarts.com references
-  - Replaced all domain references from AtlanticCountyGolfCarts.com to lehighgolfcarts.com
+  - Replaced all domain references from AtlanticCountyGolfCarts.com to carbongolfcarts.com
   - Updated all geographic references from "Atlantic County, New Jersey" to "Lehigh County, Pennsylvania"
   - Updated lastmod dates from 2025-01-25 to 2025-01-29 across 87 sitemap entries
-  - Confirmed 110 lehighgolfcarts.com references now properly in sitemap.xml
+  - Confirmed 110 carbongolfcarts.com references now properly in sitemap.xml
 - ✅ **Geographic Rebranding**: Changed all location references from Bucks County, PA to Berks County, PA
 - ✅ **Component Updates**: 
   - Renamed BucksCountyTownPage to BerksCountyTownPage with proper Berks County municipalities

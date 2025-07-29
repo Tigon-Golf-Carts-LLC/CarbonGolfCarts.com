@@ -160,10 +160,10 @@ export default function RentalPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Rental Department</strong></p>
                 <p className="mb-2">Lehigh County Golf Carts</p>
-                <p className="mb-2">Email: info@lehighgolfcarts.com</p>
+                <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638 (24/7 Support)</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
-                <p>Website: lehighgolfcarts.com</p>
+                <p>Website: carbongolfcarts.com</p>
               </div>
             </div>
           </div>

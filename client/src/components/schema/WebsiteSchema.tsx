@@ -7,7 +7,7 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://lehighgolfcarts.com",
+  url = "https://carbongolfcarts.com",
   name = "Lehigh County Golf Carts",
   description = "Premier golf cart dealership in Lehigh County, Pennsylvania"
 }: WebsiteSchemaProps) {

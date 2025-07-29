@@ -120,7 +120,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://lehighgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:image", `https://carbongolfcarts.com${ogImage}`);
     updateTwitterTag("twitter:site", "@lehighgolfcarts");
     updateTwitterTag("twitter:creator", "@lehighgolfcarts");
 
@@ -138,10 +138,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@lehighgolfcarts.com",
+        "email": "info@carbongolfcarts.com",
         "url": canonicalUrl,
         "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
-        "image": `https://lehighgolfcarts.com${ogImage}`,
+        "image": `https://carbongolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {

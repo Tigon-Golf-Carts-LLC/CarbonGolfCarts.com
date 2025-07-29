@@ -19,7 +19,7 @@ export function PrivacyPolicyPage() {
               </p>
               
               <p className="mb-6">
-                At Lehigh County Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website lehighgolfcarts.com or engage with our services.
+                At Lehigh County Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website carbongolfcarts.com or engage with our services.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Information We Collect</h2>
@@ -116,10 +116,10 @@ export function PrivacyPolicyPage() {
               <p className="mb-4">If you have any questions about this Privacy Policy or our privacy practices, please contact us:</p>
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Lehigh County Golf Carts</strong></p>
-                <p className="mb-2">Email: info@lehighgolfcarts.com</p>
+                <p className="mb-2">Email: info@carbongolfcarts.com</p>
                 <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lehigh County, Pennsylvania</p>
-                <p>Website: lehighgolfcarts.com</p>
+                <p>Website: carbongolfcarts.com</p>
               </div>
 
               <p className="mt-8 text-sm text-gray-600">

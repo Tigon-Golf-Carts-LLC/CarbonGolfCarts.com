@@ -36,7 +36,7 @@ export default function OfferSchema({
   seller = {
     name: "Atlantic County Golf Carts",
     telephone: "1-844-844-6638",
-    email: "info@lehighgolfcarts.com"
+    email: "info@carbongolfcarts.com"
   },
   eligibleRegion = "Atlantic County, NJ",
   priceSpecification = []

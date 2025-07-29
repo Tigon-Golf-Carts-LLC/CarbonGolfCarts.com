@@ -1,4 +1,4 @@
-# Lehigh County Golf Carts - Robots.txt
+# Carbon County Golf Carts - Robots.txt
 # Allow all web crawlers and search engine bots
 # Follow all links and index all content
 
@@ -41,7 +41,7 @@ Allow: /
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://lehighgolfcarts.com/sitemap.xml
+Sitemap: https://carbongolfcarts.com/sitemap.xml
 
 # Allow indexing of all content types
 # CSS, JS, images, and other assets
@@ -56,12 +56,12 @@ Allow: /*.svg
 Allow: /*.pdf
 
 # Company Information for SEO
-# Business: Lehigh County Golf Carts
-# Location: Lehigh County, Pennsylvania
+# Business: Carbon County Golf Carts
+# Location: Carbon County, Pennsylvania
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, Evolution
 # Phone: 1-844-844-6638
-# Email: info@lehighgolfcarts.com
-# Coverage: All Lehigh County municipalities
+# Email: info@carbongolfcarts.com
+# Coverage: All 23 Carbon County municipalities
 # Eco-Impact Calculator: Environmental impact tracking
 # TIGON Golf Carts Pennsylvania Locations

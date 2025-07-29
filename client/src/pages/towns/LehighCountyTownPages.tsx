@@ -24,7 +24,7 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
   // Local business information
   const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM";
   const businessPhone = "1-844-844-6638";
-  const businessEmail = "info@lehighgolfcarts.com";
+  const businessEmail = "info@carbongolfcarts.com";
 
   // Service area description
   const serviceDescription = `We proudly serve ${townName} and all surrounding Lehigh County communities with professional golf cart sales, service, and rental solutions.`;
@@ -35,7 +35,7 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
         title={pageTitle}
         description={pageDescription}
         keywords={keywords}
-        canonicalUrl={`https://lehighgolfcarts.com${slug}`}
+        canonicalUrl={`https://carbongolfcarts.com${slug}`}
         townName={townName}
         ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
       />

@@ -240,7 +240,7 @@ const LehighCountyLocationRentalPage = ({
         title={pageTitle}
         description={metaDescription}
         keywords={`${municipality.name} golf cart rental, Lehigh County golf cart rental, ${municipality.name} PA golf cart, daily golf cart rental, weekly golf cart rental, monthly golf cart rental, ${municipality.type} golf cart rental`}
-        canonicalUrl={`https://lehighgolfcarts.com/rentals/${municipality.name.toLowerCase()}`}
+        canonicalUrl={`https://carbongolfcarts.com/rentals/${municipality.name.toLowerCase()}`}
         townName={municipality.name}
         ogImage="/attached_assets/Carbon County Golf Carts_1753809066045.png"
         ogType="website"
@@ -251,7 +251,7 @@ const LehighCountyLocationRentalPage = ({
         pageData={{
           title: pageTitle,
           description: metaDescription,
-          url: `https://lehighgolfcarts.com/rentals/${municipality.name.toLowerCase()}`,
+          url: `https://carbongolfcarts.com/rentals/${municipality.name.toLowerCase()}`,
           serviceName: "Golf Cart Rentals",
           serviceDescription: `Professional golf cart rental services in ${municipality.name} ${municipality.type}, Lehigh County, Pennsylvania`,
           serviceOffers: fourSeaterPlans.map(plan => ({
@@ -575,7 +575,7 @@ const LehighCountyLocationRentalPage = ({
               <div className="flex items-center gap-3">
                 <Mail className="h-6 w-6 text-orange-400" />
                 <div className="text-left">
-                  <div className="font-semibold">info@lehighgolfcarts.com</div>
+                  <div className="font-semibold">info@carbongolfcarts.com</div>
                   <div className="text-sm text-blue-200">Email us your requirements</div>
                 </div>
               </div>

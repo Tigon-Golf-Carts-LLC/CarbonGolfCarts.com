@@ -12,7 +12,7 @@ export default function DenagoEvCityPage() {
       seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Atlantic County Golf Carts"
       seoDescription="Discover the DENAGO EV CITY electric golf cart in Atlantic County, NJ. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Atlantic County, New Jersey, electric vehicle"
-      canonicalUrl="https://lehighgolfcarts.com/vehicles/denago-ev-city"
+      canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-city"
       seats="2"
       range="40 miles"
       topSpeed="25 mph"

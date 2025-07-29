@@ -92,7 +92,7 @@ export default function VehicleSchema({
       "seller": offers?.seller || {
         "@type": "Organization",
         "name": "Carbon County Golf Carts",
-        "url": "https://lehighgolfcarts.com"
+        "url": "https://carbongolfcarts.com"
       }
     }
   };

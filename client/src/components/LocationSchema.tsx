@@ -21,11 +21,11 @@ export default function LocationSchema({
       "@type": "LocalBusiness",
       "name": `Lehigh County Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Lehigh County, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://lehighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "url": `https://carbongolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
       "image": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
       "telephone": "1-844-844-6638",
-      "email": "info@lehighgolfcarts.com",
+      "email": "info@carbongolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,

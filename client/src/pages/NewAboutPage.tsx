@@ -65,7 +65,7 @@ export default function NewAboutPage() {
         title="About Carbon County Golf Carts - Your Premier Golf Cart Dealer"
         description="Learn about Carbon County Golf Carts, Pennsylvania's trusted golf cart dealer serving all municipalities with premium DENAGO and EVOLUTION vehicles since 2010."
         keywords="Carbon County golf carts, about us, golf cart dealer Pennsylvania, DENAGO dealer, EVOLUTION dealer"
-        canonicalUrl="https://lehighgolfcarts.com/about"
+        canonicalUrl="https://carbongolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -168,7 +168,7 @@ export default function NewAboutPage() {
                       <h4 className="font-semibold text-theme-orange">Carbon County Golf Carts</h4>
                       <p className="text-gray-600">Serving all Carbon County, PA</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@lehighgolfcarts.com</p>
+                      <p className="text-gray-600">info@carbongolfcarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -336,7 +336,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@lehighgolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@carbongolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>

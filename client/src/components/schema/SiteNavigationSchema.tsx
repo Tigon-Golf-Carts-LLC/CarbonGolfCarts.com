@@ -12,13 +12,13 @@ interface SiteNavigationSchemaProps {
 
 export default function SiteNavigationSchema({ 
   navigationItems = [
-    { name: "Home", url: "https://lehighgolfcarts.com/", description: "Lehigh County Golf Carts homepage" },
-    { name: "Inventory", url: "https://lehighgolfcarts.com/inventory", description: "Browse our golf cart inventory" },
-    { name: "Rentals", url: "https://lehighgolfcarts.com/rentals", description: "Golf cart rental services" },
-    { name: "Services", url: "https://lehighgolfcarts.com/services", description: "Golf cart maintenance and repair services" },
-    { name: "Showroom", url: "https://lehighgolfcarts.com/showroom", description: "Visit our showroom locations" },
-    { name: "About", url: "https://lehighgolfcarts.com/about", description: "About Lehigh County Golf Carts" },
-    { name: "Contact", url: "https://lehighgolfcarts.com/contact", description: "Contact information and locations" }
+    { name: "Home", url: "https://carbongolfcarts.com/", description: "Lehigh County Golf Carts homepage" },
+    { name: "Inventory", url: "https://carbongolfcarts.com/inventory", description: "Browse our golf cart inventory" },
+    { name: "Rentals", url: "https://carbongolfcarts.com/rentals", description: "Golf cart rental services" },
+    { name: "Services", url: "https://carbongolfcarts.com/services", description: "Golf cart maintenance and repair services" },
+    { name: "Showroom", url: "https://carbongolfcarts.com/showroom", description: "Visit our showroom locations" },
+    { name: "About", url: "https://carbongolfcarts.com/about", description: "About Lehigh County Golf Carts" },
+    { name: "Contact", url: "https://carbongolfcarts.com/contact", description: "Contact information and locations" }
   ]
 }: SiteNavigationSchemaProps) {
   useEffect(() => {
@@ -29,7 +29,7 @@ export default function SiteNavigationSchema({
       "about": {
         "@type": "WebSite",
         "name": "Atlantic County Golf Carts",
-        "url": "https://lehighgolfcarts.com"
+        "url": "https://carbongolfcarts.com"
       },
       "hasPart": navigationItems.map((item, index) => ({
         "@type": "WebPageElement",
