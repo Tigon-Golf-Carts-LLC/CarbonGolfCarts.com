@@ -419,7 +419,7 @@ export default function HomePage() {
             Contact us today for personalized service and expert advice
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
               <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
               <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Hatfield</h3>
@@ -432,6 +432,13 @@ export default function HomePage() {
               <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Poconos</h3>
               <p className="text-sm text-gray-600 mb-2">1712 Pennsylvania 940, Pocono Pines, PA 18350</p>
               <p className="text-theme-orange font-semibold">(570) 643-0152</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-sm text-center">
+              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">TIGON Golf Carts Scranton</h3>
+              <p className="text-sm text-gray-600 mb-2">1225 N Keyser Ave #2, Scranton, PA 18504</p>
+              <p className="text-theme-orange font-semibold">(570) 344-4443</p>
             </div>
           </div>
 
