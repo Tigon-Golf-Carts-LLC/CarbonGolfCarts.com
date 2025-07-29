@@ -125,7 +125,13 @@ export default function VehicleDetailPage() {
         pageType="vehicle"
       />
 
-      <div className="max-w-7xl mx-auto px-4 py-8">
+      <div 
+        className="min-h-screen bg-cover bg-center bg-fixed"
+        style={{
+          backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')`
+        }}
+      >
+        <div className="max-w-7xl mx-auto px-4 py-8">
       <Link href="/inventory">
         <Button variant="ghost" className="mb-6 text-theme-primary hover:text-blue-600">
           <ArrowLeft className="w-4 h-4 mr-2" />
@@ -134,15 +140,17 @@ export default function VehicleDetailPage() {
       </Link>
 
       <div className="grid md:grid-cols-2 gap-8 mb-8">
-        {/* Vehicle Image */}
-        <div className="relative">
-          <img
-            src={vehicle.images[0]}
-            alt={vehicle.name}
-            className="w-full h-96 object-cover rounded-lg shadow-lg"
-          />
-          <div className="absolute top-4 right-4">
-            {getStatusBadge(vehicle.inStock, vehicle.isNew)}
+        {/* Vehicle Image - 100% Width, 1:1 Aspect Ratio */}
+        <div className="relative w-full aspect-square">
+          <div 
+            className="w-full h-full bg-cover bg-center rounded-lg shadow-lg"
+            style={{
+              backgroundImage: `url('${vehicle.images[0]}')`
+            }}
+          >
+            <div className="absolute top-4 right-4">
+              {getStatusBadge(vehicle.inStock, vehicle.isNew)}
+            </div>
           </div>
         </div>
 
@@ -249,7 +257,8 @@ export default function VehicleDetailPage() {
           </div>
         </CardContent>
       </Card>
-    </div>
+        </div>
+      </div>
     </>
   );
 }
