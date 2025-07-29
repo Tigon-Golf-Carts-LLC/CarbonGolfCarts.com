@@ -179,7 +179,7 @@ export default function VehicleDetailPage() {
           </div>
 
           {/* Action Buttons */}
-          <div className="space-y-3">
+          <div className="space-y-4">
             <Link href="/contact">
               <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
@@ -192,6 +192,14 @@ export default function VehicleDetailPage() {
                 Get Financing Quote
               </Button>
             </Link>
+            {vehicle.externalUrl && (
+              <a href={vehicle.externalUrl} target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="w-full border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
+                  <ArrowLeft className="w-4 h-4 mr-2 rotate-180" />
+                  View Vehicle Details
+                </Button>
+              </a>
+            )}
           </div>
         </div>
       </div>
@@ -242,7 +250,7 @@ export default function VehicleDetailPage() {
           <p className="text-gray-600 mb-6">
             Contact our sales team to schedule a test drive, discuss financing options, or get more information about this {vehicle.name}.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Link href="/contact">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
@@ -254,6 +262,14 @@ export default function VehicleDetailPage() {
                 View More Vehicles
               </Button>
             </Link>
+            {vehicle.externalUrl && (
+              <a href={vehicle.externalUrl} target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
+                  <ArrowLeft className="w-4 h-4 mr-2 rotate-180" />
+                  Full Specifications
+                </Button>
+              </a>
+            )}
           </div>
         </CardContent>
       </Card>
