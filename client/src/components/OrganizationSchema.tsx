@@ -12,8 +12,8 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "name": "Lehigh County Golf Carts",
       "description": "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
       "url": "https://lehighgolfcarts.com",
-      "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
-      "image": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+      "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
+      "image": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
       "telephone": "1-844-844-6638",
       "email": "info@lehighgolfcarts.com",
       "address": {

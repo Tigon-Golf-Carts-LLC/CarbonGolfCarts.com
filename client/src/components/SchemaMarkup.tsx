@@ -19,9 +19,9 @@ export const generateOrganizationSchema = () => ({
   "alternateName": "CCGC",
   "description": "Premier golf cart dealer in Carbon County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://carbongolfcarts.com",
-  "logo": "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753721745051.png",
+  "logo": "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753809066045.png",
   "image": [
-    "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753721745051.png",
+    "https://carbongolfcarts.com/attached_assets/Carbon%20County%20Golf%20Carts_1753809066045.png",
     "https://carbongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",

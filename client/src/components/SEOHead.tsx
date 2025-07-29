@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Lehigh County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+  ogImage = "/attached_assets/Carbon County Golf Carts_1753809066045.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Lehigh County Golf Carts_1753721745051.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Carbon County Golf Carts_1753809066045.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Lehigh County Golf Carts_1753721745051.png";
+      favicon.href = "/attached_assets/Carbon County Golf Carts_1753809066045.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Lehigh County Golf Carts_1753721745051.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Carbon County Golf Carts_1753809066045.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Lehigh County Golf Carts_1753721745051.png";
+      appleIcon.href = "/attached_assets/Carbon County Golf Carts_1753809066045.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://lehighgolfcarts.com${ogImage}`);
-    updateOGTag("og:site_name", "Lehigh County Golf Carts");
+    updateOGTag("og:image", `https://carbongolfcarts.com${ogImage}`);
+    updateOGTag("og:site_name", "Carbon County Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -140,7 +140,7 @@ export default function SEOHead({
         "telephone": "1-844-844-6638",
         "email": "info@lehighgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+        "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
         "image": `https://lehighgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",

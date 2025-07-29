@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+        "url": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+        "url": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
         "width": 400,
         "height": 400
       },
