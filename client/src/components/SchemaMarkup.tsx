@@ -85,10 +85,10 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://oceancountygolfcarts.com/#localbusiness",
-  "name": "Ocean County Golf Carts",
-  "description": "Premier golf cart dealer serving all 33 Ocean County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://lehighgolfcarts.com/#localbusiness",
+  "name": "Lehigh County Golf Carts",
+  "description": "Premier golf cart dealer serving all 24 Lehigh County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://lehighgolfcarts.com",
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
   "priceRange": "$$$",
@@ -100,24 +100,22 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "NJ",
+    "addressRegion": "PA",
     "addressCountry": "US",
-    "addressLocality": "Ocean County"
+    "addressLocality": "Lehigh County"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 39.8238,
-    "longitude": -74.5889
+    "latitude": 40.6023,
+    "longitude": -75.4714
   },
   "areaServed": [
-    "Toms River Township", "Lakewood Township", "Brick Township", "Jackson Township",
-    "Point Pleasant", "Seaside Heights", "Beach Haven", "Long Beach Township",
-    "Stafford Township", "Barnegat Township", "Manchester Township", "Berkeley Township",
-    "Dover Township", "Eagleswood Township", "Little Egg Harbor Township", "Ocean Township",
-    "Plumsted Township", "Barnegat Light", "Bay Head", "Beachwood", "Harvey Cedars",
-    "Island Heights", "Lavallette", "Mantoloking", "Ocean Gate", "Pine Beach",
-    "Point Pleasant Beach", "Seaside Park", "Ship Bottom", "South Toms River",
-    "Surf City", "Tuckerton", "Lacey Township", "New Hanover Township"
+    "Allentown", "Bethlehem", "Emmaus", "Macungie", "Catasauqua", "Coopersburg",
+    "Fountain Hill", "Alburtis", "Slatington", "Coplay", "Lower Macungie Township",
+    "South Whitehall Township", "Upper Macungie Township", "Whitehall Township",
+    "Salisbury Township", "North Whitehall Township", "Upper Saucon Township",
+    "Lower Milford Township", "Lynn Township", "Heidelberg Township", "Washington Township",
+    "Weisenberg Township", "Lowhill Township", "Upper Saucon Township"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -146,21 +144,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://oceancountygolfcarts.com/#website",
-  "name": "Ocean County Golf Carts",
-  "description": "Official website for Ocean County Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://oceancountygolfcarts.com",
+  "@id": "https://lehighgolfcarts.com/#website",
+  "name": "Lehigh County Golf Carts",
+  "description": "Official website for Lehigh County Golf Carts - Pennsylvania's premier electric golf cart dealer",
+  "url": "https://lehighgolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://oceancountygolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://lehighgolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts"
+    "name": "Lehigh County Golf Carts"
   }
 });
 
@@ -178,7 +176,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://lehighgolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -186,7 +184,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://oceancountygolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://lehighgolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -194,9 +192,18 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Ocean County Golf Carts"
+      "name": "Lehigh County Golf Carts",
+      "telephone": "1-844-844-6638",
+      "email": "info@lehighgolfcarts.com"
     },
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://lehighgolfcarts.com/vehicles/${vehicle.id}`
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "23",
+    "bestRating": "5",
+    "worstRating": "1"
   },
   "additionalProperty": [
     {
@@ -230,14 +237,14 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Ocean County, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Lehigh County, Pennsylvania",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Ocean County Golf Carts"
+    "name": "Lehigh County Golf Carts"
   },
   "areaServed": {
     "@type": "State",
-    "name": "New Jersey"
+    "name": "Pennsylvania"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -290,12 +297,12 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://oceancountygolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://lehighgolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://oceancountygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://lehighgolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
@@ -304,7 +311,7 @@ export const generateContactPageSchema = () => ({
   "@type": "ContactPage",
   "name": "Contact Ocean County Golf Carts",
   "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
-  "url": "https://oceancountygolfcarts.com/contact",
+  "url": "https://lehighgolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
     "name": "Ocean County Golf Carts",

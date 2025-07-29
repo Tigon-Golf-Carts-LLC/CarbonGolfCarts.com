@@ -12,7 +12,7 @@ export default function EvolutionCarrier6PlusPage() {
       seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Atlantic County Golf Carts"
       seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Atlantic County, NJ. 6-passenger utility vehicle with enhanced cargo capacity and work features."
       seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Atlantic County, New Jersey"
-      canonicalUrl="https://AtlanticCountyGolfCarts.com/vehicles/evolution-carrier-6-plus"
+      canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"
       range="38 miles"
       topSpeed="25 mph"

@@ -57,7 +57,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://AtlanticCountyGolfCarts.com/attached_assets/${image}`,
+        "url": `https://lehighgolfcarts.com/attached_assets/${image}`,
         "width": 800,
         "height": 600
       },
@@ -79,13 +79,13 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Atlantic County Golf Carts",
+          "name": "Lehigh County Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@AtlanticCountyGolfCarts.com",
+          "email": "info@lehighgolfcarts.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Atlantic City",
-            "addressRegion": "NJ",
+            "addressLocality": "Lehigh County",
+            "addressRegion": "PA",
             "addressCountry": "US"
           }
         },

@@ -140,7 +140,7 @@ export default function DenagoPage() {
         title="DENAGO Electric Golf Carts Atlantic County | Premium Off-Road Vehicles NJ"
         description="Discover DENAGO electric golf carts in Atlantic County, NJ. Premium EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology. Sales, service & delivery."
         keywords="DENAGO golf carts Atlantic County, electric golf carts New Jersey, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts, all-wheel drive golf carts"
-        canonicalUrl="https://AtlanticCountyGolfCarts.com/denago"
+        canonicalUrl="https://lehighgolfcarts.com/denago"
         ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
         ogType="product.group"
       />

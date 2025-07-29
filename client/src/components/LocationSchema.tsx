@@ -19,17 +19,17 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Atlantic County Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Atlantic County, New Jersey. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://AtlanticCountyGolfCarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
-      "image": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+      "name": `Lehigh County Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Lehigh County, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
+      "url": `https://lehighgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+      "image": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
       "telephone": "1-844-844-6638",
-      "email": "info@AtlanticCountyGolfCarts.com",
+      "email": "info@lehighgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
-        "addressRegion": "NJ",
+        "addressRegion": "PA",
         "addressCountry": "US"
       },
       "geo": {

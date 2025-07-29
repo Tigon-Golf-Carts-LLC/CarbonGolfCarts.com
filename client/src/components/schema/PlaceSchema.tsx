@@ -64,7 +64,7 @@ export default function PlaceSchema({
       }),
       "image": {
         "@type": "ImageObject",
-        "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
+        "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
       }
     };
     

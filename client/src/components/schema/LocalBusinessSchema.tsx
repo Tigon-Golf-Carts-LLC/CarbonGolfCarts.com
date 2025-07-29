@@ -38,8 +38,8 @@ export default function LocalBusinessSchema({
     longitude: "-74.4229"
   },
   telephone = "1-844-844-6638",
-  email = "info@AtlanticCountyGolfCarts.com",
-  url = "https://AtlanticCountyGolfCarts.com",
+  email = "info@lehighgolfcarts.com",
+  url = "https://lehighgolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+        "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
+        "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/AtlanticCountyGolfCarts",
-        "https://twitter.com/AtlanticCountyGolfCarts",
-        "https://www.instagram.com/AtlanticCountyGolfCarts"
+        "https://www.facebook.com/lehighgolfcarts",
+        "https://twitter.com/lehighgolfcarts",
+        "https://www.instagram.com/lehighgolfcarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

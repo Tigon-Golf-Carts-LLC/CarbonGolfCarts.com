@@ -12,7 +12,7 @@ export default function EvolutionD5Maverick4PlusPage() {
       seoTitle="EVOLUTION D5 MAVERICK 4 PLUS - Sport Golf Cart | Atlantic County Golf Carts"
       seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Atlantic County, NJ. Sport-oriented 4-passenger vehicle with enhanced performance and agility."
       seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Atlantic County, New Jersey"
-      canonicalUrl="https://AtlanticCountyGolfCarts.com/vehicles/evolution-d5-maverick-4-plus"
+      canonicalUrl="https://lehighgolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
       seats="4"
       range="42 miles"
       topSpeed="25 mph"

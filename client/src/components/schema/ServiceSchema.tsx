@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Atlantic County Golf Carts",
-  areaServed = "Atlantic County, NJ",
+  provider = "Lehigh County Golf Carts",
+  areaServed = "Lehigh County, PA",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -34,16 +34,16 @@ export default function ServiceSchema({
         "@type": "LocalBusiness",
         "name": provider,
         "telephone": "1-844-844-6638",
-        "email": "info@AtlanticCountyGolfCarts.com",
+        "email": "info@lehighgolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Atlantic City",
-          "addressRegion": "NJ",
+          "addressLocality": "Lehigh County",
+          "addressRegion": "PA",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png"
+          "url": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png"
         }
       },
       "areaServed": {
@@ -52,7 +52,7 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://AtlanticCountyGolfCarts.com" : undefined,
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lehighgolfcarts.com" : undefined,
         "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
       })),
       ...(offers.length > 0 && {

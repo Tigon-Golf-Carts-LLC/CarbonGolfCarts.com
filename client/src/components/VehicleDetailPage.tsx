@@ -86,8 +86,8 @@ export default function VehicleDetailPage({
           description: seoDescription,
           url: canonicalUrl,
           breadcrumbs: [
-            { name: "Home", url: "https://AtlanticCountyGolfCarts.com/" },
-            { name: "Inventory", url: "https://AtlanticCountyGolfCarts.com/inventory" },
+            { name: "Home", url: "https://lehighgolfcarts.com/" },
+            { name: "Inventory", url: "https://lehighgolfcarts.com/inventory" },
             { name: vehicleName, url: canonicalUrl }
           ],
           vehicleName,

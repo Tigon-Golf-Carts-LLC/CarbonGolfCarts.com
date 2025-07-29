@@ -627,6 +627,10 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               startDate={event.startDate}
               endDate={event.endDate}
               location={event.location}
+              organizer={{
+                name: "Lehigh County Golf Carts",
+                url: "https://lehighgolfcarts.com"
+              }}
             />
           ))}
         </>

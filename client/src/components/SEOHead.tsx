@@ -120,9 +120,9 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://AtlanticCountyGolfCarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@AtlanticCountyGolfCarts");
-    updateTwitterTag("twitter:creator", "@AtlanticCountyGolfCarts");
+    updateTwitterTag("twitter:image", `https://lehighgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@lehighgolfcarts");
+    updateTwitterTag("twitter:creator", "@lehighgolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
@@ -138,10 +138,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@AtlanticCountyGolfCarts.com",
+        "email": "info@lehighgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://AtlanticCountyGolfCarts.com/attached_assets/Atlantic County Golf Carts (1)_1753457102314.png",
-        "image": `https://AtlanticCountyGolfCarts.com${ogImage}`,
+        "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh County Golf Carts_1753721745051.png",
+        "image": `https://lehighgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
