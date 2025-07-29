@@ -123,10 +123,6 @@ export default function VehicleDetailPage() {
       {/* Schema Markup */}
       <AllSchemas 
         pageType="vehicle"
-        vehicleData={vehicle}
-        customUrl={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`}
-        customTitle={`${vehicle.name} - Lehigh County Golf Carts`}
-        customDescription={`${vehicle.description} Available at Lehigh County Golf Carts.`}
       />
 
       <div className="max-w-7xl mx-auto px-4 py-8">

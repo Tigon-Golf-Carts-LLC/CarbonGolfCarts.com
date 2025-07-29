@@ -96,6 +96,7 @@ export default function App() {
             <Route path="/denago" component={DenagoPage} />
             <Route path="/evolution" component={EvolutionPage} />
             <Route path="/vehicle/:id" component={VehicleDetailPage} />
+            <Route path="/vehicles/:id" component={VehicleDetailPage} />
             <Route path="/contact" component={ContactPage} />
             <Route path="/thank-you" component={ThankYouPage} />
             <Route path="/showroom" component={ShowroomPage} />
