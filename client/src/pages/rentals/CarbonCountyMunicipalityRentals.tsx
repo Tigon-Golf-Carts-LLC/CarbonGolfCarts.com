@@ -73,82 +73,319 @@ export const CarbonCountyMunicipalityRentalPage = ({
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
                 {municipalityName} Golf Cart Rental Plans
               </h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
                 Choose the perfect rental duration for your needs in {municipalityName}. 
-                All plans include professional delivery, pickup, and 24/7 customer support.
+                Professional delivery and pickup included throughout Carbon County.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 mb-16">
-              {/* Daily Rental */}
-              <Card className="relative border-2 border-gray-200 hover:border-theme-orange transition-colors">
-                <CardHeader className="text-center">
-                  <Badge variant="secondary" className="mx-auto mb-2">Most Popular</Badge>
-                  <CardTitle className="text-2xl">Daily Rental</CardTitle>
-                  <div className="text-3xl font-bold text-theme-orange">$89<span className="text-lg text-gray-600">/day</span></div>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-3">
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Street-legal golf cart</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Professional delivery to {municipalityName}</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Full insurance coverage</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />24/7 emergency support</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Seats up to 4 passengers</li>
-                  </ul>
-                  <Button className="w-full mt-6 bg-theme-orange hover:bg-orange-600" asChild>
-                    <a href="tel:1-844-844-6638">Book Daily Rental</a>
-                  </Button>
-                </CardContent>
-              </Card>
+            {/* 4-Seater Golf Cart Rental Plans */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-gray-900 mb-8">4 Seater Golf Cart Rental Plans</h3>
+              <p className="text-center text-gray-600 mb-8">Choose the perfect rental duration for your needs</p>
+              
+              <div className="grid md:grid-cols-4 gap-6">
+                {/* Daily Rental - 4 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Daily Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you just need one day.</p>
+                    <div className="text-3xl font-bold text-theme-primary">$245</div>
+                    <p className="text-sm text-gray-500">1 day*</p>
+                    <p className="text-xs text-gray-400">Renews at $245/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
 
-              {/* Weekly Rental */}
-              <Card className="relative border-2 border-theme-orange">
-                <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                  <Badge className="bg-theme-orange text-white">Best Value</Badge>
-                </div>
-                <CardHeader className="text-center">
-                  <CardTitle className="text-2xl">Weekly Rental</CardTitle>
-                  <div className="text-3xl font-bold text-theme-orange">$549<span className="text-lg text-gray-600">/week</span></div>
-                  <p className="text-sm text-green-600">Save $74 vs daily rate</p>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-3">
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />All daily rental features</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Extended battery life</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Priority customer support</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Free mid-week check</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Flexible return scheduling</li>
-                  </ul>
-                  <Button className="w-full mt-6 bg-theme-primary hover:bg-blue-700" asChild>
-                    <a href="tel:1-844-844-6638">Book Weekly Rental</a>
-                  </Button>
-                </CardContent>
-              </Card>
+                {/* 3 Day Rental - 4 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">3 Day Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a few days</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 6.8%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$685</div>
+                    <p className="text-sm text-gray-500">3 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $228.34/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
 
-              {/* Monthly Rental */}
-              <Card className="border-2 border-gray-200 hover:border-theme-primary transition-colors">
-                <CardHeader className="text-center">
-                  <CardTitle className="text-2xl">Monthly Rental</CardTitle>
-                  <div className="text-3xl font-bold text-theme-primary">$1,899<span className="text-lg text-gray-600">/month</span></div>
-                  <p className="text-sm text-green-600">Save $297 vs weekly rate</p>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-3">
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />All weekly rental features</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Monthly maintenance included</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Dedicated account manager</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Upgrade options available</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Custom branding available</li>
-                  </ul>
-                  <Button variant="outline" className="w-full mt-6 border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white" asChild>
-                    <a href="tel:1-844-844-6638">Book Monthly Rental</a>
-                  </Button>
-                </CardContent>
-              </Card>
+                {/* Weekly Rental - 4 Seater */}
+                <Card className="relative border-2 border-theme-orange">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Weekly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a week of fun.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 38.7%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$1,050</div>
+                    <p className="text-sm text-gray-500">7 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $150/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Monthly Rental - 4 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Monthly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a month to explore.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 61.6%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$2,800</div>
+                    <p className="text-sm text-gray-500">30 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $94/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            {/* 6-Seater Golf Cart Rental Plans */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-gray-900 mb-8">6 Seater Golf Cart Rental Plans</h3>
+              <p className="text-center text-gray-600 mb-8">Choose the perfect rental duration for your needs</p>
+              
+              <div className="grid md:grid-cols-4 gap-6">
+                {/* Daily Rental - 6 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Daily Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you just need one day.</p>
+                    <div className="text-3xl font-bold text-theme-primary">$295</div>
+                    <p className="text-sm text-gray-500">1 day*</p>
+                    <p className="text-xs text-gray-400">Renews at $295/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* 3 Day Rental - 6 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">3 Day Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a few days</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 16.9%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$735</div>
+                    <p className="text-sm text-gray-500">3 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $245/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Weekly Rental - 6 Seater */}
+                <Card className="relative border-2 border-theme-orange">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Weekly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a week of fun.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 32.2%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$1,400</div>
+                    <p className="text-sm text-gray-500">7 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $200/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Monthly Rental - 6 Seater */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Monthly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a month to explore.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 60.4%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$3,500</div>
+                    <p className="text-sm text-gray-500">30 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $116.67/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            {/* Utility Golf Cart Rental Plans */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold text-center text-gray-900 mb-8">Utility Golf Cart Rental Plans</h3>
+              <p className="text-center text-gray-600 mb-8">Choose the perfect rental duration for your needs</p>
+              
+              <div className="grid md:grid-cols-4 gap-6">
+                {/* Daily Rental - Utility */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Daily Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you just need one day.</p>
+                    <div className="text-3xl font-bold text-theme-primary">$245</div>
+                    <p className="text-sm text-gray-500">1 day*</p>
+                    <p className="text-xs text-gray-400">Renews at $245/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* 3 Day Rental - Utility */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">3 Day Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a few days</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 6.8%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$685</div>
+                    <p className="text-sm text-gray-500">3 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $228.34/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Weekly Rental - Utility */}
+                <Card className="relative border-2 border-theme-orange">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Weekly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a week of fun.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 38.7%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$1,050</div>
+                    <p className="text-sm text-gray-500">7 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $150/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+
+                {/* Monthly Rental - Utility */}
+                <Card className="relative">
+                  <CardHeader className="text-center">
+                    <Badge className="w-fit mx-auto mb-2 bg-theme-orange text-white">
+                      RECOMMENDED
+                    </Badge>
+                    <CardTitle className="text-xl">Monthly Rental</CardTitle>
+                    <p className="text-sm text-gray-600 mb-2">When you need a month to explore.</p>
+                    <Badge className="w-fit mx-auto mb-2 bg-green-600 text-white text-xs">
+                      SAVE 61.6%
+                    </Badge>
+                    <div className="text-3xl font-bold text-theme-primary">$2,800</div>
+                    <p className="text-sm text-gray-500">30 days*</p>
+                    <p className="text-xs text-gray-400">Renews at $94/daily term*</p>
+                    <p className="text-xs text-gray-400">Delivery Fee $6/mile term*</p>
+                  </CardHeader>
+                  <CardContent>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      RESERVE TODAY
+                    </Button>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            {/* Need Help Choosing Section */}
+            <div className="text-center bg-gray-100 rounded-lg p-8">
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Need Help Choosing?</h3>
+              <p className="text-lg text-gray-600 mb-6 max-w-2xl mx-auto">
+                Our friendly team is here to help you select the perfect golf cart rental for your needs. 
+                Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
+              </p>
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white text-lg px-8 py-3">
+                  Call Now 1-844-844-6638
+                </Button>
+              </a>
             </div>
 
             {/* Why Choose Us Section */}
-            <div className="text-center mb-12">
+            <div className="text-center mb-12 mt-16">
               <h3 className="text-2xl font-bold text-gray-900 mb-8">
                 Why Choose Our {municipalityName} Golf Cart Rentals?
               </h3>
@@ -173,57 +410,68 @@ export const CarbonCountyMunicipalityRentalPage = ({
                   <div className="w-12 h-12 bg-theme-orange rounded-full flex items-center justify-center mx-auto mb-3">
                     <Calendar className="w-6 h-6 text-white" />
                   </div>
-                  <h4 className="font-semibold mb-2">Flexible Terms</h4>
-                  <p className="text-sm text-gray-600">Daily, weekly, and monthly options with easy booking</p>
+                  <h4 className="font-semibold mb-2">Flexible Booking</h4>
+                  <p className="text-sm text-gray-600">Easy online booking with flexible cancellation policies</p>
                 </div>
 
                 <div className="text-center">
                   <div className="w-12 h-12 bg-theme-primary rounded-full flex items-center justify-center mx-auto mb-3">
                     <DollarSign className="w-6 h-6 text-white" />
                   </div>
-                  <h4 className="font-semibold mb-2">Best Rates</h4>
-                  <p className="text-sm text-gray-600">Competitive pricing with no hidden fees</p>
+                  <h4 className="font-semibold mb-2">Best Prices</h4>
+                  <p className="text-sm text-gray-600">Competitive rates with no hidden fees for Carbon County</p>
                 </div>
               </div>
             </div>
+          </div>
+        </section>
 
-            {/* Local Uses Section */}
-            <div className="bg-white rounded-lg p-8 mb-12">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
+        {/* Popular Uses Section */}
+        <section className="py-16 px-4 bg-white">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center mb-12">
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
                 Popular Uses in {municipalityName}
               </h3>
-              <p className="text-gray-600 mb-6 text-center max-w-3xl mx-auto">
-                {description}
+              <p className="text-gray-600">
+                Discover how residents and visitors use our golf carts throughout {municipalityName}
               </p>
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-                {popularUses.map((use, index) => (
-                  <div key={index} className="flex items-center p-3 bg-gray-50 rounded-lg">
-                    <Check className="w-5 h-5 text-theme-orange mr-3 flex-shrink-0" />
-                    <span className="text-sm font-medium text-gray-700">{use}</span>
-                  </div>
-                ))}
-              </div>
             </div>
 
-            {/* Contact Section */}
-            <div className="text-center bg-theme-primary text-white rounded-lg p-8">
-              <h3 className="text-2xl font-bold mb-4">Ready to Rent in {municipalityName}?</h3>
-              <p className="text-gray-100 mb-6 max-w-2xl mx-auto">
-                Call us today to reserve your golf cart rental for {municipalityName}. 
-                Our team will handle delivery, setup, and pickup at your convenience.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="tel:1-844-844-6638">
-                  <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3">
-                    Call Now: 1-844-844-6638
-                  </Button>
-                </a>
-                <Link href="/contact">
-                  <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3">
-                    Request Quote Online
-                  </Button>
-                </Link>
-              </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {popularUses.map((use, index) => (
+                <div key={index} className="text-center p-6 bg-gray-50 rounded-lg">
+                  <h4 className="font-semibold text-gray-900 mb-2">{use}</h4>
+                  <p className="text-sm text-gray-600">
+                    Perfect for getting around {municipalityName} in comfort and style
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Contact Section */}
+        <section className="py-16 px-4 bg-theme-primary text-white">
+          <div className="max-w-4xl mx-auto text-center">
+            <h3 className="text-2xl font-bold mb-4">
+              Ready to Rent in {municipalityName}?
+            </h3>
+            <p className="text-xl mb-8">
+              Call us today to reserve your golf cart for {municipalityName}, Carbon County, PA
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a href="tel:1-844-844-6638">
+                <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3">
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call: 1-844-844-6638
+                </Button>
+              </a>
+              <Link to="/contact">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-theme-primary px-8 py-3">
+                  Contact Online
+                </Button>
+              </Link>
             </div>
           </div>
         </section>
