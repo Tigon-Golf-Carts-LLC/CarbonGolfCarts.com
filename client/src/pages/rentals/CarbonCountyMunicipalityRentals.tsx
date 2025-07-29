@@ -22,7 +22,7 @@ export const CarbonCountyMunicipalityRentalPage = ({
   popularUses 
 }: CarbonCountyMunicipalityRentalPageProps) => {
   const pageTitle = `Golf Cart Rentals in ${municipalityName}, Carbon County PA | Carbon County Golf Carts`;
-  const metaDescription = `Premium golf cart rentals in ${municipalityName}, Carbon County, Pennsylvania. Daily, weekly & monthly rates. Street-legal carts with free delivery. Book online today!`;
+  const metaDescription = `Premium golf cart rentals in ${municipalityName}, Carbon County, Pennsylvania. Daily, weekly & monthly rates. Street-legal carts with professional delivery. Book online today!`;
 
   return (
     <>
@@ -74,7 +74,7 @@ export const CarbonCountyMunicipalityRentalPage = ({
               </h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
                 Choose the perfect rental duration for your needs in {municipalityName}. 
-                All plans include free delivery, pickup, and 24/7 customer support.
+                All plans include professional delivery, pickup, and 24/7 customer support.
               </p>
             </div>
 
@@ -89,7 +89,7 @@ export const CarbonCountyMunicipalityRentalPage = ({
                 <CardContent>
                   <ul className="space-y-3">
                     <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Street-legal golf cart</li>
-                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Free delivery to {municipalityName}</li>
+                    <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Professional delivery to {municipalityName}</li>
                     <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Full insurance coverage</li>
                     <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />24/7 emergency support</li>
                     <li className="flex items-center"><Check className="w-4 h-4 text-green-500 mr-2" />Seats up to 4 passengers</li>

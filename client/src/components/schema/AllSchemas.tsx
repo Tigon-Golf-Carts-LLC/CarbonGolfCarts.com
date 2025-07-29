@@ -432,7 +432,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
               { type: "Daily Rental", description: "4-Seater from $245/day, 6-Seater from $295/day, Utility from $245/day" },
-              { type: "Delivery", description: "Free delivery within Carbon County" },
+              { type: "Delivery", description: "Professional delivery within Carbon County" },
               { type: "Insurance", description: "Full coverage included with all rentals" }
             ]}
           />
@@ -547,7 +547,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               { type: "Daily Rental", description: "4-Seater and Utility from $245/day, 6-Seater from $295/day" },
               { type: "Weekly Rental", description: "Save with weekly rates starting at $1,400/week" },
               { type: "Monthly Rental", description: "Best value with monthly rates starting at $4,200/month" },
-              { type: "Delivery", description: "Free delivery throughout Carbon County" },
+              { type: "Delivery", description: "Professional delivery throughout Carbon County" },
               { type: "Insurance", description: "Full coverage included with all rentals" }
             ]}
           />

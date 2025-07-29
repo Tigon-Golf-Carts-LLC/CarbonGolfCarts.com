@@ -3,9 +3,10 @@ import { Link } from "wouter";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, Phone, Clock, Navigation } from "lucide-react";
+import { MapPin, Phone, Clock, Navigation, Car, DollarSign, ArrowRight } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup from "@/components/SchemaMarkup";
+import { useQuery } from "@tanstack/react-query";
 // LocationSchema component not yet created, so commenting out for now
 // import LocationSchema from "@/components/LocationSchema";
 
@@ -15,6 +16,15 @@ interface CarbonCountyMunicipalityPageProps {
 
 export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyMunicipalityPageProps) {
   const municipality = CARBON_COUNTY_MUNICIPALITIES.find(m => m.slug === municipalitySlug);
+  
+  // Fetch featured vehicles for the section
+  const { data: vehicles = [] } = useQuery({
+    queryKey: ['/api/vehicles'],
+    staleTime: 1000 * 60 * 5,
+  });
+
+  // Get 3 featured vehicles for display
+  const featuredVehicles = vehicles.slice(0, 3);
   
   if (!municipality) {
     return <div>Municipality not found</div>;
@@ -56,6 +66,11 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
               <Link href="/inventory">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   View Our Inventory
+                </Button>
+              </Link>
+              <Link href={`/rentals/${municipality.slug.replace('-borough', '').replace('-township', '')}`}>
+                <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
+                  Rental Services
                 </Button>
               </Link>
               <a href="tel:1-844-844-6638">
@@ -175,7 +190,7 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
                   <MapPin className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="font-semibold mb-2">Delivery</h3>
-                <p className="text-sm text-gray-600">Free delivery throughout Carbon County</p>
+                <p className="text-sm text-gray-600">Professional delivery throughout Carbon County</p>
               </CardContent>
             </Card>
           </div>
@@ -194,6 +209,101 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
                 </Button>
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Golf Carts Section */}
+      <section className="py-16 px-4 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Featured Golf Carts Available in {municipality.name}
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Discover our premium selection of electric golf carts perfect for {municipality.name} {municipality.type} residents and businesses.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {featuredVehicles.map((vehicle: any) => (
+              <Card key={vehicle.id} className="overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                <div className="aspect-square bg-gray-100 flex items-center justify-center">
+                  {vehicle.images && vehicle.images.length > 0 ? (
+                    <img 
+                      src={vehicle.images[0]} 
+                      alt={vehicle.name}
+                      className="w-full h-full object-cover"
+                    />
+                  ) : (
+                    <Car className="w-16 h-16 text-gray-400" />
+                  )}
+                </div>
+                <CardHeader>
+                  <div className="flex justify-between items-start">
+                    <div>
+                      <CardTitle className="text-lg">{vehicle.name}</CardTitle>
+                      <p className="text-sm text-gray-600">{vehicle.brand}</p>
+                    </div>
+                    <Badge variant={vehicle.inStock ? "default" : "secondary"}>
+                      {vehicle.inStock ? "In Stock" : "Out of Stock"}
+                    </Badge>
+                  </div>
+                </CardHeader>
+                <CardContent>
+                  <div className="space-y-2 mb-4">
+                    <div className="flex justify-between text-sm">
+                      <span className="text-gray-600">Seating:</span>
+                      <span>{vehicle.specifications?.seatingCapacity || 'N/A'}</span>
+                    </div>
+                    <div className="flex justify-between text-sm">
+                      <span className="text-gray-600">Battery:</span>
+                      <span>{vehicle.specifications?.batteryType || 'Electric'}</span>
+                    </div>
+                  </div>
+                  <div className="flex justify-between items-center mb-4">
+                    <span className="text-2xl font-bold text-theme-primary">
+                      ${vehicle.price?.toLocaleString()}
+                    </span>
+                  </div>
+                  <Link href={`/vehicle/${vehicle.id}`}>
+                    <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
+                      View Details
+                    </Button>
+                  </Link>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <Link href="/inventory">
+              <Button size="lg" className="bg-theme-primary hover:bg-blue-800 text-white px-8 py-3">
+                View All Vehicles
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Google Maps Section */}
+      <section className="py-12 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
+            Our Service Area: {municipality.name} {municipality.type}, Carbon County
+          </h3>
+          <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
+            <iframe 
+              src={mapsUrl}
+              width="100%" 
+              height="100%" 
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title={`Map of ${municipality.name} ${municipality.type}, Carbon County, PA`}
+            />
           </div>
         </div>
       </section>

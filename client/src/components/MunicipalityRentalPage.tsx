@@ -19,7 +19,7 @@ export default function MunicipalityRentalPage({
 }: MunicipalityRentalPageProps) {
   const fullLocationName = `${municipalityName} ${municipalityType}`;
   const pageTitle = `Golf Cart Rentals in ${fullLocationName}, PA | Montgomery County Golf Carts`;
-  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Montgomery County, PA. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Free delivery within ${fullLocationName}.`;
+  const pageDescription = `Rent premium golf carts in ${fullLocationName}, Montgomery County, PA. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Professional delivery within ${fullLocationName}.`;
   const keywords = `golf cart rental ${municipalityName}, ${fullLocationName} golf cart rental, Montgomery County golf cart rental, Pennsylvania golf cart rental, street legal golf cart rental`;
 
   const rentalFeatures = [
@@ -30,7 +30,7 @@ export default function MunicipalityRentalPage({
     "Comprehensive insurance coverage included",
     "24/7 customer support and emergency assistance",
     "No hidden fees or surprise charges",
-    `Free delivery within ${fullLocationName} limits`,
+    `Professional delivery within ${fullLocationName} limits`,
     "Professional maintenance and cleaning"
   ];
 
@@ -41,7 +41,7 @@ export default function MunicipalityRentalPage({
       price: 245,
       duration: "1 day",
       renewal: "Renews at $245/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "POPULAR",
       savings: null
     },
@@ -51,7 +51,7 @@ export default function MunicipalityRentalPage({
       price: 685,
       duration: "3 days",
       renewal: "Renews at $228/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "BEST VALUE",
       savings: "SAVE 6.8%"
     },
@@ -61,7 +61,7 @@ export default function MunicipalityRentalPage({
       price: 1050,
       duration: "7 days",
       renewal: "Renews at $150/daily term", 
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "MOST POPULAR",
       savings: "SAVE 38.7%"
     },
@@ -71,7 +71,7 @@ export default function MunicipalityRentalPage({
       price: 2800,
       duration: "30 days",
       renewal: "Renews at $94/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "PREMIUM",
       savings: "SAVE 61.6%"
     }
@@ -84,7 +84,7 @@ export default function MunicipalityRentalPage({
       price: 295,
       duration: "1 day",
       renewal: "Renews at $295/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "POPULAR",
       savings: null
     },
@@ -94,7 +94,7 @@ export default function MunicipalityRentalPage({
       price: 735,
       duration: "3 days",
       renewal: "Renews at $245/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "BEST VALUE",
       savings: "SAVE 16.9%"
     },
@@ -104,7 +104,7 @@ export default function MunicipalityRentalPage({
       price: 1400,
       duration: "7 days",
       renewal: "Renews at $200/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "MOST POPULAR",
       savings: "SAVE 32.2%"
     },
@@ -114,7 +114,7 @@ export default function MunicipalityRentalPage({
       price: 3500,
       duration: "30 days",
       renewal: "Renews at $117/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "PREMIUM",
       savings: "SAVE 60.4%"
     }
@@ -127,7 +127,7 @@ export default function MunicipalityRentalPage({
       price: 245,
       duration: "1 day",
       renewal: "Renews at $245/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "PRACTICAL",
       savings: null
     },
@@ -137,7 +137,7 @@ export default function MunicipalityRentalPage({
       price: 685,
       duration: "3 days",
       renewal: "Renews at $228/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "EFFICIENT",
       savings: "SAVE 6.8%"
     },
@@ -147,7 +147,7 @@ export default function MunicipalityRentalPage({
       price: 1050,
       duration: "7 days",
       renewal: "Renews at $150/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "PROFESSIONAL",
       savings: "SAVE 38.7%"
     },
@@ -157,7 +157,7 @@ export default function MunicipalityRentalPage({
       price: 2800,
       duration: "30 days",
       renewal: "Renews at $94/daily term",
-      delivery: "Free delivery within city limits",
+      delivery: "Professional delivery within service area",
       badge: "BUSINESS",
       savings: "SAVE 61.6%"
     }
