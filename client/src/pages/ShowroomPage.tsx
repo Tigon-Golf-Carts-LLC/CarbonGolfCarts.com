@@ -5,6 +5,7 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { CARBON_COUNTY_MUNICIPALITIES } from "@/data/carbonCountyMunicipalities";
 
 export default function ShowroomPage() {
   const locations = [
@@ -51,11 +52,11 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="TIGON Golf Carts Pennsylvania Showrooms | Golf Cart Sales PA"
-        description="Visit our TIGON Golf Carts showrooms in Pocono Pines and Scranton PA. Complete DENAGO and EVOLUTION golf cart lineup with expert service and support."
-        keywords="golf cart showroom Pennsylvania, TIGON golf carts, golf cart dealership Pocono Pines, golf cart sales Scranton, DENAGO EVOLUTION showroom"
-        canonicalUrl="https://tigongolfcarts.com/showroom"
-        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
+        title="Carbon County Golf Carts Showrooms | TIGON Golf Cart Sales PA"
+        description="Visit our TIGON Golf Carts showrooms serving Carbon County PA. Complete DENAGO and EVOLUTION golf cart lineup with expert service across all 23 municipalities."
+        keywords="Carbon County golf carts, TIGON golf carts showroom, golf cart dealership Pennsylvania, DENAGO EVOLUTION Carbon County, Jim Thorpe golf carts"
+        canonicalUrl="https://carbongolfcarts.com/showroom"
+        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">
@@ -247,20 +248,33 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout Lehigh County and surrounding Pennsylvania areas
+            We proudly serve customers throughout all 23 Carbon County municipalities and surrounding Pennsylvania areas
           </p>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-gray-700">
-            {[
-              "Alburtis", "Allentown", "Breinigsville", "Catasauqua",
-              "Center Valley", "Coopersburg", "Coplay", "East Texas",
-              "Emmaus", "Fogelsville", "Germansville", "Laurys Station",
-              "Limeport", "Macungie", "Neffs", "New Tripoli"
-            ].map((town, index) => (
-              <div key={index} className="bg-gray-50 p-3 rounded-lg">
-                {town}
-              </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 text-gray-700">
+            {CARBON_COUNTY_MUNICIPALITIES.map((municipality, index) => (
+              <Link key={index} href={municipality.url}>
+                <div className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-gray-200 hover:border-theme-orange">
+                  <div className="font-medium text-theme-primary hover:text-theme-orange transition-colors">
+                    {municipality.name}
+                  </div>
+                  <div className="text-sm text-gray-500 mt-1">
+                    {municipality.type}
+                  </div>
+                </div>
+              </Link>
             ))}
+          </div>
+
+          <div className="mt-8 text-center">
+            <p className="text-gray-600 mb-4">
+              Serving all of Carbon County including boroughs, townships, and surrounding communities
+            </p>
+            <Link href="/contact">
+              <Button className="bg-theme-orange hover:bg-orange-600 text-white">
+                Contact Us for Service in Your Area
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
