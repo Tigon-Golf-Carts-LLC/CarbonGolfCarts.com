@@ -67,7 +67,7 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
 
 ## Recent Changes
 
-### January 29, 2025 - Complete SEO Implementation & Sitemap/Robots.txt Updates
+### January 29, 2025 - Complete SEO Implementation & PWA Configuration
 - ✅ **Comprehensive Sitemap.xml Rebuild**: Completely rebuilt sitemap.xml with all Carbon County pages for optimal SEO:
   - **Complete Page Coverage**: Added all 23 Carbon County municipality location pages with proper URLs
   - **All Rental Pages**: Added all 23 Carbon County municipality rental pages for comprehensive local coverage
@@ -78,6 +78,17 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs
   - **Complete Municipality Listing**: Added all 23 Carbon County municipalities (9 boroughs + 14 townships) for local SEO
   - **Site Structure Documentation**: Detailed breakdown of all page types and comprehensive coverage
   - **Professional SEO Implementation**: Complete documentation of site structure for search engine crawlers
+  - **File Type Permissions**: Added comprehensive file type allowances for CSS, JS, images, and PDFs
+- ✅ **Progressive Web App (PWA) Configuration**: Updated site.webmanifest for Carbon County Golf Carts:
+  - **Rebranding**: Changed from "Lehigh County Golf Carts" to "Carbon County Golf Carts" with updated logo
+  - **Enhanced Description**: Updated to reflect service to all 23 Carbon County municipalities
+  - **App Shortcuts**: Added quick access shortcuts for Inventory, Contact, and Rentals pages
+  - **Professional Metadata**: Added categories, language settings, and enhanced icon configuration
+- ✅ **Showroom Page Areas We Service Update**: Fixed showroom page to display Carbon County municipalities:
+  - **Dynamic Municipality Display**: Shows all 23 Carbon County municipalities with interactive cards
+  - **Location Page Links**: Each municipality links to its dedicated location page for local SEO
+  - **Enhanced UI**: White cards with hover effects and proper borough/township type indicators
+  - **SEO Updates**: Updated page title, description, and keywords for Carbon County branding
 - ✅ **Random Background Images Added**: Added professional background images to both DENAGO and EVOLUTION brand pages:
   - **DENAGO Page**: Consistent background using '/denago' seed for unique but stable image selection
   - **EVOLUTION Page**: Professional background using '/evolution' seed for brand consistency
