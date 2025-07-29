@@ -180,12 +180,12 @@ export default function VehicleDetailPage() {
 
           {/* Action Buttons */}
           <div className="space-y-4">
-            <Link href="/contact">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Schedule Test Drive
               </Button>
-            </Link>
+            </a>
             <a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="w-full border-theme-orange text-theme-orange hover:bg-theme-orange hover:text-white">
                 <MessageCircle className="w-4 h-4 mr-2" />
@@ -251,12 +251,12 @@ export default function VehicleDetailPage() {
             Contact our sales team to schedule a test drive, discuss financing options, or get more information about this {vehicle.name}.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <Link href="/contact">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Contact Sales Team
               </Button>
-            </Link>
+            </a>
             <Link href="/inventory">
               <Button size="lg" variant="outline" className="border-navy text-navy hover:bg-navy hover:text-white">
                 View More Vehicles
