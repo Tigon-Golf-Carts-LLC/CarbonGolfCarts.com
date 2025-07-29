@@ -242,26 +242,6 @@ export const BeaverMeadowsRentalPage = () => (
   />
 );
 
-export const BowmanstownRentalPage = () => (
-  <CarbonCountyMunicipalityRentalPage
-    municipalityName="Bowmanstown"
-    pageUrl="/rentals/bowmanstown"
-    zipCodes={["18030"]}
-    description="Bowmanstown's riverside location and outdoor recreation opportunities make golf cart rentals perfect for accessing trails, fishing spots, and exploring the scenic Lehigh River area."
-    popularUses={["River Access", "Trail Transportation", "Fishing Trips", "Outdoor Recreation", "Scenic Tours", "Family Outings"]}
-  />
-);
-
-export const CoaldaleRentalPage = () => (
-  <CarbonCountyMunicipalityRentalPage
-    municipalityName="Coaldale"
-    pageUrl="/rentals/coaldale"
-    zipCodes={["18218"]}
-    description="Coaldale's residential neighborhoods and proximity to recreational areas make golf cart rentals excellent for local transportation, community events, and accessing nearby outdoor attractions."
-    popularUses={["Neighborhood Transportation", "Community Events", "Recreation Access", "Senior Mobility", "Local Errands", "Event Transportation"]}
-  />
-);
-
 export const EastSideRentalPage = () => (
   <CarbonCountyMunicipalityRentalPage
     municipalityName="East Side"
@@ -302,25 +282,7 @@ export const LehightonRentalPage = () => (
   />
 );
 
-export const NesquehoningRentalPage = () => (
-  <CarbonCountyMunicipalityRentalPage
-    municipalityName="Nesquehoning"
-    pageUrl="/rentals/nesquehoning"
-    zipCodes={["18240"]}
-    description="Nesquehoning's residential character and outdoor recreation access make golf cart rentals perfect for local transportation, accessing trails and parks, and convenient community mobility."
-    popularUses={["Local Transportation", "Trail Access", "Park Transportation", "Residential Mobility", "Community Events", "Recreation"]}
-  />
-);
 
-export const PalmertonRentalPage = () => (
-  <CarbonCountyMunicipalityRentalPage
-    municipalityName="Palmerton"
-    pageUrl="/rentals/palmerton"
-    zipCodes={["18071"]}
-    description="Palmerton's location near Blue Mountain and outdoor recreation areas makes golf cart rentals ideal for accessing trails, recreational facilities, and convenient transportation around this active community."
-    popularUses={["Trail Access", "Blue Mountain Recreation", "Community Transportation", "Outdoor Activities", "Local Mobility", "Event Transportation"]}
-  />
-);
 
 export const ParryvilleRentalPage = () => (
   <CarbonCountyMunicipalityRentalPage
@@ -460,5 +422,46 @@ export const TowamensingRentalPage = () => (
     zipCodes={["18235"]}
     description="Towamensing Township's rural character and recreational opportunities make golf cart rentals excellent for property management, accessing outdoor areas, and efficient rural transportation."
     popularUses={["Rural Property Management", "Recreation Access", "Property Tours", "Outdoor Activities", "Rural Transportation", "Land Maintenance"]}
+  />
+);
+
+// Additional Township Rental Pages for the corrected 23 municipalities
+export const KlineRentalPage = () => (
+  <CarbonCountyMunicipalityRentalPage
+    municipalityName="Kline"
+    pageUrl="/rentals/kline"
+    zipCodes={["18232"]}
+    description="Kline Township's rural setting and recreational opportunities make golf cart rentals ideal for property management, accessing outdoor areas, and efficient rural transportation."
+    popularUses={["Rural Property Management", "Recreation Access", "Property Tours", "Outdoor Activities", "Rural Transportation", "Land Maintenance"]}
+  />
+);
+
+export const LowerTowamensingRentalPage = () => (
+  <CarbonCountyMunicipalityRentalPage
+    municipalityName="Lower Towamensing"
+    pageUrl="/rentals/lower-towamensing"
+    zipCodes={["18235"]}
+    description="Lower Towamensing Township's mix of residential and recreational areas makes golf cart rentals excellent for local transportation, accessing parks and trails, and convenient community mobility."
+    popularUses={["Local Transportation", "Park Access", "Trail Transportation", "Residential Areas", "Community Events", "Recreation"]}
+  />
+);
+
+export const NesquehoningTownshipRentalPage = () => (
+  <CarbonCountyMunicipalityRentalPage
+    municipalityName="Nesquehoning Township"
+    pageUrl="/rentals/nesquehoning-township"
+    zipCodes={["18240"]}
+    description="Nesquehoning Township's rural character and outdoor recreation access make golf cart rentals perfect for property management, accessing trails and parks, and rural transportation needs."
+    popularUses={["Rural Property Management", "Trail Access", "Park Transportation", "Property Tours", "Community Events", "Recreation"]}
+  />
+);
+
+export const PalmertonTownshipRentalPage = () => (
+  <CarbonCountyMunicipalityRentalPage
+    municipalityName="Palmerton Township"
+    pageUrl="/rentals/palmerton-township"
+    zipCodes={["18071"]}
+    description="Palmerton Township's location near Blue Mountain and outdoor recreation areas makes golf cart rentals ideal for accessing trails, recreational facilities, and rural property management."
+    popularUses={["Trail Access", "Blue Mountain Recreation", "Rural Property Management", "Outdoor Activities", "Property Tours", "Land Management"]}
   />
 );

@@ -12,7 +12,7 @@ Preferred communication style: Simple, everyday language.
 Theme Colors: Primary theme color #0e2e55 (dark blue), Orange accent #ff6100 for buttons and highlights.
 SEO Requirements: Complete sitemap.xml with all pages, towns, vehicles, images. Robots.txt allowing all bots and algorithms to crawl and index site.
 Logo: Carbon County Golf Carts logo used as primary logo and favicon across all pages.
-Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (11 boroughs, 12 townships) - no cities in Carbon County.
+Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (9 boroughs, 14 townships) - no cities in Carbon County.
 
 ## System Architecture
 
@@ -69,7 +69,7 @@ Geographic Focus: Carbon County, Pennsylvania with 23 municipalities (11 borough
 
 ### January 29, 2025 - Comprehensive Carbon County Migration
 - **Domain Migration**: Complete transformation from lehighgolfcarts.com to carbongolfcarts.com
-- **Geographic Data**: Updated to Carbon County with 23 municipalities (11 boroughs, 12 townships)
+- **Geographic Data**: Updated to Carbon County with 23 municipalities (9 boroughs, 14 townships)
 - **Municipality Structure**: Created new data structure in `client/src/data/carbonCountyMunicipalities.ts`
 - **Core Components Updated**: 
   - SchemaMarkup.tsx: Updated organization data and coordinates

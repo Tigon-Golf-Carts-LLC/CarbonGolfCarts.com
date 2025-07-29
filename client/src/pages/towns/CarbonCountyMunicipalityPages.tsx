@@ -206,14 +206,6 @@ export function BeaverMeadowsBoroughPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="beaver-meadows-borough" />;
 }
 
-export function BowmanstownBoroughPage() {
-  return <CarbonCountyMunicipalityPage municipalitySlug="bowmanstown-borough" />;
-}
-
-export function CoaldaleBoroughPage() {
-  return <CarbonCountyMunicipalityPage municipalitySlug="coaldale-borough" />;
-}
-
 export function EastSideBoroughPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="east-side-borough" />;
 }
@@ -228,14 +220,6 @@ export function LansfordBoroughPage() {
 
 export function LehightonBoroughPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="lehighton-borough" />;
-}
-
-export function NesquehoningBoroughPage() {
-  return <CarbonCountyMunicipalityPage municipalitySlug="nesquehoning-borough" />;
-}
-
-export function PalmertonBoroughPage() {
-  return <CarbonCountyMunicipalityPage municipalitySlug="palmerton-borough" />;
 }
 
 export function ParryvilleBoroughPage() {
@@ -254,7 +238,7 @@ export function WeissportBoroughPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="weissport-borough" />;
 }
 
-// Township Pages
+// Township Pages (14 total)
 export function BanksTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="banks-township" />;
 }
@@ -271,6 +255,10 @@ export function KidderTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="kidder-township" />;
 }
 
+export function KlineTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="kline-township" />;
+}
+
 export function LausanneTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="lausanne-township" />;
 }
@@ -279,12 +267,24 @@ export function LehighTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="lehigh-township" />;
 }
 
+export function LowerTowamensingTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="lower-towamensing-township" />;
+}
+
 export function MahoningTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="mahoning-township" />;
 }
 
+export function NesquehoningTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="nesquehoning-township" />;
+}
+
 export function PackerTownshipPage() {
   return <CarbonCountyMunicipalityPage municipalitySlug="packer-township" />;
+}
+
+export function PalmertonTownshipPage() {
+  return <CarbonCountyMunicipalityPage municipalitySlug="palmerton-township" />;
 }
 
 export function PennForestTownshipPage() {

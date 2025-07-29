@@ -38,24 +38,24 @@ import DiversityPolicyPage from "@/pages/policies/DiversityPolicyPage";
 import EthicsPolicyPage from "@/pages/policies/EthicsPolicyPage";
 import StaffingReportPage from "@/pages/policies/StaffingReportPage";
 
-// Carbon County Municipality Pages
+// Carbon County Municipality Pages (9 Boroughs + 14 Townships = 23 Total)
 import {
-  BeaverMeadowsBoroughPage, BowmanstownBoroughPage, CoaldaleBoroughPage, EastSideBoroughPage,
-  JimThorpeBoroughPage, LansfordBoroughPage, LehightonBoroughPage, NesquehoningBoroughPage,
-  PalmertonBoroughPage, ParryvilleBoroughPage, SummitHillBoroughPage, WeatherlyBoroughPage,
+  BeaverMeadowsBoroughPage, EastSideBoroughPage, JimThorpeBoroughPage, LansfordBoroughPage,
+  LehightonBoroughPage, ParryvilleBoroughPage, SummitHillBoroughPage, WeatherlyBoroughPage,
   WeissportBoroughPage, BanksTownshipPage, EastPennTownshipPage, FranklinTownshipPage,
-  KidderTownshipPage, LausanneTownshipPage, LehighTownshipPage, MahoningTownshipPage,
-  PackerTownshipPage, PennForestTownshipPage, TowamensingTownshipPage
+  KidderTownshipPage, KlineTownshipPage, LausanneTownshipPage, LehighTownshipPage,
+  LowerTowamensingTownshipPage, MahoningTownshipPage, NesquehoningTownshipPage, PackerTownshipPage,
+  PalmertonTownshipPage, PennForestTownshipPage, TowamensingTownshipPage
 } from "@/pages/towns/CarbonCountyMunicipalityPages";
 
-// Carbon County Rental Pages
+// Carbon County Rental Pages (23 Total)
 import {
-  BeaverMeadowsRentalPage, BowmanstownRentalPage, CoaldaleRentalPage, EastSideRentalPage,
-  JimThorpeRentalPage, LansfordRentalPage, LehightonRentalPage, NesquehoningRentalPage,
-  PalmertonRentalPage, ParryvilleRentalPage, SummitHillRentalPage, WeatherlyRentalPage,
+  BeaverMeadowsRentalPage, EastSideRentalPage, JimThorpeRentalPage, LansfordRentalPage,
+  LehightonRentalPage, ParryvilleRentalPage, SummitHillRentalPage, WeatherlyRentalPage,
   WeissportRentalPage, BanksRentalPage, EastPennRentalPage, FranklinRentalPage,
-  KidderRentalPage, LausanneRentalPage, LehighRentalPage, MahoningRentalPage,
-  PackerRentalPage, PennForestRentalPage, TowamensingRentalPage
+  KidderRentalPage, KlineRentalPage, LausanneRentalPage, LehighRentalPage,
+  LowerTowamensingRentalPage, MahoningRentalPage, NesquehoningTownshipRentalPage, PackerRentalPage,
+  PalmertonTownshipRentalPage, PennForestRentalPage, TowamensingRentalPage
 } from "@/pages/rentals/CarbonCountyMunicipalityRentals";
 
 // Note: Individual vehicle detail pages removed - using dynamic VehicleDetailPage instead
@@ -118,43 +118,39 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Carbon County Municipality Pages - Boroughs */}
+            {/* Carbon County Municipality Pages - Boroughs (9) */}
             <Route path="/towns/beaver-meadows" component={BeaverMeadowsBoroughPage} />
-            <Route path="/towns/bowmanstown" component={BowmanstownBoroughPage} />
-            <Route path="/towns/coaldale" component={CoaldaleBoroughPage} />
             <Route path="/towns/east-side" component={EastSideBoroughPage} />
             <Route path="/towns/jim-thorpe" component={JimThorpeBoroughPage} />
             <Route path="/towns/lansford" component={LansfordBoroughPage} />
             <Route path="/towns/lehighton" component={LehightonBoroughPage} />
-            <Route path="/towns/nesquehoning" component={NesquehoningBoroughPage} />
-            <Route path="/towns/palmerton" component={PalmertonBoroughPage} />
             <Route path="/towns/parryville" component={ParryvilleBoroughPage} />
             <Route path="/towns/summit-hill" component={SummitHillBoroughPage} />
             <Route path="/towns/weatherly" component={WeatherlyBoroughPage} />
             <Route path="/towns/weissport" component={WeissportBoroughPage} />
             
-            {/* Carbon County Municipality Pages - Townships */}
+            {/* Carbon County Municipality Pages - Townships (14) */}
             <Route path="/towns/banks" component={BanksTownshipPage} />
             <Route path="/towns/east-penn" component={EastPennTownshipPage} />
             <Route path="/towns/franklin" component={FranklinTownshipPage} />
             <Route path="/towns/kidder" component={KidderTownshipPage} />
+            <Route path="/towns/kline" component={KlineTownshipPage} />
             <Route path="/towns/lausanne" component={LausanneTownshipPage} />
             <Route path="/towns/lehigh" component={LehighTownshipPage} />
+            <Route path="/towns/lower-towamensing" component={LowerTowamensingTownshipPage} />
             <Route path="/towns/mahoning" component={MahoningTownshipPage} />
+            <Route path="/towns/nesquehoning" component={NesquehoningTownshipPage} />
             <Route path="/towns/packer" component={PackerTownshipPage} />
+            <Route path="/towns/palmerton" component={PalmertonTownshipPage} />
             <Route path="/towns/penn-forest" component={PennForestTownshipPage} />
             <Route path="/towns/towamensing" component={TowamensingTownshipPage} />
 
             {/* SEO-friendly URL routes for Carbon County municipalities */}
             <Route path="/beaver-meadows-borough-golf-carts" component={BeaverMeadowsBoroughPage} />
-            <Route path="/bowmanstown-borough-golf-carts" component={BowmanstownBoroughPage} />
-            <Route path="/coaldale-borough-golf-carts" component={CoaldaleBoroughPage} />
             <Route path="/east-side-borough-golf-carts" component={EastSideBoroughPage} />
             <Route path="/jim-thorpe-borough-golf-carts" component={JimThorpeBoroughPage} />
             <Route path="/lansford-borough-golf-carts" component={LansfordBoroughPage} />
             <Route path="/lehighton-borough-golf-carts" component={LehightonBoroughPage} />
-            <Route path="/nesquehoning-borough-golf-carts" component={NesquehoningBoroughPage} />
-            <Route path="/palmerton-borough-golf-carts" component={PalmertonBoroughPage} />
             <Route path="/parryville-borough-golf-carts" component={ParryvilleBoroughPage} />
             <Route path="/summit-hill-borough-golf-carts" component={SummitHillBoroughPage} />
             <Route path="/weatherly-borough-golf-carts" component={WeatherlyBoroughPage} />
@@ -163,23 +159,23 @@ export default function App() {
             <Route path="/east-penn-township-golf-carts" component={EastPennTownshipPage} />
             <Route path="/franklin-township-golf-carts" component={FranklinTownshipPage} />
             <Route path="/kidder-township-golf-carts" component={KidderTownshipPage} />
+            <Route path="/kline-township-golf-carts" component={KlineTownshipPage} />
             <Route path="/lausanne-township-golf-carts" component={LausanneTownshipPage} />
             <Route path="/lehigh-township-golf-carts" component={LehighTownshipPage} />
+            <Route path="/lower-towamensing-township-golf-carts" component={LowerTowamensingTownshipPage} />
             <Route path="/mahoning-township-golf-carts" component={MahoningTownshipPage} />
+            <Route path="/nesquehoning-township-golf-carts" component={NesquehoningTownshipPage} />
             <Route path="/packer-township-golf-carts" component={PackerTownshipPage} />
+            <Route path="/palmerton-township-golf-carts" component={PalmertonTownshipPage} />
             <Route path="/penn-forest-township-golf-carts" component={PennForestTownshipPage} />
             <Route path="/towamensing-township-golf-carts" component={TowamensingTownshipPage} />
 
-            {/* Carbon County Municipality Rental Pages */}
+            {/* Carbon County Municipality Rental Pages (23 Total) */}
             <Route path="/rentals/beaver-meadows" component={BeaverMeadowsRentalPage} />
-            <Route path="/rentals/bowmanstown" component={BowmanstownRentalPage} />
-            <Route path="/rentals/coaldale" component={CoaldaleRentalPage} />
             <Route path="/rentals/east-side" component={EastSideRentalPage} />
             <Route path="/rentals/jim-thorpe" component={JimThorpeRentalPage} />
             <Route path="/rentals/lansford" component={LansfordRentalPage} />
             <Route path="/rentals/lehighton" component={LehightonRentalPage} />
-            <Route path="/rentals/nesquehoning" component={NesquehoningRentalPage} />
-            <Route path="/rentals/palmerton" component={PalmertonRentalPage} />
             <Route path="/rentals/parryville" component={ParryvilleRentalPage} />
             <Route path="/rentals/summit-hill" component={SummitHillRentalPage} />
             <Route path="/rentals/weatherly" component={WeatherlyRentalPage} />
@@ -188,10 +184,14 @@ export default function App() {
             <Route path="/rentals/east-penn" component={EastPennRentalPage} />
             <Route path="/rentals/franklin" component={FranklinRentalPage} />
             <Route path="/rentals/kidder" component={KidderRentalPage} />
+            <Route path="/rentals/kline" component={KlineRentalPage} />
             <Route path="/rentals/lausanne" component={LausanneRentalPage} />
             <Route path="/rentals/lehigh" component={LehighRentalPage} />
+            <Route path="/rentals/lower-towamensing" component={LowerTowamensingRentalPage} />
             <Route path="/rentals/mahoning" component={MahoningRentalPage} />
+            <Route path="/rentals/nesquehoning-township" component={NesquehoningTownshipRentalPage} />
             <Route path="/rentals/packer" component={PackerRentalPage} />
+            <Route path="/rentals/palmerton-township" component={PalmertonTownshipRentalPage} />
             <Route path="/rentals/penn-forest" component={PennForestRentalPage} />
             <Route path="/rentals/towamensing" component={TowamensingRentalPage} />
 
