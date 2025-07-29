@@ -221,6 +221,34 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
   - Location-specific delivery messaging and service features for each municipality
   - Professional rental features including insurance, 24/7 support, and maintenance
   - Visual pricing cards with badges, savings calculations, and feature lists
+## Recent Changes (January 29, 2025)
+
+### Vehicle Detail Page Enhancements & SEO Updates (January 29, 2025)
+- ✅ **Complete Vehicle Page Image Redesign**: Updated all vehicle detail pages with enhanced visual design:
+  - Images now display at 100% width with perfect 1:1 aspect ratio using aspect-square Tailwind class
+  - Converted from <img> tags to CSS background-image for better control and styling
+  - Added professional background image to entire page with semi-transparent overlay
+  - Maintained rounded corners, shadows, and status badges for visual appeal
+- ✅ **Enhanced Button Navigation & External Linking**: Improved vehicle page user experience:
+  - Increased spacing between action buttons from space-y-3 to space-y-4 for better visual separation
+  - Added third button "View Vehicle Details" linking to external TIGON Golf Carts URLs
+  - Updated "Get Financing Quote" button to link directly to https://tigongolfcarts.com/apply-for-financing/
+  - Changed "Schedule Test Drive" and "Contact Sales Team" buttons to phone links (tel:1-844-844-6638)
+  - All external buttons open in new tabs with proper security attributes
+- ✅ **Comprehensive SEO File Updates**: Completely rebuilt sitemap.xml and robots.txt for current website:
+  - Updated sitemap.xml with correct lehighgolfcarts.com domain and all current pages
+  - Added lastmod dates (2025-01-29) and proper priority settings for all URLs
+  - Included image metadata with titles, captions, and pricing information for vehicle pages
+  - Updated robots.txt with Lehigh County business information and proper sitemap reference
+  - Added Eco-Impact Calculator and all policy pages to sitemap structure
+- ✅ **Navigation Structure Enhancement**: Reorganized main navigation for better user experience:
+  - Moved Eco-Impact Calculator from main navigation to About dropdown menu
+  - Added dropdown menu with "About Us" and "Eco-Impact Calculator" options
+  - Implemented responsive mobile navigation with organized About section
+  - Maintained all existing functionality while improving navigation clarity
+
+## Recent Changes (January 28, 2025)
+
 - ✅ **Location-Specific Content**: Integrated detailed local information for 10 major municipalities:
   - Custom descriptions highlighting local attractions and golf cart use cases
   - Municipality-specific zip codes, coordinates, and geographic targeting

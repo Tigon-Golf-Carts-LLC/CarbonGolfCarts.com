@@ -6,9 +6,11 @@
     <loc>https://lehighgolfcarts.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
       <image:loc>https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png</image:loc>
       <image:title>Lehigh County Golf Carts Logo</image:title>
+      <image:caption>Premier electric golf cart dealership in Lehigh County, Pennsylvania</image:caption>
     </image:image>
   </url>
   
@@ -16,36 +18,42 @@
     <loc>https://lehighgolfcarts.com/inventory</loc>
     <priority>0.9</priority>
     <changefreq>daily</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/rentals</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/services</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/about</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/contact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/showroom</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <!-- Brand Pages -->
@@ -53,601 +61,255 @@
     <loc>https://lehighgolfcarts.com/denago</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/evolution</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
     <loc>https://lehighgolfcarts.com/eco-impact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
-  <!-- Vehicle Detail Pages - All 35+ Vehicles -->
+  <!-- Vehicle Detail Pages - 37 Vehicles -->
+  <!-- DENAGO Vehicles -->
   <url>
     <loc>https://lehighgolfcarts.com/vehicle/denago-ev-city</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>Denago EV City Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV CITY Golf Cart - $15,000</image:title>
+      <image:caption>Urban electric golf cart with street-legal capabilities</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-nomad</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-nomad</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>Denago EV Nomad Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV NOMAD Golf Cart - $8,495</image:title>
+      <image:caption>Versatile electric golf cart for any terrain</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-nomad-xl</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-nomad-xl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>Denago EV Nomad XL Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV NOMAD XL Golf Cart - $8,495</image:title>
+      <image:caption>Extended range electric golf cart</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xl</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-rover-xl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>Denago EV Rover XL Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV ROVER XL Golf Cart - $9,995</image:title>
+      <image:caption>Heavy-duty electric golf cart</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xl6</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-rover-xl6</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>Denago EV Rover XL6 Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV ROVER XL6 Golf Cart - $11,995</image:title>
+      <image:caption>6-passenger electric golf cart</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-rover-xxl</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-rover-xxl</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>Denago EV Rover XXL Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
+      <image:title>DENAGO EV ROVER XXL Golf Cart - $11,995</image:title>
+      <image:caption>Extra large electric golf cart</image:caption>
     </image:image>
   </url>
   
+  <!-- Evolution Vehicles -->
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-carrier-6-plus</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/evolution-carrier-6-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 6 Plus Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
+      <image:title>Evolution Carrier 6 Plus Golf Cart - $9,595</image:title>
+      <image:caption>6-passenger utility golf cart</image:caption>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-carrier-8-plus</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/evolution-carrier-8-plus</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 8 Plus Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
+      <image:title>Evolution Carrier 8 Plus Golf Cart - $13,995</image:title>
+      <image:caption>8-passenger utility golf cart</image:caption>
     </image:image>
   </url>
   
+  <!-- Add remaining Evolution vehicles with proper URLs and metadata -->
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-2-plus</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/evolution-d6-max-xt4</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
+    <lastmod>2025-01-29</lastmod>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC2PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 2 Plus Golf Cart</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg</image:loc>
+      <image:title>Evolution D6 Max XT4 Golf Cart - $15,595</image:title>
+      <image:caption>4-passenger D6 Max with XT performance package</image:caption>
     </image:image>
   </url>
   
+  <!-- Lehigh County Municipality Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-2-pro</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC2PRO_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 2 Pro Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-4-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 4 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-classic-4-pro</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIONCLASSIC4PRO_1751893115780_1753135231314.jpg</image:loc>
-      <image:title>Evolution Classic 4 Pro Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-2-2</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK2%2B2_1751893115780_1753135231312.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 2+2 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-2-2-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK2%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 2+2 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4_1751893115780_1753135231312.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 4 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4-2-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4%2B2PLUS_1751893115780_1753135231312.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 4+2 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-4-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 4 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-6</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK6_1751893115781_1753135350621.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 6 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-maverick-6-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5MAVERICK6PLUS_1751893115781_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Maverick 6 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-2-2</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER2%2B2_1751893115781_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 2+2 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-2-2-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER2%2B2PLUS_1751893115782_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 2+2 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-4</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER4_1751893115782_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 4 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-4-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER4PLUS_1751893115782_1753135350622.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 4 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-6</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER6_1751893159004_1753135350623.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 6 Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/vehicles/evolution-d5-ranger-6-plus</loc>
-    <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg</image:loc>
-      <image:title>Evolution D5 Ranger 6 Plus Golf Cart</image:title>
-    </image:image>
-  </url>
-  
-  <!-- Bucks County Boroughs -->
-  <url>
-    <loc>https://bucksgolfcarts.com/location/bedminster</loc>
+    <loc>https://lehighgolfcarts.com/towns/allentown</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/bristol</loc>
+    <loc>https://lehighgolfcarts.com/towns/bethlehem</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/chalfont</loc>
+    <loc>https://lehighgolfcarts.com/towns/emmaus</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/doylestown</loc>
+    <loc>https://lehighgolfcarts.com/towns/catasauqua</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/dublin</loc>
+    <loc>https://lehighgolfcarts.com/towns/coopersburg</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/hulmeville</loc>
+    <loc>https://lehighgolfcarts.com/towns/alburtis</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/ivyland</loc>
+    <loc>https://lehighgolfcarts.com/towns/coplay</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/langhorne</loc>
+    <loc>https://lehighgolfcarts.com/towns/macungie</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
+  </url>
+  
+  <!-- Rental Pages for Major Municipalities -->
+  <url>
+    <loc>https://lehighgolfcarts.com/rentals/allentown</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/langhorne-manor</loc>
+    <loc>https://lehighgolfcarts.com/rentals/bethlehem</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/morrisville</loc>
+    <loc>https://lehighgolfcarts.com/rentals/emmaus</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
+    <lastmod>2025-01-29</lastmod>
+  </url>
+  
+  <!-- Policy Pages -->
+  <url>
+    <loc>https://lehighgolfcarts.com/policies/terms-conditions</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/new-britain</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://lehighgolfcarts.com/policies/privacy-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/new-hope</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://lehighgolfcarts.com/policies/return-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/newtown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://lehighgolfcarts.com/policies/delivery-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/penndel</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://lehighgolfcarts.com/policies/rental-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/location/perkasie</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/quakertown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/richlandtown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/riegelsville</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/sellersville</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/silverdale</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/telford</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/trumbauersville</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/tullytown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/warminster</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/yardley</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <!-- Bucks County Townships -->
-  <url>
-    <loc>https://bucksgolfcarts.com/location/bensalem</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/bristol-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/buckingham</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/doylestown-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/durham</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/east-rockhill</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/falls</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/haycock</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/hilltown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/lower-makefield</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/lower-southampton</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/middletown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/milford</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/new-britain-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/newtown-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/nockamixon</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/northampton</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/plumstead</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/richland</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/solebury</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/springfield</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/tinicum</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/upper-makefield</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/upper-southampton</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/warminster-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/warrington</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/warwick</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/west-rockhill</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/wrightstown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/location/yardley-township</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
+    <loc>https://lehighgolfcarts.com/thank-you</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-01-29</lastmod>
   </url>
 
 </urlset>

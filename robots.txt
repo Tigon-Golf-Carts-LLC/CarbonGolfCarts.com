@@ -1,4 +1,4 @@
-# Atlantic County Golf Carts - Robots.txt
+# Lehigh County Golf Carts - Robots.txt
 # Allow all web crawlers and search engine bots
 # Follow all links and index all content
 
@@ -41,11 +41,7 @@ Allow: /
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://AtlanticCountyGolfCarts.com/sitemap.xml
-
-# Additional sitemaps (if needed in future)
-# Sitemap: https://oceancountygolfcarts.com/sitemap-images.xml
-# Sitemap: https://oceancountygolfcarts.com/sitemap-products.xml
+Sitemap: https://lehighgolfcarts.com/sitemap.xml
 
 # Allow indexing of all content types
 # CSS, JS, images, and other assets
@@ -60,10 +56,12 @@ Allow: /*.svg
 Allow: /*.pdf
 
 # Company Information for SEO
-# Business: Atlantic County Golf Carts
-# Location: Atlantic County, New Jersey
+# Business: Lehigh County Golf Carts
+# Location: Lehigh County, Pennsylvania
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, Evolution
 # Phone: 1-844-844-6638
-# Email: info@AtlanticCountyGolfCarts.com
-# Coverage: All Atlantic County municipalities
+# Email: info@lehighgolfcarts.com
+# Coverage: All Lehigh County municipalities
+# Eco-Impact Calculator: Environmental impact tracking
+# TIGON Golf Carts Pennsylvania Locations
