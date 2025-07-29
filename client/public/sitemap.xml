@@ -3,73 +3,67 @@
   
   <!-- Main Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/</loc>
+    <loc>https://lehighgolfcarts.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
     <image:image>
-      <image:loc>https://bucksgolfcarts.com/assets/Bucks%20County%20Golf%20Carts%20(3)_1753284044185.png</image:loc>
-      <image:title>Bucks County Golf Carts Logo</image:title>
+      <image:loc>https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png</image:loc>
+      <image:title>Lehigh County Golf Carts Logo</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/inventory</loc>
+    <loc>https://lehighgolfcarts.com/inventory</loc>
     <priority>0.9</priority>
     <changefreq>daily</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/rentals</loc>
+    <loc>https://lehighgolfcarts.com/rentals</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/services</loc>
+    <loc>https://lehighgolfcarts.com/services</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/about</loc>
+    <loc>https://lehighgolfcarts.com/about</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/contact</loc>
+    <loc>https://lehighgolfcarts.com/contact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/financing</loc>
+    <loc>https://lehighgolfcarts.com/showroom</loc>
     <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  
-  <url>
-    <loc>https://bucksgolfcarts.com/policies</loc>
-    <priority>0.5</priority>
     <changefreq>monthly</changefreq>
   </url>
   
   <!-- Brand Pages -->
   <url>
-    <loc>https://bucksgolfcarts.com/denago</loc>
+    <loc>https://lehighgolfcarts.com/denago</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   
   <url>
-    <loc>https://bucksgolfcarts.com/evolution</loc>
+    <loc>https://lehighgolfcarts.com/evolution</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
   
-  <!-- Vehicle Detail Pages -->
+  <!-- Vehicle Detail Pages - All 35+ Vehicles -->
   <url>
-    <loc>https://bucksgolfcarts.com/vehicles/denago-ev-city</loc>
+    <loc>https://lehighgolfcarts.com/vehicle/denago-ev-city</loc>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
     <image:image>

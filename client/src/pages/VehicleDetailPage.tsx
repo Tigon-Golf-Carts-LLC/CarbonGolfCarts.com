@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
+import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -10,6 +11,7 @@ import SchemaMarkup, {
   generateProductSchema,
   generateBreadcrumbSchema
 } from "@/components/SchemaMarkup";
+import AllSchemas from "@/components/schema/AllSchemas";
 
 export default function VehicleDetailPage() {
   const { id } = useParams<{ id: string }>();
@@ -86,18 +88,50 @@ export default function VehicleDetailPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://oceancountygolfcarts.com" },
-    { name: "Inventory", url: "https://oceancountygolfcarts.com/inventory" },
-    { name: vehicle.name, url: `https://oceancountygolfcarts.com/vehicles/${vehicle.id}` }
+    { name: "Home", url: "https://lehighgolfcarts.com" },
+    { name: "Inventory", url: "https://lehighgolfcarts.com/inventory" },
+    { name: vehicle.name, url: `https://lehighgolfcarts.com/vehicle/${vehicle.id}` }
   ];
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-8">
+    <>
+      {/* Dynamic SEO Head */}
+      <Helmet>
+        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lehigh County Golf Carts</title>
+        <meta name="description" content={`${vehicle.name} for sale at Lehigh County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
+        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Lehigh County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
+        <link rel="canonical" href={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`} />
+        
+        {/* Open Graph */}
+        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Lehigh County Golf Carts`} />
+        <meta property="og:description" content={`${vehicle.description} Available now at Lehigh County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
+        <meta property="og:url" content={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`} />
+        <meta property="og:type" content="product" />
+        <meta property="og:image" content={`https://lehighgolfcarts.com${vehicle.images[0]}`} />
+        <meta property="product:price:amount" content={vehicle.price.toString()} />
+        <meta property="product:price:currency" content="USD" />
+        <meta property="product:availability" content={vehicle.inStock ? "in stock" : "out of stock"} />
+        <meta property="product:condition" content={vehicle.isNew ? "new" : "used"} />
+        
+        {/* Twitter Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()}`} />
+        <meta name="twitter:description" content={vehicle.description} />
+        <meta name="twitter:image" content={`https://lehighgolfcarts.com${vehicle.images[0]}`} />
+      </Helmet>
+
       {/* Schema Markup */}
-      <SchemaMarkup schema={generateProductSchema(vehicle)} />
-      <SchemaMarkup schema={generateBreadcrumbSchema(breadcrumbItems)} />
+      <AllSchemas 
+        pageType="vehicle"
+        vehicleData={vehicle}
+        customUrl={`https://lehighgolfcarts.com/vehicle/${vehicle.id}`}
+        customTitle={`${vehicle.name} - Lehigh County Golf Carts`}
+        customDescription={`${vehicle.description} Available at Lehigh County Golf Carts.`}
+      />
+
+      <div className="max-w-7xl mx-auto px-4 py-8">
       <Link href="/inventory">
-        <Button variant="ghost" className="mb-6 text-ocean-blue hover:text-blue-600">
+        <Button variant="ghost" className="mb-6 text-theme-primary hover:text-blue-600">
           <ArrowLeft className="w-4 h-4 mr-2" />
           Back to Inventory
         </Button>
@@ -123,7 +157,7 @@ export default function VehicleDetailPage() {
               {vehicle.name}
             </h1>
             <p className="text-xl text-gray-600 mb-4">{vehicle.description}</p>
-            <div className="text-3xl font-bold text-navy mb-4">
+            <div className="text-3xl font-bold text-theme-primary mb-4">
               {formatPrice(vehicle.price)}
             </div>
           </div>
@@ -131,11 +165,11 @@ export default function VehicleDetailPage() {
           {/* Quick Specs */}
           <div className="grid grid-cols-2 gap-4 mb-6">
             <div className="text-center bg-gray-50 rounded-lg p-4">
-              <div className="text-2xl font-bold text-navy">{vehicle.specifications.seatingCapacity}</div>
+              <div className="text-2xl font-bold text-theme-primary">{vehicle.specifications.seatingCapacity}</div>
               <div className="text-sm text-gray-600">Seats</div>
             </div>
             <div className="text-center bg-gray-50 rounded-lg p-4">
-              <div className="text-2xl font-bold text-navy">{vehicle.brand.toUpperCase()}</div>
+              <div className="text-2xl font-bold text-theme-primary">{vehicle.brand.toUpperCase()}</div>
               <div className="text-sm text-gray-600">Brand</div>
             </div>
           </div>
@@ -149,7 +183,7 @@ export default function VehicleDetailPage() {
               </Button>
             </Link>
             <Link href="/contact">
-              <Button size="lg" variant="outline" className="w-full border-accent-orange text-accent-orange hover:bg-accent-orange hover:text-white">
+              <Button size="lg" variant="outline" className="w-full border-theme-orange text-theme-orange hover:bg-theme-orange hover:text-white">
                 <MessageCircle className="w-4 h-4 mr-2" />
                 Get Financing Quote
               </Button>
@@ -220,5 +254,6 @@ export default function VehicleDetailPage() {
         </CardContent>
       </Card>
     </div>
+    </>
   );
 }
