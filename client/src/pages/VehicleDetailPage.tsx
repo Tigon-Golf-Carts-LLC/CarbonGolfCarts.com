@@ -186,12 +186,12 @@ export default function VehicleDetailPage() {
                 Schedule Test Drive
               </Button>
             </Link>
-            <Link href="/contact">
+            <a href="https://tigongolfcarts.com/apply-for-financing/" target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="w-full border-theme-orange text-theme-orange hover:bg-theme-orange hover:text-white">
                 <MessageCircle className="w-4 h-4 mr-2" />
                 Get Financing Quote
               </Button>
-            </Link>
+            </a>
             {vehicle.externalUrl && (
               <a href={vehicle.externalUrl} target="_blank" rel="noopener noreferrer">
                 <Button size="lg" variant="outline" className="w-full border-theme-primary text-theme-primary hover:bg-theme-primary hover:text-white">
