@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Check, Star, Zap, Shield, Truck, Phone, MapPin } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import VehicleCard from "@/components/VehicleCard";
+import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 // Import DENAGO vehicle images
 import denagoEvCityImage from "@assets/DENAGONEVCITY_1751893047472_1753135231313.jpg";
@@ -147,12 +148,10 @@ export default function DenagoPage() {
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-        <section className="relative py-20 px-4 bg-gradient-to-r from-gray-900 to-gray-700 text-white overflow-hidden">
-          <div 
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{backgroundImage: "url('/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png')"}}
-          ></div>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40"></div>
+        <section 
+          className="relative py-20 px-4 text-white overflow-hidden"
+          style={getHeroBackgroundStyle('/denago')}
+        >
           <div className="relative max-w-7xl mx-auto text-center z-10">
             <Badge className="bg-theme-orange text-white px-6 py-2 text-lg font-bold mb-6">
               PREMIUM ELECTRIC VEHICLES
