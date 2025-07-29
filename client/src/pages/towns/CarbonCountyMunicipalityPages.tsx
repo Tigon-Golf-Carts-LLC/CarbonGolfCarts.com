@@ -26,10 +26,6 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
   // Get 3 featured vehicles for display
   const featuredVehicles = (vehicles as any[]).slice(0, 3);
   
-  // Debug logging
-  console.log('Vehicles data:', vehicles);
-  console.log('Featured vehicles:', featuredVehicles);
-  
   if (!municipality) {
     return <div>Municipality not found</div>;
   }
