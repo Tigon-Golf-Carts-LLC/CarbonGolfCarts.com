@@ -625,7 +625,14 @@ Logo: Lehigh County Golf Carts logo used as primary logo and favicon across all 
 - ✅ **Enhanced User Experience**: Location-aware content, local knowledge sections, and Pennsylvania Dutch Country references
 
 ### Complete Rebranding: Bucks County → Berks County
-- ✅ **Domain Migration**: Updated all references from bucksgolfcarts.com to berksgolfcarts.com
+- ✅ **Domain Migration**: Updated all references from bucksgolfcarts.com to lehighgolfcarts.com
+- ✅ **Complete Domain Cleanup**: Systematically removed all bucksgolfcarts.com references throughout the entire codebase:
+  - Updated SchemaMarkup.tsx with Lehigh County business information and lehighgolfcarts.com URLs
+  - Updated DenagoEvCity.tsx vehicle page with Lehigh County branding and correct canonical URL
+  - Updated social media links to use lehighgolfcarts.com handles
+  - Updated geographic coordinates to Lehigh County location (40.6023, -75.4714)
+  - Verified sitemap.xml and robots.txt use only lehighgolfcarts.com domain
+  - Confirmed vehicle database uses correct TIGON Golf Carts external URLs
 - ✅ **Geographic Rebranding**: Changed all location references from Bucks County, PA to Berks County, PA
 - ✅ **Component Updates**: 
   - Renamed BucksCountyTownPage to BerksCountyTownPage with proper Berks County municipalities

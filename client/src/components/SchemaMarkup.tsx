@@ -15,14 +15,14 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bucks County Golf Carts",
-  "alternateName": "BCGC",
-  "description": "Premier golf cart dealer in Bucks County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://bucksgolfcarts.com",
-  "logo": "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
+  "name": "Lehigh County Golf Carts",
+  "alternateName": "LCGC",
+  "description": "Premier golf cart dealer in Lehigh County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://lehighgolfcarts.com",
+  "logo": "https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png",
   "image": [
-    "https://bucksgolfcarts.com/attached_assets/Ocean County Golf Carts New Jersey 3_1753197335727.jpeg",
-    "https://bucksgolfcarts.com/attached_assets/OCEAN COUNTY GOLF CARTS_1753196019170.jpeg"
+    "https://lehighgolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png",
+    "https://lehighgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
   "email": "sales@tigongolfcarts.com",
@@ -30,7 +30,7 @@ export const generateOrganizationSchema = () => ({
     "@type": "PostalAddress",
     "addressRegion": "PA",
     "addressCountry": "US",
-    "addressLocality": "Bucks County"
+    "addressLocality": "Lehigh County"
   },
   "areaServed": {
     "@type": "State",
@@ -40,8 +40,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.3059,
-      "longitude": -75.3168
+      "latitude": 40.6023,
+      "longitude": -75.4714
     },
     "geoRadius": "50000"
   },
@@ -50,8 +50,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/bucksgolfcarts",
-    "https://www.instagram.com/bucksgolfcarts"
+    "https://www.facebook.com/lehighgolfcarts",
+    "https://www.instagram.com/lehighgolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -330,17 +330,17 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Bucks County, Pennsylvania`,
-  "url": `https://bucksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Lehigh County, Pennsylvania`,
+  "url": `https://lehighgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Bucks County Golf Carts",
+    "name": "Lehigh County Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Bucks County",
+        "name": "Lehigh County",
         "containedInPlace": {
           "@type": "State",
           "name": "Pennsylvania"
@@ -355,13 +355,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://bucksgolfcarts.com"
+        "item": "https://lehighgolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://bucksgolfcarts.com/${townName.toLowerCase().replace(/\s+/g, '-')}-golf-carts`
+        "item": `https://lehighgolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }
