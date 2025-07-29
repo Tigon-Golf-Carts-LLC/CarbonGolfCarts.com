@@ -13,6 +13,7 @@ export default function Navigation() {
     { path: "/inventory", label: "Inventory" },
     { path: "/rentals", label: "Rentals" },
     { path: "/services", label: "Services" },
+    { path: "/eco-impact", label: "Eco-Impact" },
     { path: "/showroom", label: "Showroom" },
     { path: "/about", label: "About" },
     { path: "/contact", label: "Contact" },

@@ -61,6 +61,12 @@
     <changefreq>weekly</changefreq>
   </url>
   
+  <url>
+    <loc>https://lehighgolfcarts.com/eco-impact</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  
   <!-- Vehicle Detail Pages - All 35+ Vehicles -->
   <url>
     <loc>https://lehighgolfcarts.com/vehicle/denago-ev-city</loc>
