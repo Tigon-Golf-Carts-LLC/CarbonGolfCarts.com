@@ -24,7 +24,7 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
   });
 
   // Get 3 featured vehicles for display
-  const featuredVehicles = vehicles.slice(0, 3);
+  const featuredVehicles = (vehicles as any[]).slice(0, 3);
   
   if (!municipality) {
     return <div>Municipality not found</div>;
@@ -33,8 +33,8 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
   const pageTitle = `${municipality.name} ${municipality.type} Golf Carts | Carbon County Golf Carts`;
   const metaDescription = `Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Carbon County, PA. EVOLUTION & DENAGO electric golf carts. Professional installation & maintenance.`;
 
-  // Google Maps embed URL
-  const mapsUrl = `https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=${municipality.name}, PA`;
+  // Google Maps embed URL for the specific municipality
+  const mapsUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d-75.7413!3d40.8473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z${municipality.name.replace(' ', '%20')}%2C%20Carbon%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1234567890`;
 
   return (
     <div className="min-h-screen bg-gray-50">

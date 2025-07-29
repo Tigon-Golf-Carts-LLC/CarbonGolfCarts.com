@@ -463,7 +463,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             faqs={[
               {
                 question: `Do you deliver golf cart rentals to ${locationName}?`,
-                answer: `Yes, we provide free delivery of rental golf carts throughout ${locationName} ${locationType} and surrounding areas in Carbon County, Pennsylvania.`
+                answer: `Yes, we provide professional delivery of rental golf carts throughout ${locationName} ${locationType} and surrounding areas in Carbon County, Pennsylvania.`
               },
               {
                 question: "What types of golf carts are available for rent?",

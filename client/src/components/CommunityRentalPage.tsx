@@ -20,7 +20,7 @@ function CommunityRentalPage({
 }: CommunityRentalPageProps) {
   const locationText = parentMunicipality ? `${communityName} (${parentMunicipality})` : communityName;
   const pageTitle = `Golf Cart Rentals in ${communityName}, Montgomery County | Premium Rental Services`;
-  const pageDescription = `Rent premium golf carts in ${communityName}, Montgomery County, PA. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Free delivery in ${communityName}.`;
+  const pageDescription = `Rent premium golf carts in ${communityName}, Montgomery County, PA. Daily, weekly, monthly rentals available. 4-seater, 6-seater, and utility golf carts. Professional delivery in ${communityName}.`;
   const keywords = `golf cart rental ${communityName}, ${communityName} golf cart rental, Montgomery County golf cart rental, Pennsylvania golf cart rental, street legal golf cart rental`;
 
   const rentalFeatures = [
@@ -30,7 +30,7 @@ function CommunityRentalPage({
     "Comprehensive insurance coverage included",
     "24/7 customer support and emergency assistance",
     "No hidden fees or surprise charges",
-    `Free delivery within ${communityName} area`,
+    `Professional delivery within ${communityName} area`,
     "Professional maintenance and cleaning"
   ];
 
@@ -41,7 +41,7 @@ function CommunityRentalPage({
       price: 245,
       duration: "1 day",
       renewal: "Renews at $245/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "POPULAR",
       savings: null
     },
@@ -51,7 +51,7 @@ function CommunityRentalPage({
       price: 685,
       duration: "3 days",
       renewal: "Renews at $228/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "BEST VALUE",
       savings: "SAVE 6.8%"
     },
@@ -61,7 +61,7 @@ function CommunityRentalPage({
       price: 1050,
       duration: "7 days",
       renewal: "Renews at $150/daily term", 
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "MOST POPULAR",
       savings: "SAVE 38.7%"
     },
@@ -71,7 +71,7 @@ function CommunityRentalPage({
       price: 2800,
       duration: "30 days",
       renewal: "Renews at $94/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "PREMIUM",
       savings: "SAVE 61.6%"
     }
@@ -84,7 +84,7 @@ function CommunityRentalPage({
       price: 295,
       duration: "1 day", 
       renewal: "Renews at $295/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "POPULAR",
       savings: null
     },
@@ -94,7 +94,7 @@ function CommunityRentalPage({
       price: 735,
       duration: "3 days",
       renewal: "Renews at $245/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "BEST VALUE",
       savings: "SAVE 16.9%"
     },
@@ -104,7 +104,7 @@ function CommunityRentalPage({
       price: 1400,
       duration: "7 days",
       renewal: "Renews at $200/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "MOST POPULAR", 
       savings: "SAVE 32.2%"
     },
@@ -114,7 +114,7 @@ function CommunityRentalPage({
       price: 3500,
       duration: "30 days",
       renewal: "Renews at $94/daily term",
-      delivery: "Free delivery within community limits",
+      delivery: "Professional delivery within community limits",
       badge: "BUSINESS",
       savings: "SAVE 61.6%"
     }
