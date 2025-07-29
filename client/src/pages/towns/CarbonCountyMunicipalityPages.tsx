@@ -214,67 +214,61 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
       </section>
 
       {/* Featured Golf Carts Section */}
-      <section className="py-16 px-4 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Featured Golf Carts
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Check out some of our most popular models
-            </p>
-          </div>
-
+      <section className="py-16 px-4 bg-white">
+        <div className="max-w-7xl mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-4 text-gray-900">
+            Featured Golf Carts
+          </h2>
+          <p className="text-xl text-gray-600 mb-12">
+            Check out some of our most popular models
+          </p>
+          
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {featuredVehicles.map((vehicle: any) => (
-              <div key={vehicle.id} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-                <div className="relative">
-                  <div className="aspect-[4/3] bg-gray-100 flex items-center justify-center">
-                    {vehicle.images && vehicle.images.length > 0 ? (
-                      <img 
-                        src={vehicle.images[0]} 
-                        alt={vehicle.name}
-                        className="w-full h-full object-cover"
-                      />
-                    ) : (
+              <Card key={vehicle.id} className="overflow-hidden hover:shadow-lg transition-shadow bg-white">
+                <div className="aspect-video bg-gray-200 relative overflow-hidden">
+                  {vehicle.images && vehicle.images.length > 0 ? (
+                    <img 
+                      src={vehicle.images[0]} 
+                      alt={vehicle.name}
+                      className="w-full h-full object-cover"
+                    />
+                  ) : (
+                    <div className="w-full h-full bg-gray-100 flex items-center justify-center">
                       <Car className="w-16 h-16 text-gray-400" />
-                    )}
-                  </div>
-                  {vehicle.isNew && (
-                    <div className="absolute top-3 right-3 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
-                      NEW
                     </div>
                   )}
+                  <div className="absolute top-4 right-4">
+                    <Badge className="bg-green-500 text-white text-xs px-2 py-1">NEW</Badge>
+                  </div>
                 </div>
-                <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">
-                    {vehicle.name}
-                  </h3>
-                  <p className="text-gray-600 text-sm mb-4 line-clamp-2">
+                <CardHeader className="pb-3">
+                  <CardTitle className="text-xl font-semibold">{vehicle.name}</CardTitle>
+                  <CardDescription className="text-left text-gray-600 text-sm">
                     {vehicle.description || `Premium electric golf cart with advanced features and superior performance. ${vehicle.specifications?.seatingCapacity ? `Seats ${vehicle.specifications.seatingCapacity} passengers` : ''} with extended range capability.`}
-                  </p>
+                  </CardDescription>
+                </CardHeader>
+                <CardContent className="pt-0">
                   <div className="flex justify-between items-center">
                     <span className="text-2xl font-bold text-blue-600">
                       ${vehicle.price?.toLocaleString()}
                     </span>
                     <Link href={`/vehicle/${vehicle.id}`}>
-                      <Button className="bg-theme-orange hover:bg-orange-600 text-white px-6 py-2 rounded-md font-semibold">
+                      <Button size="sm" className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2">
                         View Details
                       </Button>
                     </Link>
                   </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
             ))}
           </div>
 
-          <div className="text-center">
-            <Link href="/inventory">
-              <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3 rounded-md font-semibold">
-                View Full Inventory
-              </Button>
-            </Link>
-          </div>
+          <Link href="/inventory">
+            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+              View Full Inventory
+            </Button>
+          </Link>
         </div>
       </section>
 
