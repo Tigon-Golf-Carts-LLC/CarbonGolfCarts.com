@@ -12,15 +12,15 @@ export default function LocationSchema({
   municipalityName, 
   municipalityType, 
   pageType = 'location',
-  latitude = "40.0896",
-  longitude = "-75.3857"
+  latitude = "40.8751",
+  longitude = "-75.7321"
 }: LocationSchemaProps) {
   useEffect(() => {
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Lehigh County Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Lehigh County, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
+      "name": `Carbon County Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Carbon County, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://carbongolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
       "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
       "image": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
@@ -42,10 +42,10 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Atlantic County",
+          "name": "Carbon County",
           "containedInPlace": {
             "@type": "State",
-            "name": "New Jersey"
+            "name": "Pennsylvania"
           }
         }
       },

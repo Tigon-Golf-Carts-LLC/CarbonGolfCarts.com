@@ -43,7 +43,7 @@ export default function VehicleSchema({
         "priceCurrency": "USD",
         "seller": {
           "@type": "Organization",
-          "name": "Lehigh County Golf Carts",
+          "name": "Carbon County Golf Carts",
           "telephone": "1-844-844-6638",
           "email": "info@carbongolfcarts.com",
           "address": {

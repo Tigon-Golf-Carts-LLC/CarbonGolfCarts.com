@@ -9,8 +9,8 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Lehigh County Golf Carts",
-      "description": "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+      "name": "Carbon County Golf Carts",
+      "description": "Premier golf cart dealership in Carbon County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing.",
       "url": "https://carbongolfcarts.com",
       "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
       "image": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
@@ -19,23 +19,23 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Lehigh County",
+        "addressLocality": "Jim Thorpe",
         "addressRegion": "PA",
-        "postalCode": "18101",
+        "postalCode": "18229",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "40.0896",
-        "longitude": "-75.3857"
+        "latitude": "40.8751",
+        "longitude": "-75.7321"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
         "Sa 09:00-17:00"
       ],
       "serviceArea": {
-        "@type": "State",
-        "name": "New Jersey"
+        "@type": "AdministrativeArea",
+        "name": "Carbon County, Pennsylvania"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

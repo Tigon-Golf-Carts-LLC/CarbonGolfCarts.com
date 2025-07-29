@@ -8,8 +8,8 @@ interface WebsiteSchemaProps {
 
 export default function WebsiteSchema({ 
   url = "https://carbongolfcarts.com",
-  name = "Lehigh County Golf Carts",
-  description = "Premier golf cart dealership in Lehigh County, Pennsylvania"
+  name = "Carbon County Golf Carts",
+  description = "Premier golf cart dealership in Carbon County, Pennsylvania"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -20,7 +20,7 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Lehigh County Golf Carts",
+        "name": "Carbon County Golf Carts",
         "logo": {
           "@type": "ImageObject",
           "url": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/lehighgolfcarts",
-        "https://twitter.com/lehighgolfcarts",
-        "https://www.instagram.com/lehighgolfcarts"
+        "https://www.facebook.com/carbongolfcarts",
+        "https://twitter.com/carbongolfcarts",
+        "https://www.instagram.com/carbongolfcarts"
       ]
     };
     

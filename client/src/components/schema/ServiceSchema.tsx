@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Lehigh County Golf Carts",
-  areaServed = "Lehigh County, PA",
+  provider = "Carbon County Golf Carts",
+  areaServed = "Carbon County, PA",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -37,7 +37,7 @@ export default function ServiceSchema({
         "email": "info@carbongolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Lehigh County",
+          "addressLocality": "Jim Thorpe",
           "addressRegion": "PA",
           "addressCountry": "US"
         },

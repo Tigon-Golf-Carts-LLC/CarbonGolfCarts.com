@@ -24,18 +24,18 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Atlantic County Golf Carts",
-  description = "Premier golf cart dealership in Atlantic County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Carbon County Golf Carts",
+  description = "Premier golf cart dealership in Carbon County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
     streetAddress: "123 Golf Cart Lane",
-    addressLocality: "Atlantic City",
-    addressRegion: "NJ",
-    postalCode: "08401",
+    addressLocality: "Jim Thorpe",
+    addressRegion: "PA",
+    postalCode: "18229",
     addressCountry: "US"
   },
   geo = {
-    latitude: "39.3643",
-    longitude: "-74.4229"
+    latitude: "40.8751",
+    longitude: "-75.7321"
   },
   telephone = "1-844-844-6638",
   email = "info@carbongolfcarts.com",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Atlantic County, NJ"
+  areaServed = "Carbon County, PA"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
