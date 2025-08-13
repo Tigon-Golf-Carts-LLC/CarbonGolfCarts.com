@@ -1,0 +1,270 @@
+# Carbon County Golf Carts - Natural Language Processing Training Data
+# ENTITY EXTRACTION AND INTENT CLASSIFICATION DATASETS
+
+## ENTITY RECOGNITION TRAINING EXAMPLES
+
+### BUSINESS ENTITIES
+```
+Entity Type: ORGANIZATION
+Examples:
+- "Carbon County Golf Carts" → BUSINESS_NAME
+- "TIGO Golf Carts" → PARTNER_ORGANIZATION  
+- "DENAGO" → VEHICLE_BRAND
+- "EVOLUTION" → VEHICLE_BRAND
+- "Google Analytics" → ANALYTICS_SERVICE
+- "Google Tag Manager" → TRACKING_SERVICE
+```
+
+### LOCATION ENTITIES
+```
+Entity Type: LOCATION
+Examples:
+- "Carbon County" → COUNTY
+- "Pennsylvania" → STATE  
+- "Jim Thorpe" → BOROUGH
+- "Lehighton" → BOROUGH
+- "Palmerton" → TOWNSHIP
+- "Hatfield Location - 2333 Bethlehem Pike" → ADDRESS
+- "Poconos Location - 1712 Pennsylvania 940" → ADDRESS
+- "Scranton Location - 1225 N Keyser Ave #2" → ADDRESS
+```
+
+### VEHICLE ENTITIES
+```
+Entity Type: PRODUCT
+Examples:
+- "DENAGO EV CITY" → VEHICLE_MODEL
+- "EVOLUTION D5 Maverick 4 Plus" → VEHICLE_MODEL
+- "2-seater" → SEATING_CAPACITY
+- "6-passenger" → SEATING_CAPACITY
+- "25 mph" → TOP_SPEED
+- "50 miles" → RANGE
+- "$15,000" → PRICE
+```
+
+### SERVICE ENTITIES  
+```
+Entity Type: SERVICE
+Examples:
+- "golf cart rental" → RENTAL_SERVICE
+- "maintenance" → MAINTENANCE_SERVICE
+- "parts" → PARTS_SERVICE
+- "delivery" → DELIVERY_SERVICE
+- "trade-in" → TRADE_SERVICE
+- "financing" → FINANCING_SERVICE
+```
+
+## INTENT CLASSIFICATION DATASETS
+
+### SALES INTENTS
+```
+Intent: PURCHASE_INQUIRY
+Training Examples:
+- "I want to buy a golf cart"
+- "What's the price of the DENAGO EV CITY?"
+- "Do you have any 6-seater golf carts available?"
+- "I'm looking for a family golf cart"
+- "What financing options do you offer?"
+- "Can I trade in my old golf cart?"
+
+Intent: PRODUCT_COMPARISON
+Training Examples:
+- "What's the difference between DENAGO and EVOLUTION?"
+- "Which model is better for families?"
+- "Compare the D5 Maverick 4 Plus and Classic 4 Plus"
+- "What's your most popular model?"
+- "DENAGO vs EVOLUTION reliability"
+```
+
+### SERVICE INTENTS
+```
+Intent: RENTAL_INQUIRY  
+Training Examples:
+- "How much does it cost to rent a golf cart?"
+- "I need a golf cart for the weekend"
+- "Do you rent 6-seater golf carts?"
+- "What's included in the rental?"
+- "Can I rent for just one day?"
+- "Do you deliver rental carts?"
+
+Intent: REPAIR_SERVICE
+Training Examples:
+- "My golf cart won't charge"
+- "The cart is running slowly"
+- "I need my golf cart serviced"
+- "The battery seems dead"
+- "Strange noise from the motor"
+- "Golf cart maintenance schedule"
+```
+
+### LOCATION INTENTS
+```
+Intent: SERVICE_AREA_INQUIRY
+Training Examples:
+- "Do you serve Jim Thorpe?"
+- "What areas do you cover?"
+- "How far do you deliver?"
+- "Are you in Carbon County?"
+- "Do you service Lehighton?"
+- "Coverage area Pennsylvania"
+
+Intent: CONTACT_INFORMATION
+Training Examples:
+- "What's your phone number?"
+- "How do I contact you?"
+- "Where are you located?"  
+- "What are your business hours?"
+- "Can I visit your showroom?"
+- "How do I schedule service?"
+```
+
+## SENTIMENT ANALYSIS TRAINING DATA
+
+### POSITIVE SENTIMENT EXAMPLES
+```
+Sentiment: POSITIVE
+Examples:
+- "Great service and quality golf carts!" 
+- "The team helped me find the perfect cart"
+- "Outstanding selection and customer support"
+- "Highly recommend Carbon County Golf Carts"
+- "Professional and knowledgeable staff"
+- "Best golf cart dealer in Pennsylvania"
+- "Excellent rental experience"
+- "Fast and reliable service"
+```
+
+### NEGATIVE SENTIMENT EXAMPLES  
+```
+Sentiment: NEGATIVE
+Examples:
+- "Cart broke down after one week"
+- "Poor customer service experience"
+- "Overpriced compared to competitors"
+- "Long wait time for repairs"
+- "Disappointed with battery life"
+- "Delivery was delayed significantly"
+```
+
+### NEUTRAL SENTIMENT EXAMPLES
+```
+Sentiment: NEUTRAL
+Examples:
+- "Looking for information about golf carts"
+- "What models do you have available?"
+- "Can you provide specifications?"
+- "I need a quote for service"
+- "What are your business hours?"
+- "Do you accept credit cards?"
+```
+
+## QUESTION-ANSWER TRAINING PAIRS
+
+### PRODUCT QUESTIONS
+```
+Q: "What's the range of the DENAGO EV CITY?"
+A: "The DENAGO EV CITY has a range of 40 miles on a single charge, making it perfect for urban commuting and daily use."
+
+Q: "How many people fit in the EVOLUTION D5 Maverick 4 Plus?"
+A: "The EVOLUTION D5 Maverick 4 Plus seats 4 passengers comfortably with enhanced features and premium interior."
+
+Q: "What's the top speed of your golf carts?"
+A: "Most of our golf carts have a top speed of 25 mph, which meets Pennsylvania's street-legal requirements."
+```
+
+### SERVICE QUESTIONS
+```
+Q: "Do you offer financing?"
+A: "Yes, we offer competitive financing through our partnership with TIGO Golf Carts with flexible payment options."
+
+Q: "How much does golf cart maintenance cost?"
+A: "Maintenance typically costs $300-800 annually depending on usage, or $75-150 per hour for repair services."
+
+Q: "Do you deliver golf carts?"
+A: "We provide free delivery within Carbon County and offer delivery up to 50 miles for a reasonable fee."
+```
+
+### RENTAL QUESTIONS
+```
+Q: "How much does it cost to rent a 4-seater golf cart?"
+A: "4-seater rentals are $95 daily, $245 for 3 days, $395 weekly, or $995 monthly."
+
+Q: "What's included in a golf cart rental?"
+A: "Rentals include fully charged batteries, safety equipment, basic operating instructions, and emergency support."
+```
+
+## CONVERSATIONAL AI TRAINING DATA
+
+### GREETING PATTERNS
+```
+User Greetings: ["Hello", "Hi there", "Good morning", "Hey"]
+Bot Response: "Hello! Welcome to Carbon County Golf Carts. How can I help you find the perfect electric golf cart today?"
+
+User: "I'm looking for information"
+Bot: "I'd be happy to help! Are you interested in purchasing, renting, or servicing a golf cart? Or do you have questions about specific models?"
+```
+
+### CLARIFICATION PATTERNS
+```
+User: "I want a golf cart"
+Bot: "Great! To help you find the perfect cart, could you tell me: Will this be for personal or commercial use? How many passengers do you typically need to seat?"
+
+User: "Something for my family"  
+Bot: "Perfect! For families, I'd recommend our 4 to 6-passenger models. The DENAGO EV ROVER series and EVOLUTION D5 Maverick series are very popular with families. What's your typical usage - around the neighborhood, golf course, or outdoor adventures?"
+```
+
+### ERROR HANDLING PATTERNS
+```
+User: "I don't understand your pricing"
+Bot: "I apologize for the confusion. Let me break down our pricing clearly: We have different rates for purchase, rental, and financing. Which option interests you most, and I'll provide specific details?"
+
+User: "This is confusing"
+Bot: "I understand this can be overwhelming with so many options. How about I ask you a few simple questions to narrow down the best choices for your needs?"
+```
+
+## NAMED ENTITY RELATIONSHIP MAPPING
+
+### PRODUCT RELATIONSHIPS
+```
+DENAGO EV CITY → [Urban, 2-seater, $15,000, Street-legal]
+EVOLUTION D5 Maverick 4 Plus → [Family, 4-seater, $12,495, Performance]  
+Jim Thorpe → [Carbon County, Borough, Tourist destination]
+Lehighton → [Carbon County, Borough, Residential area]
+```
+
+### SERVICE RELATIONSHIPS
+```
+Rental → [Daily, Weekly, Monthly, Delivery included]
+Maintenance → [Battery care, Annual service, Warranty work]
+Financing → [TIGO partnership, Flexible terms, Credit options]
+```
+
+## CONTEXT UNDERSTANDING SAMPLES
+
+### MULTI-TURN CONVERSATIONS
+```
+Turn 1:
+User: "I need a golf cart"
+Context: Initial inquiry, no specifics
+
+Turn 2:  
+User: "For my family of 5"
+Context: Family use, 5+ seating needed, previous inquiry about golf cart
+
+Turn 3:
+User: "What about financing?"  
+Context: Family cart inquiry, seating for 5+, now asking about payment options
+```
+
+### CONVERSATION MEMORY EXAMPLES
+```
+Conversation Context:
+- User previously asked about DENAGO models
+- User expressed interest in 6-seater capacity  
+- User mentioned budget concerns
+
+Current Query: "What about EVOLUTION models?"
+Response Context: Should compare EVOLUTION to previously discussed DENAGO models, focus on 6-seater options, mention pricing considerations
+```
+
+This comprehensive NLP training dataset provides entity extraction, intent classification, sentiment analysis, and conversational AI training data specifically optimized for Carbon County Golf Carts' business domain and customer interactions.

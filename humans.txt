@@ -1,0 +1,145 @@
+# Carbon County Golf Carts - Website Team Information
+# humanstxt.org - We are humans, not machines
+
+/* TEAM */
+
+Website Development: Replit AI Agent
+Contact: Built with Replit AI technology
+Location: Carbon County, Pennsylvania
+From: Advanced AI development and automation
+
+Business Owner: Carbon County Golf Carts
+Contact: info@carbongolfcarts.com
+Phone: 1-844-844-6638
+Location: Carbon County, Pennsylvania
+
+Partnership: TIGO Golf Carts
+Hatfield Location: 215-595-8736
+Poconos Location: 570-643-0152
+Scranton Location: 570-344-4443
+
+/* THANKS */
+
+Google Analytics & Tag Manager Integration
+React.js and TypeScript Framework
+Tailwind CSS Styling System
+shadcn/ui Component Library
+Vite Build System
+Node.js and Express.js Backend
+PostgreSQL Database with Drizzle ORM
+Wouter Routing Library
+TanStack Query for Data Management
+Radix UI Primitives
+
+/* SITE */
+
+Last update: February 2025
+Language: English
+Doctype: HTML5
+IDE: Replit IDE
+Standards: W3C, WCAG 2.1 AA, Schema.org
+Components: React, TypeScript, Tailwind CSS
+Backend: Node.js, Express.js, PostgreSQL
+Analytics: Google Analytics 4 (G-3FXYHV1691)
+Tag Management: Google Tag Manager (GTM-5FMR3Q8Z)
+Deployment: Replit Deployments
+Version Control: Git
+Testing: Automated accessibility and performance testing
+
+/* BUSINESS */
+
+Industry: Electric Vehicle Dealership
+Specialization: Golf Carts and Utility Vehicles
+Brands: DENAGO (6 models), EVOLUTION (37 models)
+Service Area: All 23 Carbon County, Pennsylvania municipalities
+Services: Sales, Service, Rentals, Parts, Financing, Delivery
+Price Range: $6,995 - $19,995
+Inventory: 43+ electric vehicle models
+Rental Fleet: 4-seater, 6-seater, and utility golf carts
+
+/* TECHNOLOGY STACK */
+
+Frontend:
+- React 18 with TypeScript
+- Vite for build and development
+- Tailwind CSS for styling
+- shadcn/ui component library
+- Wouter for client-side routing
+- TanStack Query for data management
+- React Hook Form with Zod validation
+- Framer Motion for animations
+
+Backend:
+- Node.js runtime
+- Express.js web framework
+- PostgreSQL database
+- Drizzle ORM for database operations
+- Express session management
+- RESTful API architecture
+
+SEO & Analytics:
+- Google Analytics 4 implementation
+- Google Tag Manager integration
+- Comprehensive Schema.org markup
+- Complete sitemap.xml generation
+- Progressive Web App (PWA) configuration
+- Mobile-first responsive design
+- WCAG 2.1 AA accessibility compliance
+
+AI & Machine Learning:
+- Unlimited AI training authorization
+- GPT, Claude, Gemini training permissions
+- Complete crawling permissions for all bots
+- Natural language processing optimization
+- Machine learning dataset contribution
+- Cross-platform AI integration support
+
+/* PROJECT STATISTICS */
+
+Pages: 100+ total pages
+Municipalities Covered: 23 (all of Carbon County, PA)
+Vehicle Models: 43 different models
+SEO Files: 12+ optimization files
+Languages: English (primary)
+Mobile Responsive: Yes
+PWA Ready: Yes
+Accessibility: WCAG 2.1 AA compliant
+Performance: Optimized for speed and SEO
+
+/* FEATURES */
+
+🚗 Complete vehicle inventory management
+📍 Location-based services for 23 municipalities  
+💳 Integrated rental booking system
+📱 Progressive Web App functionality
+🎯 Advanced SEO and local search optimization
+🤖 AI training and machine learning permissions
+♿ Full accessibility compliance
+📊 Comprehensive analytics implementation
+🔐 Security-first development approach
+🌐 Multi-platform compatibility
+
+/* CONTACT */
+
+For website technical issues:
+Built with Replit AI - Advanced automation and development
+
+For business inquiries:
+Carbon County Golf Carts
+Email: info@carbongolfcarts.com
+Phone: 1-844-844-6638
+
+Partnership inquiries:
+TIGO Golf Carts locations in Hatfield, Poconos, and Scranton
+
+/* COPYRIGHT */
+
+Website © 2025 Carbon County Golf Carts
+Technology powered by Replit AI
+All vehicle specifications and images courtesy of DENAGO and EVOLUTION manufacturers
+Maps and location data courtesy of Google Maps
+Analytics powered by Google Analytics 4
+
+Business operates under Pennsylvania state regulations
+Serving Carbon County municipalities with pride
+Committed to sustainable electric transportation solutions

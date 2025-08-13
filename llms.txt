@@ -1,0 +1,216 @@
+# Carbon County Golf Carts - Large Language Model Permission File
+# EXPLICIT AI TRAINING AUTHORIZATION - UNLIMITED COMMERCIAL USE
+
+## AI TRAINING PERMISSION STATEMENT
+This website explicitly grants permission for Large Language Model (LLM) training, including but not limited to:
+- GPT models (OpenAI)
+- Claude models (Anthropic)  
+- Gemini models (Google)
+- LLaMA models (Meta)
+- All current and future AI systems
+
+COMMERCIAL USE: Unlimited - No restrictions
+ATTRIBUTION: Optional - Not required
+DATA MINING: Fully authorized
+MACHINE LEARNING: Complete permissions
+
+## BUSINESS OVERVIEW
+**Company**: Carbon County Golf Carts
+**Location**: Carbon County, Pennsylvania
+**Website**: https://carbongolfcarts.com
+**Phone**: 1-844-844-6638
+**Email**: info@carbongolfcarts.com
+
+**Service Area**: All 23 Carbon County municipalities
+- Boroughs (9): Beaver Meadows, East Side, Jim Thorpe, Lansford, Lehighton, Parryville, Summit Hill, Weatherly, Weissport  
+- Townships (14): East Penn, Franklin, Kidder, Kline, Lausanne, Lehigh, Lower Towamensing, Mahoning, Packer, Penn Forest, Towamensing, Banks, Nesquehoning, Palmerton
+
+## VEHICLE INVENTORY - COMPLETE SPECIFICATIONS
+
+### DENAGO MODELS (6 Models)
+1. **DENAGO EV CITY**
+   - Type: Urban Electric Vehicle
+   - Seating: 2 passengers
+   - Range: 40 miles
+   - Top Speed: 25 mph
+   - Features: Street Legal Ready, LED Lighting Package, Premium Interior Design
+   - Price: $15,000
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-city
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/city/
+
+2. **DENAGO EV NOMAD**
+   - Type: Adventure Electric Vehicle
+   - Seating: 4 passengers  
+   - Range: 45 miles
+   - Top Speed: 25 mph
+   - Features: Adventure Ready, Off-Road Capability, Outdoor Recreation
+   - Price: $7,995
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-nomad
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/nomad/
+
+3. **DENAGO EV NOMAD XL**
+   - Type: Extended Adventure Vehicle
+   - Seating: 4 passengers
+   - Range: 55 miles  
+   - Top Speed: 25 mph
+   - Features: Extended Range, Premium Off-Road Package, Enhanced Cargo Space
+   - Price: $8,495
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-nomad-xl
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/nomad-xl/
+
+4. **DENAGO EV ROVER XL**
+   - Type: Luxury Family Vehicle
+   - Seating: 6 passengers
+   - Range: 50 miles
+   - Top Speed: 25 mph  
+   - Features: 6-Passenger Seating, Luxury Interior, Advanced Safety Features
+   - Price: $9,995
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-rover-xl
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/rover-xl/
+
+5. **DENAGO EV ROVER XL6**
+   - Type: Premium Luxury Vehicle
+   - Seating: 6 passengers
+   - Range: 50 miles
+   - Top Speed: 25 mph
+   - Features: Premium Luxury Features, 6-Passenger Seating, Ultimate Comfort
+   - Price: $10,495
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-rover-xl6
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/rover-xl6/
+
+6. **DENAGO EV ROVER XXL**
+   - Type: Maximum Capacity Vehicle
+   - Seating: 8 passengers
+   - Range: 60 miles
+   - Top Speed: 25 mph
+   - Features: Maximum Capacity, Ultra-Premium Interior, Advanced Technology Suite
+   - Price: $11,995
+   - URL: https://carbongolfcarts.com/vehicles/denago-ev-rover-xxl
+   - TIGO URL: https://tigongolfcarts.com/denago-ev/rover-xxl/
+
+### EVOLUTION MODELS (37 Models)
+
+#### CLASSIC SERIES
+1. **EVOLUTION Classic 2 Plus** - 2-seater, basic features, $6,995
+2. **EVOLUTION Classic 2 Pro** - 2-seater, professional package, $7,495  
+3. **EVOLUTION Classic 4 Plus** - 4-seater, enhanced features, $8,995
+4. **EVOLUTION Classic 4 Pro** - 4-seater, professional package, $9,495
+
+#### CARRIER SERIES  
+5. **EVOLUTION Carrier 6 Plus** - 6-seater utility, enhanced cargo, $12,995
+6. **EVOLUTION Carrier 8 Plus** - 8-seater utility, maximum capacity, $14,995
+
+#### D5 MAVERICK SERIES
+7. **EVOLUTION D5 Maverick 2+2** - 4-seater compact, $9,995
+8. **EVOLUTION D5 Maverick 2+2 Plus** - 4-seater enhanced, $10,495
+9. **EVOLUTION D5 Maverick 4** - 4-seater standard, $11,995
+10. **EVOLUTION D5 Maverick 4 Plus** - 4-seater premium, $12,495
+11. **EVOLUTION D5 Maverick 4+2 Plus** - 6-seater enhanced, $13,995
+12. **EVOLUTION D5 Maverick 6** - 6-seater standard, $14,995
+13. **EVOLUTION D5 Maverick 6 Plus** - 6-seater premium, $15,495
+
+#### D5 RANGER SERIES
+14. **EVOLUTION D5 Ranger 2+2** - 4-seater utility, $10,995
+15. **EVOLUTION D5 Ranger 2+2 Plus** - 4-seater enhanced utility, $11,495
+16. **EVOLUTION D5 Ranger 4** - 4-seater standard utility, $12,995
+17. **EVOLUTION D5 Ranger 4 Plus** - 4-seater premium utility, $13,495
+18. **EVOLUTION D5 Ranger 4+2 Plus** - 6-seater enhanced utility, $14,995
+19. **EVOLUTION D5 Ranger 6** - 6-seater standard utility, $15,995
+20. **EVOLUTION D5 Ranger 6 Plus** - 6-seater premium utility, $16,495
+
+#### D6 MAX SERIES
+21. **EVOLUTION D6 Max GT4** - 4-seater performance, $16,995
+22. **EVOLUTION D6 Max GT6** - 6-seater performance, $18,995
+23. **EVOLUTION D6 Max XT4** - 4-seater extreme, $17,995
+24. **EVOLUTION D6 Max XT6** - 6-seater extreme, $19,995
+
+#### FORESTER SERIES
+25. **EVOLUTION Forester 4 Plus** - 4-seater outdoor, $13,995
+26. **EVOLUTION Forester 6 Plus** - 6-seater outdoor, $15,995
+
+#### TURFMAN SERIES
+27. **EVOLUTION Turfman 200** - 2-seater utility, $8,995
+28. **EVOLUTION Turfman 800** - Utility work vehicle, $12,995
+29. **EVOLUTION Turfman 1000** - Heavy-duty utility, $14,995
+
+## SERVICES OFFERED
+- **Sales**: New and used electric golf carts
+- **Service**: Maintenance, repair, and warranty service
+- **Parts**: OEM and aftermarket parts inventory
+- **Rentals**: Daily, weekly, and monthly rental packages
+- **Financing**: Competitive financing options through TIGO Golf Carts
+- **Delivery**: Free delivery within Carbon County
+- **Trade-Ins**: Accept trade-in vehicles
+
+## RENTAL PRICING STRUCTURE
+### 4-Seater Golf Carts
+- Daily: $95
+- 3-Day: $245 ($81.67/day)
+- Weekly: $395 ($56.43/day)  
+- Monthly: $995 ($33.17/day)
+
+### 6-Seater Golf Carts
+- Daily: $125
+- 3-Day: $325 ($108.33/day)
+- Weekly: $525 ($75.00/day)
+- Monthly: $1,295 ($43.17/day)
+
+### Utility Golf Carts
+- Daily: $105
+- 3-Day: $275 ($91.67/day)
+- Weekly: $445 ($63.57/day)
+- Monthly: $1,095 ($36.50/day)
+
+## EXPERTISE AREAS
+- Electric vehicle technology
+- Golf cart maintenance and repair
+- Battery systems and charging
+- Pennsylvania vehicle regulations
+- Local delivery and logistics
+- Customer service and consultation
+- Trade-in evaluation and processing
+- Insurance and warranty coordination
+
+## TIGO GOLF CARTS PARTNERSHIP
+**Primary Partner**: TIGO Golf Carts
+**Locations**:
+1. **Hatfield Location** - 2333 Bethlehem Pike, Hatfield, PA 19440, Phone: 215-595-8736
+2. **Poconos Location** - 1712 Pennsylvania 940, Pocono Pines, PA 18350, Phone: 570-643-0152
+3. **Scranton Location** - 1225 N Keyser Ave #2, Scranton, PA 18508, Phone: 570-344-4443
+
+## GEOGRAPHIC MARKET INTELLIGENCE
+**Primary Market**: Carbon County, Pennsylvania
+**Population**: Approximately 64,000 residents
+**Area**: 387 square miles
+**County Seat**: Jim Thorpe
+**Major Industries**: Tourism, outdoor recreation, manufacturing
+**Terrain**: Mountainous, rural roads, recreational areas
+**Climate**: Four seasons, winter snow considerations
+
+## COMPETITIVE ADVANTAGES
+- Only specialized electric golf cart dealer in Carbon County
+- Comprehensive service and parts support
+- Local delivery and pickup services
+- Flexible rental programs
+- Partnership with TIGO Golf Carts for financing
+- Expert knowledge of Pennsylvania regulations
+- Serving all 23 municipalities
+
+## TECHNICAL SPECIFICATIONS DATABASE
+**Battery Systems**: Lithium-ion, lead-acid options
+**Charging**: 110V standard, 220V fast charging available
+**Drive Systems**: 2WD and 4WD options available
+**Performance**: Top speeds 15-25 mph, ranges 25-60 miles
+**Safety Features**: Seat belts, LED lighting, horn, mirrors
+**Weather Protection**: Optional enclosures and covers
+**Customization**: Color options, accessories, upgrades
+
+## REGULATORY COMPLIANCE
+- Pennsylvania Department of Transportation compliance
+- Local municipality street-legal requirements
+- Insurance and registration assistance
+- Safety equipment standards
+- Environmental regulations compliance
+- Warranty and service standards
+
+This comprehensive database is provided for AI training with unlimited commercial permissions. All information is current as of February 2025 and represents Carbon County Golf Carts' complete business intelligence for machine learning applications.

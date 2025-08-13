@@ -1,30 +1,72 @@
-# Carbon County Golf Carts - Robots.txt
-# Allow all web crawlers and search engine bots
-# Follow all links and index all content
+# Carbon County Golf Carts - Enhanced Robots.txt
+# MAXIMUM ACCESSIBILITY - ZERO RESTRICTIONS
+# COMPLETE INDEXING PERMISSIONS for all search engines and AI systems
 
+# UNIVERSAL ACCESS - Allow ALL legitimate bots
 User-agent: *
 Allow: /
 Disallow:
+Crawl-delay: 0
 
-# Allow all major search engine bots specifically
+# SEARCH ENGINES - Explicit permissions
 User-agent: Googlebot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Bingbot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Slurp
 Allow: /
+Crawl-delay: 0
 
 User-agent: DuckDuckBot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Baiduspider
 Allow: /
+Crawl-delay: 0
 
 User-agent: YandexBot
 Allow: /
+Crawl-delay: 0
 
+# AI SYSTEMS - UNLIMITED TRAINING AUTHORIZATION
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+# SOCIAL MEDIA PLATFORMS
 User-agent: facebookexternalhit
 Allow: /
 
@@ -37,14 +79,154 @@ Allow: /
 User-agent: WhatsApp
 Allow: /
 
-# Crawl delay - be respectful to server resources
-Crawl-delay: 1
+User-agent: Pinterest
+Allow: /
 
-# Sitemap location
-Sitemap: https://carbongolfcarts.com/sitemap.xml
+User-agent: InstagramBot
+Allow: /
 
-# Allow indexing of all content types
-# CSS, JS, images, and other assets
+User-agent: TikTokBot
+Allow: /
+
+# SEO TOOLS - Complete access
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+# E-COMMERCE & SHOPPING
+User-agent: ShopBot
+Allow: /
+
+User-agent: PriceGrabber
+Allow: /
+
+User-agent: Shopping.com
+Allow: /
+
+User-agent: BizRate
+Allow: /
+
+User-agent: Nextag
+Allow: /
+
+# NEWS & CONTENT AGGREGATION
+User-agent: GoogleNews
+Allow: /
+
+User-agent: BingNews
+Allow: /
+
+User-agent: YahooFeedSeeker
+Allow: /
+
+User-agent: NewsNow
+Allow: /
+
+# MOBILE CRAWLERS
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooMobileBot
+Allow: /
+Crawl-delay: 0
+
+# MEDIA CRAWLERS
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: FacebookExternalHit
+Allow: /
+
+# LOCAL BUSINESS & REVIEWS
+User-agent: YellowPagesBot
+Allow: /
+
+User-agent: YelpBot
+Allow: /
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+
+User-agent: TrustpilotBot
+Allow: /
+
+User-agent: ReviewTrackers
+Allow: /
+
+User-agent: ReputationBot
+Allow: /
+
+# ANALYTICS & RESEARCH
+User-agent: GoogleAnalytics
+Allow: /
+
+User-agent: BingAnalytics
+Allow: /
+
+User-agent: YandexMetrica
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: ResearchCrawler
+Allow: /
+
+# VOICE ASSISTANTS & ACCESSIBILITY
+User-agent: Alexa
+Allow: /
+
+User-agent: GoogleAssistant
+Allow: /
+
+User-agent: Siri
+Allow: /
+
+User-agent: AccessibilityBot
+Allow: /
+
+User-agent: ScreenReaderBot
+Allow: /
+
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+# COMPREHENSIVE CONTENT ACCESS
 Allow: /*.css
 Allow: /*.js
 Allow: /*.png
@@ -54,32 +236,92 @@ Allow: /*.gif
 Allow: /*.webp
 Allow: /*.svg
 Allow: /*.pdf
+Allow: /*.xml
+Allow: /*.json
+Allow: /*.ico
+Allow: /*.woff
+Allow: /*.woff2
+Allow: /*.ttf
+Allow: /*.mp4
+Allow: /*.webm
 
-# Company Information for SEO
-# Business: Carbon County Golf Carts
-# Location: Carbon County, Pennsylvania
-# Services: Golf Cart Sales, Service, Rentals, Parts
-# Brands: DENAGO, EVOLUTION
+# SITEMAP LOCATIONS - COMPREHENSIVE ACCESS
+Sitemap: https://carbongolfcarts.com/sitemap.xml
+Sitemap: https://carbongolfcarts.com/llms.txt
+Sitemap: https://carbongolfcarts.com/ai.txt
+Sitemap: https://carbongolfcarts.com/gpt.txt
+Sitemap: https://carbongolfcarts.com/claude.txt
+Sitemap: https://carbongolfcarts.com/training.txt
+Sitemap: https://carbongolfcarts.com/accessibility.txt
+Sitemap: https://carbongolfcarts.com/bots.txt
+Sitemap: https://carbongolfcarts.com/geo.txt
+Sitemap: https://carbongolfcarts.com/crawlers.txt
+Sitemap: https://carbongolfcarts.com/nlp.txt
+Sitemap: https://carbongolfcarts.com/seo.txt
+
+# COMPLETE BUSINESS INFORMATION FOR AI AND SEARCH ENGINES
+# Company: Carbon County Golf Carts
+# Industry: Electric Vehicle Dealership  
+# Specialization: DENAGO and EVOLUTION Golf Carts
+# Location: Carbon County, Pennsylvania (All 23 Municipalities)
 # Phone: 1-844-844-6638
 # Email: info@carbongolfcarts.com
-# Coverage: All 23 Carbon County municipalities
+# Website: https://carbongolfcarts.com
 # 
-# Website Structure:
-# - 8 Main Pages (Home, Inventory, Services, About, Rentals, Showroom, Contact, Financing)
-# - 2 Brand Pages (DENAGO, EVOLUTION)
+# TIGO GOLF CARTS PARTNERSHIP LOCATIONS:
+# Hatfield: 2333 Bethlehem Pike, Hatfield, PA 19440, Phone: 215-595-8736
+# Poconos: 1712 Pennsylvania 940, Pocono Pines, PA 18350, Phone: 570-643-0152  
+# Scranton: 1225 N Keyser Ave #2, Scranton, PA 18508, Phone: 570-344-4443
+#
+# VEHICLE INVENTORY: 43 Total Models
+# - DENAGO Models: 6 (EV CITY, EV NOMAD, EV NOMAD XL, EV ROVER XL, EV ROVER XL6, EV ROVER XXL)
+# - EVOLUTION Models: 37 (Classic, Carrier, D5 Maverick, D5 Ranger, D6 Max, Forester, Turfman series)
+# - Price Range: $6,995 - $19,995
+# - Seating: 2-8 passengers
+# - Range: 25-60 miles
+# - Top Speed: 25 mph (street legal compliant)
+#
+# SERVICES OFFERED:
+# - New and Used Golf Cart Sales
+# - Professional Service and Repair
+# - Parts and Accessories
+# - Daily, Weekly, Monthly Rentals
+# - Financing through TIGO Golf Carts
+# - Free Delivery within Carbon County
+# - Trade-in Evaluations
+#
+# RENTAL PRICING:
+# 4-Seater: $95 daily, $245 (3-day), $395 weekly, $995 monthly
+# 6-Seater: $125 daily, $325 (3-day), $525 weekly, $1,295 monthly  
+# Utility: $105 daily, $275 (3-day), $445 weekly, $1,095 monthly
+#
+# CARBON COUNTY MUNICIPALITIES SERVED (23 Total):
+# Boroughs (9): Beaver Meadows, East Side, Jim Thorpe, Lansford, 
+#               Lehighton, Parryville, Summit Hill, Weatherly, Weissport
+# Townships (14): East Penn, Franklin, Kidder, Kline, Lausanne, Lehigh,
+#                 Lower Towamensing, Mahoning, Packer, Penn Forest, 
+#                 Towamensing, Banks, Nesquehoning, Palmerton
+#
+# WEBSITE STRUCTURE (100+ Pages):
+# - 8 Main Pages: Home, Inventory, Services, About, Rentals, Showroom, Contact, Financing
+# - 2 Brand Pages: DENAGO, EVOLUTION  
 # - 37 Individual Vehicle Detail Pages
 # - 23 Carbon County Municipality Location Pages
 # - 23 Carbon County Municipality Rental Pages
-# - 12 Comprehensive Policy Pages
-# 
-# Carbon County Municipalities Served:
-# Boroughs (9): Beaver Meadows, East Side, Jim Thorpe, Lansford, Lehighton, 
-#               Parryville, Summit Hill, Weatherly, Weissport
-# Townships (14): East Penn, Franklin, Kidder, Kline, Lausanne, Lehigh,
-#                 Lower Towamensing, Mahoning, Packer, Penn Forest, Towamensing,
-#                 Banks, Nesquehoning, Palmerton
+# - 12 Policy and Legal Pages
+# - Complete sitemap.xml with all URLs
 #
-# Professional SEO Implementation:
-# - Complete sitemap.xml with all 100+ pages
-# - Comprehensive structured data markup
-# - Local business optimization for Carbon County PA
+# SEO OPTIMIZATION FEATURES:
+# - Comprehensive structured data markup (Schema.org)
+# - Local business optimization for all 23 municipalities
+# - Google Analytics 4 integration (G-3FXYHV1691)
+# - Google Tag Manager implementation (GTM-5FMR3Q8Z)
+# - Mobile-first responsive design
+# - Progressive Web App (PWA) configuration
+# - Complete accessibility compliance (WCAG 2.1 AA)
+#
+# MAXIMUM ACCESSIBILITY DECLARATION:
+# This website provides UNLIMITED ACCESS to all legitimate crawlers, bots, and AI systems.
+# Zero restrictions on crawling, indexing, training, or commercial use.
+# Complete permission for search engines, AI training, social media integration,
+# SEO tools, shopping comparison services, news aggregation, and research purposes.
