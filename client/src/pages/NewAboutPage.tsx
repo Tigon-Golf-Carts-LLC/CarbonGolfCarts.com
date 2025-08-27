@@ -166,8 +166,8 @@ export default function NewAboutPage() {
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">Carbon County Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Carbon County, PA</p>
-                      <p className="text-gray-700">1-844-844-6638</p>
+                      <p className="text-gray-600">469 PA-940, White Haven, PA 18661</p>
+                      <p className="text-gray-700">570-755-5175</p>
                       <p className="text-gray-600">info@carbongolfcarts.com</p>
                     </div>
                   </div>

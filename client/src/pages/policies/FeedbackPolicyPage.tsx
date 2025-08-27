@@ -180,8 +180,9 @@ export default function FeedbackPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Customer Feedback Department</strong></p>
                 <p className="mb-2">Carbon County Golf Carts</p>
+                <p className="mb-2">469 PA-940, White Haven, PA 18661</p>
                 <p className="mb-2">Email: info@carbongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Phone: 570-755-5175</p>
                 <p className="mb-2">Serving Carbon County, Pennsylvania</p>
                 <p className="mb-2">Website: carbongolfcarts.com</p>
                 <p>We appreciate your feedback and look forward to serving you better!</p>

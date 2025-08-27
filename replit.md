@@ -43,6 +43,14 @@ The project employs a monorepo structure, separating frontend, backend, and shar
 
 ## Current Status (February 3, 2025)
 
+### February 3, 2025 - Contact Information Update & Google Analytics Implementation
+- ✅ **Complete Contact Information Update**: Updated all contact information site-wide to new White Haven location
+  - **New Address**: 469 PA-940, White Haven, PA 18661
+  - **New Phone**: 570-755-5175 (replaced 1-844-844-6638 throughout entire site)
+  - **Updated Components**: Footer (mobile & desktop), Navigation (desktop & mobile Call Now buttons), ContactPage, AboutPage, all policy pages
+  - **Updated Rental Pages**: MunicipalityRentalPage and CommunityRentalPage components with new phone numbers
+  - **Branding Consistency**: All references updated from Montgomery/Lehigh County to Carbon County throughout rental components
+
 ### February 3, 2025 - Google Analytics & Tag Manager Implementation
 - ✅ **Google Tag Manager Integration**: Implemented GTM-5FMR3Q8Z with proper head and noscript tags
   - **GTM Head Script**: Added GTM script as high as possible in `<head>` section of client/index.html

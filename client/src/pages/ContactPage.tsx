@@ -73,6 +73,12 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
+      label: "Carbon County Golf Carts",
+      value: "469 PA-940, White Haven, PA 18661",
+      phone: "570-755-5175",
+    },
+    {
+      icon: MapPin,
       label: "TIGON Golf Carts Pocono PA",
       value: "1712 Pennsylvania 940, Pocono Pines, PA 18350",
       phone: "570-643-0152",
@@ -86,7 +92,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       label: "Pennsylvania Main Line",
-      value: "1-844-844-6638",
+      value: "570-755-5175",
     },
     {
       icon: Mail,

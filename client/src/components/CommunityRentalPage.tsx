@@ -292,8 +292,8 @@ function CommunityRentalPage({
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Call Now</h3>
                 <p className="text-gray-600 mb-4">Speak with our rental specialists</p>
                 <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-                  <span className="text-2xl font-bold text-theme-orange">1-844-844-6638</span>
-                  <a href="tel:1-844-844-6638">
+                  <span className="text-2xl font-bold text-theme-orange">570-755-5175</span>
+                  <a href="tel:570-755-5175">
                     <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                       Call Now
                     </Button>
@@ -305,7 +305,7 @@ function CommunityRentalPage({
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Email Us</h3>
                 <p className="text-gray-600 mb-4">Get rental information and quotes</p>
                 <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-                  <span className="text-lg font-semibold text-gray-700">info@montcogolfcarts.com</span>
+                  <span className="text-lg font-semibold text-gray-700">info@carbongolfcarts.com</span>
                   <Link href="/contact">
                     <Button className="bg-blue-600 hover:bg-blue-700 text-white">
                       Contact Form
