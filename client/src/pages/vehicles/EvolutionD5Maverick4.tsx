@@ -10,9 +10,9 @@ export default function EvolutionD5Maverick4() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 4 - Standard Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® D5 Maverick 4 with reliable performance and essential features. Perfect 4-passenger golf cart for standard transportation needs."
-        keywords="EVOLUTION D5 Maverick 4, 4-passenger golf cart, standard features, reliable performance, EVOLUTION dealer Ocean County"
+        title="Maverick 4"
+        description="Discover the EVOLUTION® D5 Maverick 4 with reliable performance and essential features in Carbon County, PA. Perfect 4-passenger golf cart for standard transportation needs. Call 570-755-5175."
+        keywords="EVOLUTION D5 Maverick 4, 4-passenger golf cart, standard features, reliable performance, EVOLUTION dealer Carbon County PA"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

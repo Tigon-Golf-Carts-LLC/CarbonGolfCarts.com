@@ -10,9 +10,9 @@ export default function EvolutionD5Maverick6() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 6 - Family Golf Cart | Ocean County Golf Carts"
-        description="Discover the EVOLUTION® D5 Maverick 6 perfect for family outings. Reliable 6-passenger golf cart for group transportation with proven performance."
-        keywords="EVOLUTION D5 Maverick 6, 6-passenger golf cart, family golf cart, group transportation, EVOLUTION dealer Ocean County"
+        title="Maverick 6"
+        description="Discover the EVOLUTION® D5 Maverick 6 perfect for family outings in Carbon County, PA. Reliable 6-passenger golf cart for group transportation with proven performance. Call 570-755-5175."
+        keywords="EVOLUTION D5 Maverick 6, 6-passenger golf cart, family golf cart, group transportation, EVOLUTION dealer Carbon County PA"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
