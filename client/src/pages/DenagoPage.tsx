@@ -138,8 +138,8 @@ export default function DenagoPage() {
   return (
     <>
       <SEOHead 
-        title="DENAGO Electric Golf Carts Carbon County | Premium Off-Road Vehicles PA"
-        description="Discover DENAGO electric golf carts in Carbon County, PA. Premium EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology. Sales, service & delivery."
+        title="DENAGO®"
+        description="Premium DENAGO electric golf carts in Carbon County PA featuring EV CITY, EV NOMAD, and EV ROVER series with advanced all-wheel drive technology. Call 570-755-5175."
         keywords="DENAGO golf carts Carbon County, electric golf carts Pennsylvania, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts, all-wheel drive golf carts"
         canonicalUrl="https://carbongolfcarts.com/denago"
         ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
@@ -164,10 +164,10 @@ export default function DenagoPage() {
               technology with rugged durability for unmatched adventure capability in Carbon County, Pennsylvania.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:570-755-5175">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 570-755-5175
                 </Button>
               </a>
               <Link href="/inventory">
@@ -419,10 +419,10 @@ export default function DenagoPage() {
               about DENAGO's revolutionary electric vehicle technology.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:570-755-5175">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 570-755-5175
                 </Button>
               </a>
               <Link href="/contact">
