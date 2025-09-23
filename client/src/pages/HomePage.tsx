@@ -446,7 +446,7 @@ export default function HomePage() {
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Main Contact</h3>
             <p className="text-gray-600 mb-4">For general inquiries and support throughout Carbon County</p>
             <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-              <a href="tel:1-844-844-6638" className="text-2xl font-bold text-theme-orange hover:underline">1-844-844-6638</a>
+              <a href="tel:570-755-5175" className="text-2xl font-bold text-theme-orange hover:underline">570-755-5175</a>
               <Link href="/contact">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                   Contact Us

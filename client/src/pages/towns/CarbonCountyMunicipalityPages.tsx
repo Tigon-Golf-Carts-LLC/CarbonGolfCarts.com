@@ -141,7 +141,7 @@ export function CarbonCountyMunicipalityPage({ municipalitySlug }: CarbonCountyM
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-2">
-                    <p className="font-semibold">Phone: <a href="tel:1-844-844-6638" className="text-theme-orange hover:underline">1-844-844-6638</a></p>
+                    <p className="font-semibold">Phone: <a href="tel:570-755-5175" className="text-theme-orange hover:underline">570-755-5175</a></p>
                     <p className="text-gray-600">Email: info@CarbonCountyGolfCarts.com</p>
                     <div className="flex items-center text-gray-600">
                       <Clock className="w-4 h-4 mr-2" />

@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams, Link } from "wouter";
-import { Helmet } from "react-helmet-async";
+import SEOHead from "@/components/SEOHead";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -95,30 +95,14 @@ export default function VehicleDetailPage() {
 
   return (
     <>
-      {/* Dynamic SEO Head */}
-      <Helmet>
-        <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Carbon County Golf Carts</title>
-        <meta name="description" content={`${vehicle.name} for sale at Carbon County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
-        <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Carbon County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
-        <link rel="canonical" href={`https://carbongolfcarts.com/vehicle/${vehicle.id}`} />
-        
-        {/* Open Graph */}
-        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Carbon County Golf Carts`} />
-        <meta property="og:description" content={`${vehicle.description} Available now at Carbon County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
-        <meta property="og:url" content={`https://carbongolfcarts.com/vehicle/${vehicle.id}`} />
-        <meta property="og:type" content="product" />
-        <meta property="og:image" content={`https://carbongolfcarts.com${vehicle.images[0]}`} />
-        <meta property="product:price:amount" content={vehicle.price.toString()} />
-        <meta property="product:price:currency" content="USD" />
-        <meta property="product:availability" content={vehicle.inStock ? "in stock" : "out of stock"} />
-        <meta property="product:condition" content={vehicle.isNew ? "new" : "used"} />
-        
-        {/* Twitter Card */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()}`} />
-        <meta name="twitter:description" content={vehicle.description} />
-        <meta name="twitter:image" content={`https://carbongolfcarts.com${vehicle.images[0]}`} />
-      </Helmet>
+      <SEOHead 
+        title={vehicle.name}
+        description={`${vehicle.name} for sale at Carbon County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now in Carbon County, PA. Call 570-755-5175.`}
+        keywords={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Carbon County golf carts, electric golf cart ${vehicle.specifications.seatingCapacity} seater`}
+        canonicalUrl={`https://carbongolfcarts.com/vehicle/${vehicle.id}`}
+        ogImage={vehicle.images[0]}
+        ogType="product"
+      />
 
       {/* Schema Markup */}
       <AllSchemas 
@@ -180,7 +164,7 @@ export default function VehicleDetailPage() {
 
           {/* Action Buttons */}
           <div className="space-y-4">
-            <a href="tel:1-844-844-6638">
+            <a href="tel:570-755-5175">
               <Button size="lg" className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Schedule Test Drive
@@ -251,7 +235,7 @@ export default function VehicleDetailPage() {
             Contact our sales team to schedule a test drive, discuss financing options, or get more information about this {vehicle.name}.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <a href="tel:1-844-844-6638">
+            <a href="tel:570-755-5175">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                 <Phone className="w-4 h-4 mr-2" />
                 Contact Sales Team
