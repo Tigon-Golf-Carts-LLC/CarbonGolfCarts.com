@@ -9,8 +9,8 @@ export default function DenagoEvNomadXlPage() {
       series="EV NOMAD"
       price="$8,495"
       image={denagoEvNomadXLImage}
-      seoTitle="DENAGO EV NOMAD XL - Extended Adventure Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the DENAGO EV NOMAD XL electric golf cart in Atlantic County, NJ. Extended range premium off-road package with enhanced cargo space."
+      seoTitle="DENAGO EV NOMAD XL"
+      seoDescription="Extended range DENAGO EV NOMAD XL electric golf cart in Carbon County PA with premium off-road package and enhanced cargo space. Call 570-755-5175."
       seoKeywords="DENAGO EV NOMAD XL, extended range golf cart, premium off-road, Atlantic County, New Jersey"
       canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-nomad-xl"
       seats="4"
@@ -27,7 +27,7 @@ export default function DenagoEvNomadXlPage() {
         "Advanced Battery System",
         "Premium Interior"
       ]}
-      description="Extended range and premium off-road capabilities for serious adventurers. The DENAGO EV NOMAD XL offers enhanced cargo space and all-weather protection for Atlantic County expeditions."
+      description="Extended range and premium off-road capabilities for serious adventurers. The DENAGO EV NOMAD XL offers enhanced cargo space and all-weather protection for Carbon County expeditions."
       tigoUrl="https://tigongolfcarts.com/denago-ev/nomad-xl/"
     />
   );

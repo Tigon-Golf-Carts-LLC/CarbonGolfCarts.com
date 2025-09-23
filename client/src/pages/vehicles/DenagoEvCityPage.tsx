@@ -9,8 +9,8 @@ export default function DenagoEvCityPage() {
       series="EV CITY"
       price="$15,000"
       image={denagoEvCityImage}
-      seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Atlantic County, NJ. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
+      seoTitle="DENAGO EV CITY"
+      seoDescription="Street legal DENAGO EV CITY electric golf cart in Carbon County PA with urban mobility design, LED lighting, and premium interior features. Call 570-755-5175."
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Atlantic County, New Jersey, electric vehicle"
       canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-city"
       seats="2"
@@ -27,7 +27,7 @@ export default function DenagoEvCityPage() {
         "Digital Display",
         "Comfortable Seating"
       ]}
-      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Atlantic County's urban environments."
+      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Carbon County's urban environments."
       tigoUrl="https://tigongolfcarts.com/denago-ev/city/"
     />
   );

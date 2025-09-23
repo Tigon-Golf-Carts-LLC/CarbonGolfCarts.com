@@ -10,9 +10,12 @@ export default function EvolutionD5Maverick4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D5 Maverick 4 Plus - Premium Golf Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® D5 Maverick 4 Plus with premium features and advanced performance. Four-passenger golf cart with superior comfort and extended range."
-        keywords="EVOLUTION D5 Maverick 4 Plus, premium golf cart, 4-passenger, advanced features, extended range, EVOLUTION dealer Ocean County"
+        title="Maverick 4 Plus"
+        description="Premium EVOLUTION D5 Maverick 4 Plus electric golf cart in Carbon County PA with 4-passenger seating, advanced features, and 35-45 mile range. Call 570-755-5175."
+        keywords="EVOLUTION D5 Maverick 4 Plus, premium golf cart, 4-passenger, advanced features, extended range, EVOLUTION dealer Carbon County PA"
+        canonicalUrl="https://carbongolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
+        ogImage="/attached_assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135231312.jpg"
+        ogType="product"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

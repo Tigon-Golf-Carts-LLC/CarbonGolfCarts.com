@@ -10,9 +10,12 @@ export default function DenagoEVRoverXL() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV ROVER XL - Premium Electric Golf Cart | Ocean County Golf Carts"
-        description="Discover the DENAGO® EV ROVER XL - Ultimate in electric vehicle performance with advanced capabilities and premium features. Available at Ocean County Golf Carts."
-        keywords="DENAGO EV ROVER XL, electric golf cart, premium electric vehicle, DENAGO dealer Ocean County"
+        title="EV ROVER XL"
+        description="Premium DENAGO EV ROVER XL electric golf cart in Carbon County PA with 4-passenger seating, 50-mile range, and advanced features. Call 570-755-5175."
+        keywords="DENAGO EV ROVER XL, electric golf cart, premium electric vehicle, DENAGO dealer Carbon County PA"
+        canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-rover-xl"
+        ogImage="/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg"
+        ogType="product"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

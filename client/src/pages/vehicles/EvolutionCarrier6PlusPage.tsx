@@ -9,8 +9,8 @@ export default function EvolutionCarrier6PlusPage() {
       series="CARRIER"
       price="$9,595"
       image={evolutionCarrier6PlusImage}
-      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Atlantic County, NJ. 6-passenger utility vehicle with enhanced cargo capacity and work features."
+      seoTitle="EVOLUTION CARRIER 6 PLUS"
+      seoDescription="Utility EVOLUTION CARRIER 6 PLUS electric golf cart in Carbon County PA with 6-passenger seating, enhanced cargo capacity, and work features. Call 570-755-5175."
       seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Atlantic County, New Jersey"
       canonicalUrl="https://carbongolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"
@@ -27,7 +27,7 @@ export default function EvolutionCarrier6PlusPage() {
         "Commercial Grade",
         "Reliable Power"
       ]}
-      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Atlantic County communities."
+      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Carbon County communities."
       tigoUrl="https://tigongolfcarts.com/evolution/carrier/6-plus/"
     />
   );

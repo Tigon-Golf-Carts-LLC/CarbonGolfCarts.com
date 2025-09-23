@@ -9,8 +9,8 @@ export default function DenagoEvNomadPage() {
       series="EV NOMAD"
       price="$8,495"
       image={denagoEvNomadImage}
-      seoTitle="DENAGO EV NOMAD - Adventure Electric Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Explore with the DENAGO EV NOMAD electric golf cart in Atlantic County, NJ. Adventure-ready vehicles built for exploration and off-road adventures."
+      seoTitle="DENAGO EV NOMAD"
+      seoDescription="Adventure-ready DENAGO EV NOMAD electric golf cart in Carbon County PA with all-terrain tires, lifted suspension, and off-road capabilities. Call 570-755-5175."
       seoKeywords="DENAGO EV NOMAD, adventure golf cart, off-road electric vehicle, Atlantic County, New Jersey, all-terrain"
       canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-nomad"
       seats="4"
@@ -27,7 +27,7 @@ export default function DenagoEvNomadPage() {
         "Durable Frame",
         "Weather Protection"
       ]}
-      description="Adventure-ready vehicles built for exploration and off-road adventures. The DENAGO EV NOMAD combines rugged durability with electric efficiency for Atlantic County's diverse terrain."
+      description="Adventure-ready vehicles built for exploration and off-road adventures. The DENAGO EV NOMAD combines rugged durability with electric efficiency for Carbon County's diverse terrain."
       tigoUrl="https://tigongolfcarts.com/denago-ev/nomad/"
     />
   );

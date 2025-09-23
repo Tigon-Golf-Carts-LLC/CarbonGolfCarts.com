@@ -10,9 +10,12 @@ export default function DenagoEvRoverXXL() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV Rover XXL - Maximum Capacity Electric Vehicle | Ocean County Golf Carts"
-        description="Experience the DENAGO® EV Rover XXL with maximum seating and cargo capacity. Our largest luxury model for ultimate group transportation."
-        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Ocean County"
+        title="Rover XXL"
+        description="Maximum capacity DENAGO EV Rover XXL electric golf cart in Carbon County PA with 8-passenger seating, 50-65 mile range, and luxury features. Call 570-755-5175."
+        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Carbon County PA"
+        canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-rover-xxl"
+        ogImage="/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg"
+        ogType="product"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

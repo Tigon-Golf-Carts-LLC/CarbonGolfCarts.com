@@ -11,9 +11,12 @@ export default function EvolutionClassic4Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® CLASSIC 4 PLUS - Premium Golf Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® CLASSIC 4 PLUS with timeless design and modern electric performance. Classic styling meets contemporary technology."
-        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Ocean County"
+        title="CLASSIC 4 PLUS"
+        description="Traditional EVOLUTION CLASSIC 4 PLUS electric golf cart in Carbon County PA with timeless design, 4-passenger seating, and 35-45 mile range. Call 570-755-5175."
+        keywords="EVOLUTION CLASSIC 4 PLUS, classic golf cart, premium electric vehicle, traditional styling, EVOLUTION dealer Carbon County PA"
+        canonicalUrl="https://carbongolfcarts.com/vehicles/evolution-classic-4-plus"
+        ogImage="/attached_assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg"
+        ogType="product"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

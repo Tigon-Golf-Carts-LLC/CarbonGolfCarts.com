@@ -11,10 +11,10 @@ export default function DenagoEvNomad() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV NOMAD - Adventure Electric Vehicle | Montgomery County Golf Carts"
-        description="Discover the DENAGO® EV NOMAD designed for outdoor adventures and off-road capability. Perfect for camping, hunting, and recreational activities."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/vehicles/denago-ev-nomad"
+        title="EV NOMAD"
+        description="Adventure-ready DENAGO EV NOMAD electric golf cart in Carbon County PA with off-road capability, all-terrain tires, and 45-60 mile range. Call 570-755-5175."
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Carbon County PA"
+        canonicalUrl="https://carbongolfcarts.com/vehicles/denago-ev-nomad"
         ogImage="/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg"
         ogType="product"
       />
