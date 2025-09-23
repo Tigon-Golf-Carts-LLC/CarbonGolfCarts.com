@@ -41,10 +41,10 @@ export default function NewServicesPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Services & Repair | Montgomery County Golf Carts"
-        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Montgomery County, PA with certified technicians."
+        title="Professional Golf Cart Services"
+        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Carbon County, PA with certified technicians. Call 570-755-5175."
         keywords="golf cart service, golf cart repair, battery replacement, maintenance, Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/services"
+        canonicalUrl="https://carbongolfcarts.com/services"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -67,7 +67,7 @@ export default function NewServicesPage() {
                     Schedule Service
                   </Button>
                 </Link>
-                <a href="tel:1-844-844-6638">
+                <a href="tel:570-755-5175">
                   <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                     Call for Emergency Service
                   </Button>
