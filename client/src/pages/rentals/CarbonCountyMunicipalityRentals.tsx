@@ -22,8 +22,8 @@ export const CarbonCountyMunicipalityRentalPage = ({
   description, 
   popularUses 
 }: CarbonCountyMunicipalityRentalPageProps) => {
-  const pageTitle = `Golf Cart Rentals in ${municipalityName}, Carbon County PA | Carbon County Golf Carts`;
-  const metaDescription = `Premium golf cart rentals in ${municipalityName}, Carbon County, Pennsylvania. Daily, weekly & monthly rates. Street-legal carts with professional delivery. Book online today!`;
+  const pageTitle = `Golf Cart Rentals in ${municipalityName}`;
+  const metaDescription = `Premium golf cart rentals in ${municipalityName}, Carbon County PA with daily, weekly & monthly rates, street-legal carts, and professional delivery. Call 570-755-5175.`;
 
   return (
     <>
@@ -51,9 +51,9 @@ export const CarbonCountyMunicipalityRentalPage = ({
                 Street-legal carts with full insurance and 24/7 support.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="tel:1-844-844-6638">
+                <a href="tel:570-755-5175">
                   <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3">
-                    Book by Phone: 1-844-844-6638
+                    Book by Phone: 570-755-5175
                   </Button>
                 </a>
                 <Link to={`/towns/${municipalityName.toLowerCase().replace(/\s+/g, '-')}`}>
@@ -377,9 +377,9 @@ export const CarbonCountyMunicipalityRentalPage = ({
                 Our friendly team is here to help you select the perfect golf cart rental for your needs. 
                 Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
               </p>
-              <a href="tel:1-844-844-6638">
+              <a href="tel:570-755-5175">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white text-lg px-8 py-3">
-                  Call Now 1-844-844-6638
+                  Call Now 570-755-5175
                 </Button>
               </a>
             </div>
@@ -461,10 +461,10 @@ export const CarbonCountyMunicipalityRentalPage = ({
               Call us today to reserve your golf cart for {municipalityName}, Carbon County, PA
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:570-755-5175">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white px-8 py-3">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call: 1-844-844-6638
+                  Call: 570-755-5175
                 </Button>
               </a>
               <Link to="/contact">
