@@ -38,7 +38,7 @@ export default function ShowroomPage() {
     {
       name: "TIGON GOLF CARTS PENNSYLVANIA",
       address: "Pennsylvania",
-      phone: "1-844-844-6638",
+      phone: "570-755-5175",
       coordinates: "41.1169824,-77.6047047",
       googleMapsUrl: "https://www.google.com/maps?cid=13935683838976847185",
       youtubeUrl: "https://www.youtube.com/@TIGONGolfCartsPennsylvania",
@@ -52,8 +52,8 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Carbon County Golf Carts Showrooms | TIGON Golf Cart Sales PA"
-        description="Visit our TIGON Golf Carts showrooms serving Carbon County PA. Complete DENAGO and EVOLUTION golf cart lineup with expert service across all 23 municipalities."
+        title="Carbon County Golf Carts LSV Showrooms"
+        description="Visit our TIGON Golf Carts showrooms serving Carbon County PA with complete DENAGO and EVOLUTION golf cart lineup and expert service across all 23 municipalities. Call 570-755-5175."
         keywords="Carbon County golf carts, TIGON golf carts showroom, golf cart dealership Pennsylvania, DENAGO EVOLUTION Carbon County, Jim Thorpe golf carts"
         canonicalUrl="https://carbongolfcarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
