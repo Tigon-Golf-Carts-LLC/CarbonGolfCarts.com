@@ -4,8 +4,8 @@ export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Carbon County Golf Carts"
-        description="Read the complete terms and conditions for Carbon County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        title="Terms & Conditions"
+        description="Complete terms and conditions for Carbon County Golf Carts covering rights and responsibilities for golf cart purchases, rentals, and service in PA. Call 570-755-5175."
         keywords="terms conditions, Carbon County golf carts, Pennsylvania golf cart terms, legal agreement"
       />
       

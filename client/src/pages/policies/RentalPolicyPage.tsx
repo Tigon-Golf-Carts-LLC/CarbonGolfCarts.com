@@ -4,8 +4,8 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Carbon County Golf Carts"
-        description="Complete golf cart rental policy for Carbon County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
+        title="Golf Cart Rental Policy"
+        description="Complete golf cart rental policy for Carbon County Golf Carts with rental requirements, responsibilities, insurance, and terms for Pennsylvania. Call 570-755-5175."
         keywords="rental policy, golf cart rental, Carbon County rentals, Pennsylvania golf cart rental policy"
       />
       

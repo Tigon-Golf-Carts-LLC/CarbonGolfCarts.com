@@ -4,8 +4,8 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Carbon County Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Carbon County, Pennsylvania. Free delivery zones and scheduling information."
+        title="Delivery Policy"
+        description="Delivery options, fees, and policies for golf cart purchases and rentals in Carbon County PA with free delivery zones and scheduling information. Call 570-755-5175."
         keywords="delivery policy, golf cart delivery, Carbon County delivery, Pennsylvania golf cart shipping"
       />
       
