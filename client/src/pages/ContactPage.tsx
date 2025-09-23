@@ -116,8 +116,8 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Carbon County Golf Carts - Sales & Service"
-        description="Contact Carbon County Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
+        title="Contact Carbon County Golf Carts"
+        description="Contact Pennsylvania's premier golf cart dealership for sales, service, and rentals in Carbon County. Multiple locations to serve you better. Call 570-755-5175."
         keywords="contact Carbon County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
         canonicalUrl="https://carbongolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"

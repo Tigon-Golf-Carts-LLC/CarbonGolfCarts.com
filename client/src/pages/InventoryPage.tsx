@@ -55,10 +55,11 @@ export default function InventoryPage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Carbon County Golf Carts | New Electric Golf Carts PA"
-        description="Browse our extensive inventory of new electric golf carts from DENAGO and Evolution. Premium quality golf carts available in Carbon County, Pennsylvania with expert service."
+        title="Golf Cart Inventory"
+        description="Browse premium DENAGO and Evolution electric golf carts in Carbon County, Pennsylvania with expert service and competitive financing options. Call 570-755-5175."
         keywords="golf cart inventory Carbon County PA, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts Pennsylvania"
         canonicalUrl="https://carbongolfcarts.com/inventory"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
       />
       <AllSchemas 
         pageType="inventory" 
@@ -177,8 +178,8 @@ export default function InventoryPage() {
                 Contact Our Team
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-844-844-6638")}>
-              Call 1-844-844-6638
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:570-755-5175")}>
+              Call 570-755-5175
             </Button>
           </div>
         </div>

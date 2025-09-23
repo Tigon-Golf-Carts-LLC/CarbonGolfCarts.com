@@ -86,10 +86,11 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Carbon County Golf Cart Services - Expert Maintenance & Repair in PA"
-        description="Professional golf cart maintenance, repair, customization, and warranty services in Carbon County, Pennsylvania. Certified technicians, quality parts, and comprehensive care."
+        title="Golf Cart Services in Carbon County"
+        description="Professional golf cart maintenance, repair, and customization services for all brands throughout Carbon County, Pennsylvania with certified technicians. Call 570-755-5175."
         keywords="golf cart service Carbon County PA, golf cart repair Pennsylvania, golf cart maintenance, battery service, customization"
         canonicalUrl="https://carbongolfcarts.com/services"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
       />
       <AllSchemas 
         pageType="services" 
@@ -243,9 +244,9 @@ export default function ServicesPage() {
             Keep your golf cart running smoothly with professional service
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:1-844-844-6638">
+            <a href="tel:570-755-5175">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 1-844-844-6638
+                Call 570-755-5175
               </Button>
             </a>
             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-theme-primary">

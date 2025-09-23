@@ -41,10 +41,11 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Carbon County Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Carbon County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        title="About Carbon County Golf Carts"
+        description="Pennsylvania's premier golf cart dealership since 2008 serving all 23 Carbon County municipalities with expert Denago and Evolution sales and service. Call 570-755-5175."
         keywords="about Carbon County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://carbongolfcarts.com/about"
+        ogImage="/attached_assets/a-photograph-of-a-bright-and-modern-golf_ygMA1CzxR2i0uIyVxAfxjQ_ZqW2atbRQBmR7FYMnoTMSA_1753729066546.png"
       />
       <AllSchemas 
         pageType="about" 

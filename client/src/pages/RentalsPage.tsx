@@ -184,7 +184,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
 
-                <a href="tel:1-844-844-6638">
+                <a href="tel:570-755-5175">
                   <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                     <Phone className="w-4 h-4 mr-2" />
                     RESERVE TODAY
@@ -201,8 +201,8 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Carbon County Golf Carts PA"
-        description="Rent premium golf carts in Carbon County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
+        title="Golf Cart Rentals in Carbon County"
+        description="Rent premium electric golf carts throughout Carbon County, Pennsylvania with daily, weekly, and monthly options available with insurance and delivery service. Call 570-755-5175."
         keywords="golf cart rental, Carbon County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://carbongolfcarts.com/rentals"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
@@ -219,9 +219,9 @@ export default function RentalsPage() {
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Rent premium electric golf carts throughout Carbon County, Pennsylvania. Perfect for events, vacations, and special occasions.
             </p>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:570-755-5175">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 1-844-844-6638
+                Call 570-755-5175
               </Button>
             </a>
           </div>
