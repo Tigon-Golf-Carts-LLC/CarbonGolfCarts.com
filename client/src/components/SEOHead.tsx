@@ -13,35 +13,37 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Lehigh County, electric golf carts, golf cart sales, golf cart service", 
+  keywords = "golf carts, Carbon County PA, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Carbon County Golf Carts_1753809066045.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
-    // Set page title
-    document.title = title;
+    // Set page title (safe text content only)
+    document.title = title.replace(/<[^>]*>/g, ''); // Strip any HTML tags
 
-    // Update meta description
+    // Update meta description (sanitize content)
     const metaDescription = document.querySelector('meta[name="description"]');
+    const sanitizedDescription = description.replace(/<[^>]*>/g, ''); // Strip HTML tags
     if (metaDescription) {
-      metaDescription.setAttribute("content", description);
+      metaDescription.setAttribute("content", sanitizedDescription);
     } else {
       const meta = document.createElement("meta");
       meta.name = "description";
-      meta.content = description;
+      meta.content = sanitizedDescription;
       document.head.appendChild(meta);
     }
 
-    // Update meta keywords
+    // Update meta keywords (sanitize content)
     const metaKeywords = document.querySelector('meta[name="keywords"]');
+    const sanitizedKeywords = keywords.replace(/<[^>]*>/g, ''); // Strip HTML tags
     if (metaKeywords) {
-      metaKeywords.setAttribute("content", keywords);
+      metaKeywords.setAttribute("content", sanitizedKeywords);
     } else {
       const meta = document.createElement("meta");
       meta.name = "keywords";
-      meta.content = keywords;
+      meta.content = sanitizedKeywords;
       document.head.appendChild(meta);
     }
 
@@ -121,23 +123,23 @@ export default function SEOHead({
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
     updateTwitterTag("twitter:image", `https://carbongolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@lehighgolfcarts");
-    updateTwitterTag("twitter:creator", "@lehighgolfcarts");
+    updateTwitterTag("twitter:site", "@CarbonCountyGC");
+    updateTwitterTag("twitter:creator", "@CarbonCountyGC");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Atlantic County Golf Carts - ${townName}`,
-        "description": description,
+        "name": `Carbon County Golf Carts - ${townName}`,
+        "description": description.replace(/<[^>]*>/g, ''), // Sanitize description
         "address": {
           "@type": "PostalAddress",
           "addressLocality": townName,
-          "addressRegion": "NJ",
+          "addressRegion": "PA",
           "addressCountry": "US"
         },
-        "telephone": "1-844-844-6638",
+        "telephone": "570-755-5175",
         "email": "info@carbongolfcarts.com",
         "url": canonicalUrl,
         "logo": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066045.png",
