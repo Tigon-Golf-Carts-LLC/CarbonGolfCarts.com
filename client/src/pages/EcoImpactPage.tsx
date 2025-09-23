@@ -66,7 +66,7 @@ export default function EcoImpactPage() {
   return (
     <>
       <SEOHead 
-        title="Eco-Impact Calculator - Environmental Benefits"
+        title="Calculate Your Environmental Impact"
         description="Calculate your environmental impact and savings with electric golf carts including CO₂ reduction, fuel savings, and carbon offset benefits. Call 570-755-5175."
         keywords="eco impact calculator, electric golf cart benefits, carbon footprint reduction, environmental golf carts Carbon County"
         canonicalUrl="https://carbongolfcarts.com/eco-impact"
