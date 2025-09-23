@@ -10,9 +10,9 @@ export default function DenagoEvNomadXL() {
   return (
     <>
       <SEOHead 
-        title="DENAGO® EV Nomad XL - Adventure Electric Vehicle | Ocean County Golf Carts"
-        description="Discover the DENAGO® EV Nomad XL with extended seating and enhanced storage. Perfect for larger adventure groups with superior performance."
-        keywords="DENAGO EV Nomad XL, adventure electric vehicle, 6-passenger golf cart, DENAGO dealer Ocean County"
+        title="Nomad XL"
+        description="Discover the DENAGO® EV Nomad XL with extended seating and enhanced storage in Carbon County, PA. Perfect for larger adventure groups with superior performance. Call 570-755-5175."
+        keywords="DENAGO EV Nomad XL, adventure electric vehicle, 6-passenger golf cart, DENAGO dealer Carbon County PA"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

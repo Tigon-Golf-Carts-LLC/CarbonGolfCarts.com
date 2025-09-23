@@ -10,9 +10,9 @@ export default function EvolutionCarrier8Plus() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® Carrier 8 Plus - Maximum Capacity Utility Cart | Ocean County Golf Carts"
-        description="Experience the EVOLUTION® Carrier 8 Plus with maximum seating and cargo capacity. Perfect for large group transportation and utility work."
-        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Ocean County"
+        title="Carrier 8 Plus"
+        description="Experience the EVOLUTION® Carrier 8 Plus with maximum seating and cargo capacity in Carbon County, PA. Perfect for large group transportation and utility work. Call 570-755-5175."
+        keywords="EVOLUTION Carrier 8 Plus, 8-passenger golf cart, maximum capacity, utility vehicle, EVOLUTION dealer Carbon County PA"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

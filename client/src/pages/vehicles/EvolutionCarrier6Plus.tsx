@@ -11,8 +11,8 @@ export default function EvolutionCarrier6Plus() {
     <>
       <SEOHead 
         title="Carrier 6 Plus"
-        description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating."
-        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Ocean County"
+        description="Discover the EVOLUTION® Carrier 6 Plus with enhanced cargo capacity and utility features. Perfect for work and recreation with 6-passenger seating in Carbon County, PA. Call 570-755-5175."
+        keywords="EVOLUTION Carrier 6 Plus, utility golf cart, cargo capacity, 6-passenger, work vehicle, EVOLUTION dealer Carbon County PA"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
