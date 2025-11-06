@@ -4,13 +4,13 @@
   "description": "Pennsylvania's premier TIGON Golf Carts dealership serving all 23 Carbon County municipalities with DENAGO and EVOLUTION electric vehicles",
   "icons": [
     {
-      "src": "/attached_assets/Carbon County Golf Carts_1753809066044.png",
+      "src": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066044.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Carbon County Golf Carts_1753809066044.png",
+      "src": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066044.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -19,8 +19,8 @@
   "theme_color": "#0e2e55",
   "background_color": "#ffffff",
   "display": "standalone",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "https://carbongolfcarts.com/",
+  "scope": "https://carbongolfcarts.com/",
   "orientation": "portrait-primary",
   "categories": ["business", "automotive", "shopping"],
   "lang": "en-US",
@@ -31,22 +31,22 @@
       "name": "View Inventory",
       "short_name": "Inventory",
       "description": "Browse our complete golf cart inventory",
-      "url": "/inventory",
-      "icons": [{ "src": "/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
+      "url": "https://carbongolfcarts.com/inventory",
+      "icons": [{ "src": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
     },
     {
       "name": "Contact Us",
       "short_name": "Contact",
       "description": "Get in touch with Carbon County Golf Carts",
-      "url": "/contact",
-      "icons": [{ "src": "/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
+      "url": "https://carbongolfcarts.com/contact",
+      "icons": [{ "src": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
     },
     {
       "name": "Rentals",
       "short_name": "Rentals",
       "description": "Golf cart rental services",
-      "url": "/rentals",
-      "icons": [{ "src": "/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
+      "url": "https://carbongolfcarts.com/rentals",
+      "icons": [{ "src": "https://carbongolfcarts.com/attached_assets/Carbon County Golf Carts_1753809066044.png", "sizes": "96x96" }]
     }
   ]
 }
