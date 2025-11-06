@@ -81,7 +81,7 @@ function LehighCountyTownPage({ townName, townType, slug }: LehighCountyTownPage
             </div>
             <div className="relative">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
+                src="https://carbongolfcarts.com/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1753135231312.png" 
                 alt={`Golf Cart in ${townName} PA`}
                 className="w-full h-auto max-w-lg mx-auto"
               />
